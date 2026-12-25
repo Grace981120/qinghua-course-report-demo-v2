@@ -7,7 +7,7 @@ import {initLiteracy} from './assets/dimension4-bundle.js';
 import {effectData} from './effect-data.js?v=gt511r11-copy-20261225';
 import {initEffect} from './effect.js?v=gt511r11-copy-20261225';
 import {methodData} from './method-data.js?v=gt511r11-copy-20261225';
-import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
+import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v4';
 import {contentData} from './content-data.js?v=gt511r11-copy-20261225';
 import {initContent} from './content.js?v=verified16';
 import {attitudeData} from './attitude-data.js?v=gt511r11-copy-20261225';
