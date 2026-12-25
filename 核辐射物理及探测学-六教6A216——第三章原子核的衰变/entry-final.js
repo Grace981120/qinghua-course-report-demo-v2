@@ -5,7 +5,7 @@ import {initLiteracy} from './assets/dimension4-bundle.js';
 import {effectData} from './effect-data.js?v=ch3-r13-20261225';
 import {initEffect} from './effect.js?v=ch3-r13-20261225';
 import {methodData} from './method-data.js?v=chapter3-review-20261231';
-import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v4';
+import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v5';
 import {contentData} from './content-data.js?v=chapter3-review-20261231';
 import {initContent} from './content.js?v=content-empty-20261231';
 import {attitudeData} from './attitude-data.js?v=chapter3-review-20261231';
