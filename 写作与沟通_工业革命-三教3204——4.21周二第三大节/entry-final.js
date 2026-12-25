@@ -3,7 +3,7 @@ import {recordingData as verifiedRecording,recordingTime as verifiedTime} from '
 import {courseData} from './course-data.js?lecture12-rebuild=3';
 import {mergedReportData} from './merged-report-data.js?merged=2';
 import {literacyData} from './literacy-data.js?v=421copy2';
-import {initLiteracy} from './assets/dimension4-module.js';
+import {initLiteracy} from './assets/dimension4-bundle.js';
 import {effectData} from './effect-data.js?v=mmss-20261225';
 // 本课仅展示四个维度，课堂效果只参与总分计算。
 import {methodData} from './method-data.js?v=421copy2';

@@ -1,7 +1,7 @@
 import {courseData} from './course-data.js?v=429r4-20261224';
 import {mergedReportData} from './merged-report-data.js?v=429r4-20261224';
 import {literacyData} from './literacy-data.js?v=429r8-20261224';
-import {initLiteracy} from './assets/dimension4-module.js';
+import {initLiteracy} from './assets/dimension4-bundle.js';
 import {methodData} from './method-data.js?v=429r12-20261225';
 import {initMethod, teachingMethodCount} from './method.js?v=interaction-charts';
 import {contentData} from './content-data.js?v=429r8-20261224';

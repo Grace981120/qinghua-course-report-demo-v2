@@ -3,7 +3,7 @@ import {recordingData as verifiedRecording,recordingTime as verifiedTime} from '
 import {courseData} from './course-data.js?v=316-r785';
 import {mergedReportData} from './merged-report-data.js?v=316-r785';
 import {literacyData} from './literacy-data.js?v=316-r785';
-import {initLiteracy} from './assets/dimension4-module.js';
+import {initLiteracy} from './assets/dimension4-bundle.js';
 import {methodData} from './method-data.js?v=316-r785';
 import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
 import {contentData} from './content-data.js?v=316-r785';

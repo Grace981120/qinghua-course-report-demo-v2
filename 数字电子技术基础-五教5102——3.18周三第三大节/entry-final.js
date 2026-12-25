@@ -3,7 +3,7 @@ import {recordingData as verifiedRecording,recordingTime as verifiedTime} from '
 import {courseData} from './course-data.js?v=rules-761l-20261225';
 import {mergedReportData} from './merged-report-data.js?merged=2';
 import {literacyData} from './literacy-data.js?v=rules-761l-20261225';
-import {initLiteracy} from './assets/dimension4-module.js';
+import {initLiteracy} from './assets/dimension4-bundle.js';
 import {effectData} from './effect-data.js?v=rules-761l-20261225';
 import {initEffect} from './effect.js?v=rules-761l-20261225';
 import {methodData} from './method-data.js?v=rules-761l-20261225';

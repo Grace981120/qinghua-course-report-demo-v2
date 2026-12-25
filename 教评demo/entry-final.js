@@ -4,7 +4,7 @@ import {courseData} from './course-data.js';
 import {analysisResults} from './course-analysis-results.js';
 import {initRecording} from './recording.js?v=pose16';
 import {literacyData} from './literacy-data.js?v=literacy-skills-summary-20261208';
-import {initLiteracy} from './assets/dimension4-module.js';
+import {initLiteracy} from './assets/dimension4-bundle.js';
 import {effectData} from './effect-data.js?v=effect-summary-20261208';
 import {initEffect} from './effect.js?v=student-charts-click-20261216';
 import {methodData} from './method-data.js?v=teaching-behavior-20261216';
