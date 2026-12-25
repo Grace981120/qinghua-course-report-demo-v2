@@ -14,7 +14,7 @@ const civicItems=data.civic.items.map(item=>({...item,examples:item.examples.fil
 
 function literacyEvidenceRows(item,index,kind){
  return '<div class="content-examples">'+item.examples.map((example,exampleIndex)=>
-   '<button type="button" class="content-example" data-literacy-'+kind+'="'+index+'" data-example="'+exampleIndex+'" aria-label="查看'+escapeHTML(item.name)+' '+escapeHTML(example.time)+' '+escapeHTML(item.name)+'课堂证据：'+escapeHTML(example.digest)+'"><span class="content-time"><img src="assets/figma/content-img.svg" width="14" height="14" alt=""><time>'+escapeHTML(example.time)+'</time></span><span class="content-example-copy">'+escapeHTML(example.digest)+'</span>'+(kind==='civic'?'<span class="literacy-civic-category" data-category="'+escapeHTML(example.category||'')+'">'+escapeHTML(example.category||'')+'</span>':'')+</button>'
+   '<button type="button" class="content-example" data-literacy-'+kind+'="'+index+'" data-example="'+exampleIndex+'" aria-label="查看'+escapeHTML(item.name)+' '+escapeHTML(example.time)+' '+escapeHTML(item.name)+'课堂证据：'+escapeHTML(example.digest)+'"><span class="content-time"><img src="assets/figma/content-img.svg" width="14" height="14" alt=""><time>'+escapeHTML(example.time)+'</time></span><span class="content-example-copy">'+escapeHTML(example.digest)+'</span>'+(kind==='civic'?'<span class="literacy-civic-category" data-category="'+escapeHTML(example.category||'')+'">'+escapeHTML(example.category||'')+'</span>':'')+'</button>'
  ).join('')+'</div>';
 }
 function civicCard(item,index){

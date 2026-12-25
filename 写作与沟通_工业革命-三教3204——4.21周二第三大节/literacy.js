@@ -13,7 +13,7 @@ const advancedAsr=Object.fromEntries(data.advanced.items.flatMap(item=>item.exam
 // 页面展示归纳语句（summary），课堂原话（text）仅在证据抽屉展示；时间统一 hh:mm。
 function literacyEvidenceRows(item,index,kind){
  return '<div class="content-examples">'+item.examples.map((example,exampleIndex)=>
-   '<button type="button" class="content-example" data-literacy-'+kind+'="'+index+'" data-example="'+exampleIndex+'" aria-label="查看'+escapeHTML(item.name)+' '+mmss(example.time)+' '+escapeHTML(item.name)+'课堂证据：'+escapeHTML(example.summary??example.text)+'"><span class="content-time"><img src="assets/figma/content-img.svg" width="14" height="14" alt=""><time>'+mmss(example.time)+'</time></span><span class="content-example-copy">'+escapeHTML(example.summary??example.text)+'</span>'+(kind==='civic'?'<span class="literacy-civic-category" data-category="'+escapeHTML(example.category||'')+'">'+escapeHTML(example.category||'')+'</span>':'')+</button>'
+   '<button type="button" class="content-example" data-literacy-'+kind+'="'+index+'" data-example="'+exampleIndex+'" aria-label="查看'+escapeHTML(item.name)+' '+mmss(example.time)+' '+escapeHTML(item.name)+'课堂证据：'+escapeHTML(example.summary??example.text)+'"><span class="content-time"><img src="assets/figma/content-img.svg" width="14" height="14" alt=""><time>'+mmss(example.time)+'</time></span><span class="content-example-copy">'+escapeHTML(example.summary??example.text)+'</span>'+(kind==='civic'?'<span class="literacy-civic-category" data-category="'+escapeHTML(example.category||'')+'">'+escapeHTML(example.category||'')+'</span>':'')+'</button>'
  ).join('')+'</div>';
 }
 function civicCard(item,index){

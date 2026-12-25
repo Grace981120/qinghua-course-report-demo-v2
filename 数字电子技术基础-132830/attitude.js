@@ -15,6 +15,8 @@ const standSegments=postureSegmentsByType('StandUp'),sitSegments=postureSegments
 data.posture=[{name:'站立',seconds:postureSeconds(standSegments),segments:standSegments,color:'#1d70f2'},{name:'走动',seconds:0,segments:[],color:'#00cc7e'},{name:'就坐',seconds:postureSeconds(sitSegments),segments:sitSegments,color:'#e545d2'}];
 // 依据真实占比生成 donut 弧（跳过 0% 段），供图表与点击命中共用。
 const postureArcs=(()=>{let cursor=0;const arcs=[];data.posture.forEach((p,i)=>{const percent=p.seconds/data.duration*100;if(percent<=0)return;arcs.push({index:i,name:p.name,color:p.color,start:cursor,percent,end:cursor+percent});cursor+=percent;});return arcs;})();
+const postureTotal=data.posture.reduce((sum,p)=>sum+p.seconds,0);
+export const seatedText=postureTotal ? '教师就坐时长占三类姿态合计时长的 '+Math.round((data.posture.find(p=>p.name==='就坐')?.seconds||0)/postureTotal*100)+'%。' : '未识别到教师姿态，无法计算占比。';
 
 const insight = text => `<div class="attitude-insight"><img src="assets/figma/attitude-img111111.svg" alt="" width="16" height="16"><p>${text}</p></div>`;
 const sectionHead = (id,title,hint='') => `<div class="section-heading"><h2 id="${id}-title">${title}</h2>${hint?`<span class="section-hint">${hint}</span>`:''}</div>`;
