@@ -32,7 +32,7 @@ export const attitudeData = {
       "value": "规范",
       "status": "正常",
       "time": "全课节",
-      "detail": "着装规范度 10，教师穿着得体且规范。"
+      "detail": "教师着装规范。"
     },
     {
       "label": "敏感词",
@@ -95,7 +95,7 @@ export const attitudeData = {
       "name": "教师着装",
       "status": "正常",
       "observation": "教师穿着得体且规范。",
-      "summary": "观测点「着装是否得体」结果 A级（10分），教师着装规范。",
+      "summary": "教师着装规范。",
       "examples": []
     },
     {
@@ -117,7 +117,7 @@ export const attitudeData = {
     {
       "id": "bodylanguage",
       "name": "肢体语言",
-      "status": "可提升",
+      "status": "单一",
       "observation": "教师活跃动作时长占比为 15.15%。",
       "summary": "活跃动作占比 15.15%；该指标仅反映可识别的活跃动作。",
       "examples": []

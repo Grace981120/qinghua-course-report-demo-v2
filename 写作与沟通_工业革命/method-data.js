@@ -56,9 +56,9 @@ export const methodData =
     {
       "id": "teaching-methods",
       "name": "教学方法",
-      "observation": "识别 3 类有独立目的的教学活动，共 5 处",
+      "observation": "本节课采用4种教学方法，共开展5次教学活动。",
       "status": "有证据",
-      "summary": "本课堂识别启发式追问、真实案例辨析与讨论式教学等有证据的教学活动。"
+      "summary": "教师通过启发式追问、真实案例辨析和课堂讨论组织教学。"
     }
   ],
   // 第十轮整改（2026-12-25）：teachingMethods/homework examples 的 text 改总结性语句（主页面显示），

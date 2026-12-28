@@ -3,11 +3,10 @@
 #attitude .attitude-abnormal-row{display:grid;grid-template-columns:76px minmax(0,1fr) 42px;align-items:center;gap:16px;min-width:680px;margin:0 0 16px;color:var(--secondary);font-size:13px;line-height:20px}
 #attitude .attitude-abnormal-label{white-space:nowrap}
 #attitude .attitude-abnormal-track{position:relative;height:16px;border-radius:3px;background:#f1f3f6}
-#attitude .attitude-abnormal-gap{display:none}
 #attitude .attitude-abnormal-track button{position:absolute;top:0;width:max(10px,1%);height:100%;padding:0;border-radius:3px;background:var(--abnormal-color);transform-origin:center;z-index:1}
 #attitude .attitude-abnormal-track button:hover,#attitude .attitude-abnormal-track button:focus-visible{transform:scaleY(1.35);filter:brightness(1.05);box-shadow:0 2px 7px #24396230}
 #attitude .attitude-abnormal-count{text-align:right;white-space:nowrap;color:var(--secondary)}
 #attitude .attitude-abnormal-axis{display:grid;grid-template-columns:76px minmax(0,1fr) 42px;gap:16px;min-width:680px;color:var(--muted);font-size:12px;line-height:20px;white-space:nowrap}
 #attitude .attitude-abnormal-axis>div{display:flex;justify-content:space-between}
 @media(max-width:700px){#attitude .attitude-abnormal-row,#attitude .attitude-abnormal-axis{min-width:620px;grid-template-columns:64px minmax(0,1fr) 36px;gap:12px}#attitude .attitude-abnormal-axis{font-size:11px}}
-@media print{#attitude .attitude-abnormal-timeline{overflow:visible}#attitude .attitude-abnormal-row,#attitude .attitude-abnormal-axis{min-width:0}#attitude .attitude-abnormal-track button,#attitude .attitude-abnormal-gap{print-color-adjust:exact}}
+@media print{#attitude .attitude-abnormal-timeline{overflow:visible}#attitude .attitude-abnormal-row,#attitude .attitude-abnormal-axis{min-width:0}#attitude .attitude-abnormal-track button{print-color-adjust:exact}}

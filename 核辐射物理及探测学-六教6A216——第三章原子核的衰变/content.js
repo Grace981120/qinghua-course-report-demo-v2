@@ -1,4 +1,4 @@
-import {contentData as data} from './content-data.js?v=chapter3-review-20261231';
+import {contentData as data} from './content-data.js?v=subject-time-v2';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {initGoalEvidenceDrawer} from './goal-evidence.js?v=goal-tabs-20261214';
 import {initContentEvidenceDrawer} from './content-evidence.js?v=chapter3-review-20261231';
@@ -33,7 +33,7 @@ function practiceEvidenceTopics(){
   });
 }
 function renderPracticeEvidence(topic,groupIndex,topicIndex){
-  return `<div class="practice-evidence-cases">${topic.cases.map(item=>`<article class="practice-evidence-case"><p class="practice-evidence-summary">${escapeHTML(item.title)}<span class="content-example-type is-${item.type==='生活'?'life':'production'}">${escapeHTML(item.type)}</span></p><div class="practice-evidence-asr">${item.asrRows.filter(row=>String(row.text||'').trim()).map(row=>`<button type="button" class="goal-evidence-item practice-evidence-row" data-evidence-time="${timeSeconds(row.time)}" data-group="${groupIndex}" data-topic="${topicIndex}" data-example="${row.exampleIndex}" aria-label="播放 ${recordingTime(timeSeconds(row.time))} 的课堂原文"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${recordingTime(timeSeconds(row.time))}</time></span><span class="goal-evidence-quote">${escapeHTML(row.text)}</span></button>`).join('')}</div></article>`).join('')}</div>`;
+  return `<div class="practice-evidence-cases">${topic.cases.map(item=>`<article class="practice-evidence-case"><div class="practice-evidence-asr">${item.asrRows.filter(row=>String(row.text||'').trim()).map(row=>`<button type="button" class="goal-evidence-item practice-evidence-row" data-evidence-time="${timeSeconds(row.time)}" data-group="${groupIndex}" data-topic="${topicIndex}" data-example="${row.exampleIndex}" aria-label="播放 ${recordingTime(timeSeconds(row.time))} 的课堂原文"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${recordingTime(timeSeconds(row.time))}</time></span><span class="goal-evidence-quote">${escapeHTML(row.text)}</span></button>`).join('')}</div></article>`).join('')}</div>`;
 }
 function outcomeMap(kind) {
   const goals=kind==='goals';
@@ -111,7 +111,7 @@ function depthBreadthTable() {
   return `<div class="content-depth-table-wrap"><table class="content-depth-table"><caption class="sr-only">内容深度与广度：从浅到深展示各层级知识点</caption><colgroup><col class="content-depth-scale-col"><col class="content-depth-level-col"><col></colgroup><thead><tr><th scope="col">深度</th><th scope="col">层级</th><th scope="col">广度</th></tr></thead><tbody>${rows}</tbody></table></div>`;
 }
 function knowledgeErrorCards() {
-  if(!data.knowledgeErrors.length) return `<p class="content-depth-empty">本节课未发现知识性错误。</p>`;
+  if(!data.knowledgeErrors.length) return '';
   return `<div class="content-depth-grid content-error-grid">${data.knowledgeErrors.map((error,index)=>`<button type="button" class="content-depth-card content-error-card" data-error-index="${index}" aria-label="查看 ${recordingTime(timeSeconds(error.time))} 的待核对表述：${escapeHTML(error.title)}"><span class="content-time content-depth-time"><img src="${asset('img')}" width="14" height="14" alt=""><time>${recordingTime(timeSeconds(error.time))}</time></span><strong>${escapeHTML(error.title)}</strong><span class="content-error-source ${error.source==='PPT'?'is-ppt':'is-asr'}">${escapeHTML(error.source)}</span></button>`).join('')}</div>`;
 }
 export function initContent({openDialog,navigate}) {
@@ -130,15 +130,14 @@ export function initContent({openDialog,navigate}) {
     {value:data.goals.length,unit:'项',label:'教学目标',target:'goals'},
     {value:data.challenges.length,unit:'项',label:'教学重难点',target:'challenges'},
     {value:data.practice.reduce((total,practice)=>total+practice.examples.length,0),unit:'次',label:'理论联系实际',target:'practice'},
-    {value:new Set(data.depthBreadth.map(point=>point.depth)).size,unit:'个层级',label:'内容深度',target:'depth-breadth'},
-    {value:data.depthBreadth.length,unit:'个知识点',label:'内容广度',target:'depth-breadth'},
-    {value:data.knowledgeErrors.length,unit:'处',label:'知识性错误待核对',target:'knowledge-errors',tone:data.knowledgeErrors.length?'attention':''},
+    {value:data.depthBreadth.length,unit:'个',label:'内容深度与广度',target:'depth-breadth'},
+    {value:data.knowledgeErrors.length,unit:'处',label:'知识性错误',target:'knowledge-errors',tone:data.knowledgeErrors.length?'attention':''},
     {value:data.features.reduce((total,feature)=>total+feature.examples.length,0),unit:'次',label:'学科特点',target:'features'}
   ];
   const contents={
     goals:data.goalGroups.length?outcomeMap('goals'):'',
     challenges:data.challenges.length?outcomeMap('challenges'):'',
-    features:`<div class="content-feature-grid">${data.features.map((f,i)=>`<article class="content-detail-card"><div class="content-card-heading"><h3>${escapeHTML(f.name)}</h3><span class="content-card-count">${f.examples.length} 条</span></div>${f.examples.length?exampleRows(f.examples,'features',i):emptyNote('当前课程未识别到可核验事件。')}</article>`).join('')}</div>`,
+    features:`<div class="content-feature-grid">${data.features.map((f,i)=>`<article class="content-detail-card"><div class="content-card-heading"><h3>${escapeHTML(f.name)}</h3><span class="content-card-count">${f.examples.length} 条</span></div>${f.examples.length?exampleRows(f.examples,'features',i):''}</article>`).join('')}</div>`,
     practice:`<div class="content-practice-grid">${data.practice.map((p,i)=>`<article class="content-detail-card"><span class="content-label">知识</span><div class="content-card-heading"><h3>${escapeHTML(p.knowledge)}</h3><span class="content-card-count">${p.examples.length} 条</span></div><span class="content-label">案例</span>${exampleRows(p.examples,'practice',i)}</article>`).join('')}</div>`,
     'depth-breadth':depthBreadthTable(),
     'knowledge-errors':knowledgeErrorCards()

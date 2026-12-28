@@ -3,7 +3,7 @@ export const attitudeData = {
   "description": "着装规范、无迟到早退，课堂无敏感词与异常行为；学生区域巡堂不足，肢体语言较少。",
   "score": 75.7,
   "duration": 9249,
-  "summary": "教师按时上课、按时离开，着装规范；课堂无敏感词，教师异常行为 0 次；教师活跃动作时长占比 8.86%，巡堂轨迹集中于讲台区域，学生区域介入不足。",
+  "summary": "教师按时上课、准时下课，着装规范；课堂无敏感词，教师异常行为 0 次；教师活跃动作时长占比 8.86%，巡堂轨迹集中于讲台区域，学生区域介入不足。",
   "sensitiveTerms": [],
   "basics": [
     {
@@ -15,7 +15,7 @@ export const attitudeData = {
     },
     {
       "label": "教师离开",
-      "value": "按时离开",
+      "value": "准时下课",
       "status": "正常",
       "time": "17:03",
       "detail": "2026-12-21 17:03 离开教室，准时下课。"
@@ -32,7 +32,7 @@ export const attitudeData = {
       "value": "规范",
       "status": "正常",
       "time": "全课节",
-      "detail": "着装规范度 10，教师着装得体、符合课堂场景。"
+      "detail": "教师着装规范。"
     },
     {
       "label": "敏感词",
@@ -76,7 +76,7 @@ export const attitudeData = {
     {
       "id": "dress",
       "name": "教师着装",
-      "observation": "着装规范度 10，教师着装得体、符合课堂场景",
+      "observation": "教师穿着得体且规范。",
       "status": "正常"
     },
     {
@@ -95,7 +95,7 @@ export const attitudeData = {
       "id": "bodylanguage",
       "name": "肢体语言",
       "observation": "活跃动作时长占比 8.86%，教师肢体语言较少",
-      "status": "较少"
+      "status": "单一"
     },
     {
       "id": "patrol",
@@ -112,7 +112,7 @@ export const attitudeData = {
     {
       "id": "abnormal",
       "name": "教师异常行为",
-      "observation": "看手机、接打电话和吸烟共0次，课堂行为正常。",
+      "observation": "课堂行为正常。",
       "status": "正常"
     }
   ],

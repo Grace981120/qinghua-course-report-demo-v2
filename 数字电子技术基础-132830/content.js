@@ -1,4 +1,4 @@
-import {contentData as data} from './content-data.js?v=dz132830-20261225-r11';
+import {contentData as data} from './content-data.js?v=subject-time-v2';
 import {renderDimensionSummary} from './dimension-summary.js?v=dz132830-20261225-r11';
 import {initGoalEvidenceDrawer} from './goal-evidence.js?v=dz132830-20261225-r11';
 import {initContentEvidenceDrawer} from './content-evidence.js?v=dz132830-20261225-r11';
@@ -33,7 +33,7 @@ function practiceEvidenceTopics(){
   });
 }
 function renderPracticeEvidence(topic,groupIndex,topicIndex){
-  return `<div class="practice-evidence-cases">${topic.cases.map(item=>`<article class="practice-evidence-case"><p class="practice-evidence-summary">${escapeHTML(item.title)}<span class="content-example-type is-${item.type==='生活'?'life':'production'}">${escapeHTML(item.type)}</span></p><div class="practice-evidence-asr">${item.asrRows.filter(row=>String(row.text||'').trim()).map(row=>`<button type="button" class="goal-evidence-item practice-evidence-row" data-evidence-time="${timeSeconds(row.time)}" data-group="${groupIndex}" data-topic="${topicIndex}" data-example="${row.exampleIndex}" aria-label="播放 ${row.time} 的课堂原文"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${escapeHTML(row.time)}</time></span><span class="goal-evidence-quote">${escapeHTML(row.text)}</span></button>`).join('')}</div></article>`).join('')}</div>`;
+  return `<div class="practice-evidence-cases">${topic.cases.map(item=>`<article class="practice-evidence-case"><div class="practice-evidence-asr">${item.asrRows.filter(row=>String(row.text||'').trim()).map(row=>`<button type="button" class="goal-evidence-item practice-evidence-row" data-evidence-time="${timeSeconds(row.time)}" data-group="${groupIndex}" data-topic="${topicIndex}" data-example="${row.exampleIndex}" aria-label="播放 ${row.time} 的课堂原文"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${escapeHTML(row.time)}</time></span><span class="goal-evidence-quote">${escapeHTML(row.text)}</span></button>`).join('')}</div></article>`).join('')}</div>`;
 }
 function outcomeMap(kind) {
   const goals=kind==='goals';

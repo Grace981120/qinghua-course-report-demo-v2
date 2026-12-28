@@ -1,18 +1,18 @@
 import {courseData} from './course-data.js?v=133000-20261225-r12';
 import {mergedReportData} from './merged-report-data.js?v=133000-20261225-r12';
-import {literacyData} from './literacy-data.js?v=133000-20261225-r12';
-import {initLiteracy} from './assets/dimension4-bundle.js';
+import {literacyData} from './literacy-data.js?v=outer-label-v1';
+import {initLiteracy} from './assets/dimension4-bundle.js?v=civic-labels-v1';
 import {effectData} from './effect-data.js?v=133000-20261225-r12';
 import {initEffect} from './effect.js?v=133000-20261225-r12';
-import {methodData} from './method-data.js?v=interaction-20261231-v1';
-import {initMethod, teachingMethodCount} from './method.js?v=st-percent-fix-v1';
-import {contentData} from './content-data.js?v=interaction-20261231-v1';
-import {initContent} from './content.js?v=interaction-20261231-v1-evidence-index-v1';
-import {attitudeData} from './attitude-data.js?v=133000-20261225-r12';
-import {initAttitude,seatedText} from './attitude.js?v=management-interaction-fix-v1';
+import {methodData} from './method-data.js?v=board-empty-v2';
+import {initMethod, teachingMethodCount} from './method.js?v=board-seconds-v4';
+import {contentData} from './content-data.js?v=knowledge-normal-v3';
+import {initContent} from './content.js?v=skill-empty-v1';
+import {attitudeData} from './attitude-data.js?v=sensitive-clean-v2';
+import {initAttitude,seatedText} from './attitude.js?v=management-match-v1';
 import {initReportSectionNav} from './report-section-nav.js?v=133000-20261225-r12';
 import {initAiAssistant} from './ai-assistant.js?v=133000-20261225-r12';
-import {rubricData} from './rubric-data.js?v=interaction-20261231-v1';
+import {rubricData} from './rubric-data.js?v=subject-count-v3';
 
 const rubricDimensionScore = dimensionIndex => {
   let score = 0, max = 0;

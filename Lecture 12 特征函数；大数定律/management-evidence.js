@@ -88,7 +88,7 @@ export function initManagementEvidenceDrawer({events,types,duration}) {
   seek.addEventListener('input',()=>seekTo(seek.value));
   video.addEventListener('click',()=>{if(video.paused)video.play().catch(()=>{});else video.pause();});
   for(const type of ['loadedmetadata','timeupdate','play','pause','seeked','ended'])video.addEventListener(type,update);
-  backdrop.addEventListener('click',close);
+
   drawer.addEventListener('keydown',event=>{
     const tab=event.target.closest?.('[data-management-tab]');
     if(tab&&['ArrowLeft','ArrowRight','Home','End'].includes(event.key)){event.preventDefault();const current=Number(tab.dataset.managementTab),count=types.length+1,next=event.key==='Home'?0:event.key==='End'?count-1:(current+(event.key==='ArrowRight'?1:-1)+count)%count;selectType(next-1,true);return;}

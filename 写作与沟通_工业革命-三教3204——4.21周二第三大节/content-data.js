@@ -404,7 +404,7 @@ export const contentData = {
     {
       "id": "features",
       "name": "学科特点",
-      "observation": "本节课提及学科思维3次、跨学科联系1次，未提及学科历史和学科前沿。教师借助记忆实验说明信息分类对写作的作用。",
+      "observation": "未提及学科思维；未提及跨学科联系；未提及学科历史；未提及学科前沿",
       "status": "有证据",
       "summary": "本节课提及学科思维3次、跨学科联系1次，未提及学科历史和学科前沿。教师借助记忆实验说明信息分类对写作的作用。"
     },
@@ -427,7 +427,7 @@ export const contentData = {
       "name": "知识性错误",
       "observation": "无知识性错误",
       "status": "正常",
-      "summary": "无知识性错误"
+      "summary": "本节课未发现知识性错误。"
     }
   ]
 };

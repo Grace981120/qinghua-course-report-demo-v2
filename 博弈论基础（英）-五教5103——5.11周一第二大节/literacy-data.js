@@ -15,12 +15,12 @@ export const literacyData = {
           {
             "time": "33:43",
             "text": "教师通过黄金周制度调整与政协政策建议案例，激发学生的政治认同",
-            "category": "职业修养"
+            "category": "政治认同"
           },
           {
             "time": "35:43",
             "text": "教师通过政协委员依法起诉维权案例，培养学生的法治意识",
-            "category": "职业修养"
+            "category": "法治意识"
           },
           {
             "time": "20:07",
@@ -30,7 +30,7 @@ export const literacyData = {
           {
             "time": "121:20",
             "text": "教师通过市场监管与企业守法博弈案例，培养学生的法治意识与社会责任感",
-            "category": "职业修养"
+            "category": "法治意识"
           },
           {
             "time": "129:39",
@@ -45,12 +45,12 @@ export const literacyData = {
           {
             "time": "33:12",
             "text": "教师通过黄金周制度调整与政协政策建议案例，激发学生的政治认同",
-            "category": "职业修养"
+            "category": "政治认同"
           },
           {
             "time": "38:26",
             "text": "教师通过政协委员依法起诉维权案例，培养学生的法治意识",
-            "category": "职业修养"
+            "category": "法治意识"
           },
           {
             "time": "17:44",
@@ -60,7 +60,7 @@ export const literacyData = {
           {
             "time": "121:20",
             "text": "教师通过市场监管与企业守法博弈案例，培养学生的法治意识与社会责任感",
-            "category": "职业修养"
+            "category": "法治意识"
           },
           {
             "time": "128:47",
@@ -75,12 +75,12 @@ export const literacyData = {
           {
             "time": "29:51",
             "text": "教师通过黄金周制度调整与政协政策建议案例，激发学生的政治认同",
-            "category": "职业修养"
+            "category": "政治认同"
           },
           {
             "time": "38:20",
             "text": "教师通过政协委员依法起诉维权案例，培养学生的法治意识",
-            "category": "职业修养"
+            "category": "法治意识"
           },
           {
             "time": "17:48",
@@ -90,7 +90,7 @@ export const literacyData = {
           {
             "time": "123:04",
             "text": "教师通过市场监管与企业守法博弈案例，培养学生的法治意识与社会责任感",
-            "category": "职业修养"
+            "category": "法治意识"
           },
           {
             "time": "131:09",
@@ -105,12 +105,12 @@ export const literacyData = {
           {
             "time": "33:43",
             "text": "教师通过黄金周制度调整与政协政策建议案例，激发学生的政治认同",
-            "category": "职业修养"
+            "category": "政治认同"
           },
           {
             "time": "35:43",
             "text": "教师通过政协委员依法起诉维权案例，培养学生的法治意识",
-            "category": "职业修养"
+            "category": "法治意识"
           },
           {
             "time": "19:12",
@@ -120,7 +120,7 @@ export const literacyData = {
           {
             "time": "121:20",
             "text": "教师通过市场监管与企业守法博弈案例，培养学生的法治意识与社会责任感",
-            "category": "职业修养"
+            "category": "法治意识"
           },
           {
             "time": "128:47",

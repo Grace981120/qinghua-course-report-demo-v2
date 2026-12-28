@@ -1,4 +1,4 @@
-import {contentData as data} from './content-data.js?v=gt511r11-copy-20261225';
+import {contentData as data} from './content-data.js?v=subject-time-v2';
 import {renderDimensionSummary} from './dimension-summary.js?v=gt511r11-copy-20261225';
 import {initGoalEvidenceDrawer} from './goal-evidence.js?v=goal-asr-7b';
 import {initContentEvidenceDrawer} from './content-evidence.js?v=gt511r11-copy-20261225';
@@ -33,7 +33,7 @@ function practiceEvidenceTopics(){
   });
 }
 function renderPracticeEvidence(topic,groupIndex,topicIndex){
-  return `<div class="practice-evidence-cases">${topic.cases.map(item=>`<article class="practice-evidence-case"><p class="practice-evidence-summary">${escapeHTML(item.title)}<span class="content-example-type is-${item.type==='生活'?'life':'production'}">${escapeHTML(item.type)}</span></p><div class="practice-evidence-asr">${item.asrRows.map(row=>{const seconds=timeSeconds(row.time);return `<button type="button" class="goal-evidence-item practice-evidence-row" data-evidence-time="${seconds}" data-group="${groupIndex}" data-topic="${topicIndex}" data-example="${row.exampleIndex}" aria-label="播放 ${recordingTime(seconds)} 的课堂原文"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${recordingTime(seconds)}</time></span><span class="goal-evidence-quote">${escapeHTML(row.text||ASR_FALLBACK)}</span></button>`;}).join('')}</div></article>`).join('')}</div>`;
+  return `<div class="practice-evidence-cases">${topic.cases.map(item=>`<article class="practice-evidence-case"><div class="practice-evidence-asr">${item.asrRows.map(row=>{const seconds=timeSeconds(row.time);return `<button type="button" class="goal-evidence-item practice-evidence-row" data-evidence-time="${seconds}" data-group="${groupIndex}" data-topic="${topicIndex}" data-example="${row.exampleIndex}" aria-label="播放 ${recordingTime(seconds)} 的课堂原文"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${recordingTime(seconds)}</time></span><span class="goal-evidence-quote">${escapeHTML(row.text||ASR_FALLBACK)}</span></button>`;}).join('')}</div></article>`).join('')}</div>`;
 }
 function outcomeMap(kind) {
   const goals=kind==='goals';
@@ -136,7 +136,7 @@ export function initContent({openDialog,navigate}) {
     {value:data.challenges.length,unit:'项',label:'教学重难点',target:'challenges'},
     {value:data.practice.reduce((total,p)=>total+p.examples.length,0),unit:'次',label:'理论联系实际',target:'practice'},
     {value:data.depthBreadth.length,unit:'个',label:'内容深度与广度',target:'depth-breadth'},
-    {value:data.knowledgeErrors.length,unit:'次',label:'知识性错误',target:'knowledge-errors',tone:'attention'},
+    {value:data.knowledgeErrors.length,unit:'处',label:'知识性错误',target:'knowledge-errors',tone:'attention'},
     {value:data.features.reduce((total,feature)=>total+feature.examples.length,0),unit:'次',label:'学科特点',target:'features'}
   ];
   const contents={

@@ -9,7 +9,24 @@ export const literacyData = {
   civic: {
     title: '课程思政',
     summary: '本课堂未识别到具有明确育人指向的课程思政讲授事件。',
-    items: []
+    items: [
+      {
+        "name": "思政元素讲授的丰富性",
+        "examples": []
+      },
+      {
+        "name": "思政元素与专业知识的融合性",
+        "examples": []
+      },
+      {
+        "name": "思政元素融合的适切性",
+        "examples": []
+      },
+      {
+        "name": "课程思政教学的情景性",
+        "examples": []
+      }
+    ]
   },
   advanced: {
     title: '高阶性、创新性与挑战度',

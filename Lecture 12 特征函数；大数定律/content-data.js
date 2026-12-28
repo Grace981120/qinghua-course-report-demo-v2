@@ -578,7 +578,7 @@ export const contentData = {
     {
       "id": "features",
       "name": "学科特点",
-      "observation": "本课堂学科思维 377 秒；核验学科思维 4 处、学科历史 3 处、学科前沿 2 处、跨学科联系 1 处",
+      "observation": "未提及学科思维；未提及跨学科联系；未提及学科历史；未提及学科前沿",
       "status": "有证据",
       "summary": "课堂体现概率论特有的极限刻画与收敛性分析，建议补充大数定律的学科史背景。"
     },
@@ -603,7 +603,7 @@ export const contentData = {
       "name": "知识性错误",
       "observation": "无知识性错误",
       "status": "正常",
-      "summary": "无知识性错误。"
+      "summary": "本节课未发现知识性错误。"
     }
   ],
   "goalEvidence": [[190, 215, 338], [7637, 7718], [8784, 8793], [8350, 8361, 8367]]

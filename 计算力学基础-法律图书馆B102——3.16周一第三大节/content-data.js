@@ -380,7 +380,7 @@ export const contentData = {
       "name": "知识性错误",
       "status": "正常",
       "observation": "本课堂未识别到知识性错误。",
-      "summary": "本课堂内容讲授未识别到知识性错误。"
+      "summary": "本节课未发现知识性错误。"
     }
   ]
 };

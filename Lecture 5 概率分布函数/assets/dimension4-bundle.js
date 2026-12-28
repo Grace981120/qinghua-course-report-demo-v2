@@ -7,7 +7,24 @@ var literacyData = {
   civic: {
     title: "\u8BFE\u7A0B\u601D\u653F",
     summary: "\u672C\u8BFE\u5802\u672A\u8BC6\u522B\u5230\u5177\u6709\u660E\u786E\u80B2\u4EBA\u6307\u5411\u7684\u8BFE\u7A0B\u601D\u653F\u8BB2\u6388\u4E8B\u4EF6\u3002",
-    items: []
+    items: [
+      {
+        "name": "思政元素讲授的丰富性",
+        "examples": []
+      },
+      {
+        "name": "思政元素与专业知识的融合性",
+        "examples": []
+      },
+      {
+        "name": "思政元素融合的适切性",
+        "examples": []
+      },
+      {
+        "name": "课程思政教学的情景性",
+        "examples": []
+      }
+    ]
   },
   advanced: {
     title: "\u9AD8\u9636\u6027\u3001\u521B\u65B0\u6027\u4E0E\u6311\u6218\u5EA6",
@@ -1390,7 +1407,7 @@ function initAnalysisEvidenceDrawer({ id, title, groups, showTabs = true, render
     return `<span>${recordingTime(t)}</span>`;
   }).join("")}</div><div class="goal-evidence-track"><span class="goal-evidence-playhead" aria-hidden="true"></span><div class="goal-evidence-markers" aria-label="${escapeHTML2(title)}\u8BC1\u636E\u65F6\u95F4\u70B9">${records.map((record) => `<button type="button" class="goal-evidence-marker" data-evidence-time="${record.time}" data-group="${record.groupIndex}" data-topic="${record.topicIndex}" data-example="${record.exampleIndex}" style="left:${(record.time / recordingData.duration * 100).toFixed(2)}%" aria-label="\u5B9A\u4F4D\u5230 ${recordingTime(record.time)}\uFF0C${escapeHTML2(groups[record.groupIndex].topics[record.topicIndex].title)}" title="${recordingTime(record.time)}"></button>`).join("")}</div></div></div></div>
       ${showTabs ? `<div class="goal-evidence-tabs" role="tablist" aria-label="${escapeHTML2(title)}\u5206\u7C7B">${groups.map((group, index) => `<button type="button" role="tab" id="${prefix}-tab-${index}" data-analysis-tab="${index}" aria-controls="${prefix}-section-${index}" aria-selected="${index === 0}" tabindex="${index === 0 ? 0 : -1}">${escapeHTML2(group.label)}</button>`).join("")}</div>` : ""}
-      <div class="goal-evidence-content">${groups.map((group, groupIndex) => `<section class="goal-evidence-section" id="${prefix}-section-${groupIndex}" ${showTabs ? `role="tabpanel" aria-labelledby="${prefix}-tab-${groupIndex}"` : ""} ${groupIndex ? "hidden" : ""}>${group.topics.map((topic, topicIndex) => `<div class="analysis-evidence-topic" data-analysis-topic="${groupIndex}-${topicIndex}">${topic.kicker ? `<span class="analysis-evidence-kicker">${escapeHTML2(topic.kicker)}</span>` : ""}<h3>${escapeHTML2(topic.title)}${topic.tag ? `<span class="analysis-evidence-topic-tag" data-category="${escapeHTML2(topic.tag)}">${escapeHTML2(topic.tag)}</span>` : ""}</h3>${renderTopic?.(topic, groupIndex, topicIndex) ?? `<div class="goal-evidence-list">${topic.examples.map((example, exampleIndex) => `<button type="button" class="goal-evidence-item" data-evidence-time="${timeSeconds(example.time)}" data-group="${groupIndex}" data-topic="${topicIndex}" data-example="${exampleIndex}" aria-label="\u64AD\u653E ${recordingTime(timeSeconds(example.time))} \u7684${escapeHTML2(topic.title)}\u8BFE\u5802\u8BC1\u636E"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">\u25B6</span><time>${recordingTime(timeSeconds(example.time))}</time><span class="goal-evidence-topic-label">${escapeHTML2(topic.title)}</span></span><span class="goal-evidence-quote">${escapeHTML2(evidenceQuote(example))}</span></button>`).join("")}</div>`}</div>`).join("")}</section>`).join("")}</div>
+      <div class="goal-evidence-content">${groups.map((group, groupIndex) => `<section class="goal-evidence-section" id="${prefix}-section-${groupIndex}" ${showTabs ? `role="tabpanel" aria-labelledby="${prefix}-tab-${groupIndex}"` : ""} ${groupIndex ? "hidden" : ""}>${group.topics.map((topic, topicIndex) => `<div class="analysis-evidence-topic" data-analysis-topic="${groupIndex}-${topicIndex}">${topic.kicker ? `<span class="analysis-evidence-kicker">${escapeHTML2(topic.kicker)}</span>` : ""}<h3>${escapeHTML2(topic.title)}${topic.tag ? `<span class="analysis-evidence-topic-tag" data-category="${escapeHTML2(topic.tag)}">${escapeHTML2(topic.tag)}</span>` : ""}</h3>${renderTopic?.(topic, groupIndex, topicIndex) ?? `<div class="goal-evidence-list">${topic.examples.map((example, exampleIndex) => `<button type="button" class="goal-evidence-item" data-evidence-time="${timeSeconds(example.time)}" data-group="${groupIndex}" data-topic="${topicIndex}" data-example="${exampleIndex}" aria-label="\u64AD\u653E ${recordingTime(timeSeconds(example.time))} \u7684${escapeHTML2(topic.title)}\u8BFE\u5802\u8BC1\u636E"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">\u25B6</span><time>${recordingTime(timeSeconds(example.time))}</time></span><span class="goal-evidence-quote">${escapeHTML2(evidenceQuote(example))}</span></button>`).join("")}</div>`}</div>`).join("")}</section>`).join("")}</div>
     </aside>`);
   const drawer = document.getElementById(`${prefix}-drawer`);
   const backdrop = document.querySelector(`[data-analysis-backdrop="${id}"]`);
@@ -2869,7 +2886,7 @@ function advancedCard(item, index) {
   return '<article class="content-detail-card" id="literacy-advanced-' + index + '"><div class="content-card-heading"><h3>' + escapeHTML3(item.name) + '</h3><span class="content-card-count">' + item.examples.length + " \u6761</span></div>" + body + "</article>";
 }
 function civicSection() {
-  return '<section class="card section" id="literacy-values" aria-labelledby="literacy-values-title"><div class="section-heading"><h2 id="literacy-values-title">' + escapeHTML3(literacyData.civic.title) + '</h2></div><div class="attitude-insight"><img src="' + asset("ai") + '" width="16" height="16" alt=""><p>' + escapeHTML3(literacyData.civic.summary) + '</p></div><div class="content-feature-grid">' + literacyData.civic.items.map(civicCard).join("") + "</div></section>";
+  return '<section class="card section" id="literacy-values" aria-labelledby="literacy-values-title"><div class="section-heading"><h2 id="literacy-values-title">' + escapeHTML3(literacyData.civic.title) + '</h2></div><div class="attitude-insight"><img src="' + asset("ai") + '" width="16" height="16" alt=""><p>' + escapeHTML3((literacyData.civic.items.find(item => item.name.includes('丰富性')) || literacyData.civic.items[0])?.examples?.length ? literacyData.civic.summary : '建议教师在教学中融入家国情怀、社会责任、文化自信等育人元素，实现知识传授、能力培养与价值引领的有机统一。') + '</p></div><div class="content-feature-grid">' + literacyData.civic.items.map(civicCard).join("") + "</div></section>";
 }
 function initLiteracy({ openDialog }) {
   const root = document.querySelector("#literacy");
@@ -2892,7 +2909,7 @@ function initLiteracy({ openDialog }) {
       <div class="section-heading"><h2 id="literacy-analysis-title">\u6559\u5B66\u7D20\u517B</h2></div>
       <div class="attitude-insight"><img src="${asset("ai")}" width="16" height="16" alt=""><p>${literacyData.insight}</p></div>
       <div class="literacy-skill-grid">${skillSections.map((s) => `<article class="content-detail-card" id="literacy-${s.id}" aria-labelledby="literacy-${s.id}-title">
-        <div class="content-card-heading"><h3 id="literacy-${s.id}-title">${s.name}</h3><span class="content-card-count">${s.examples.length} \u6761</span></div><p class="literacy-card-summary">${s.summary}</p>
+        <div class="content-card-heading"><h3 id="literacy-${s.id}-title">${s.name}</h3><span class="content-card-count">${s.examples.length} \u6761</span></div><p class="literacy-card-summary">${s.id==='collaboration' && !s.examples.length ? '课堂缺乏小组协作任务，不利于培养学生团队合作的能力，建议设置小组学习任务或项目，培养学生有效沟通、协作解决问题的能力。' : s.id==='communication' && !s.examples.length ? '本课节为学生提供的口头或书面表达观点的机会较少，建议增加互动环节，鼓励学生清晰、准确、有条理地表达自己的理解和见解。' : s.summary}</p>
         <div class="content-examples">${s.examples.map((e, i) => `<button class="content-example" data-literacy-example="${s.id}" data-example="${i}" aria-label="\u67E5\u770B${s.name} ${e.time}\u8BFE\u5802\u8BC1\u636E\uFF1A${escapeHTML3(e.text)}"><span class="content-time"><img src="${asset("clock")}" width="14" height="14" alt=""><time>${e.time}</time></span><span>${escapeHTML3(e.text)}</span></button>`).join("")}</div>
       </article>`).join("")}</div>
     </section>

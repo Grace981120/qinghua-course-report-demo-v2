@@ -1,9 +1,9 @@
 // 博弈论基础（英）-五教5103——5.11周一第二大节 课程真实数据
 export const attitudeData = {
-  "description": "按时上课、按时离开，着装得体且规范，无敏感词；识别到看手机行为 4 次，肢体语言较为单一，学生区域巡堂占比 0%。",
+  "description": "按时上课、准时下课，着装得体且规范，无敏感词；识别到看手机行为 4 次，肢体语言较为单一，学生区域巡堂占比 0%。",
   "score": 70.0,
   "duration": 9243,
-  "summary": "教师按时上课、按时离开，着装得体且规范，课堂无敏感词；识别到看手机行为 4 次，肢体语言较为单一，教师全程位于讲台区域、未识别到学生区域巡堂。",
+  "summary": "教师按时上课、准时下课，着装得体且规范，课堂无敏感词；识别到看手机行为 4 次，肢体语言较为单一，教师全程位于讲台区域、未识别到学生区域巡堂。",
   "sensitiveTerms": [],
   "basics": [
     {
@@ -15,7 +15,7 @@ export const attitudeData = {
     },
     {
       "label": "教师离开",
-      "value": "按时离开",
+      "value": "准时下课",
       "status": "正常",
       "time": "154:03",
       "detail": "计划下课时间18:30，教师离开教室时间18:30，准时下课。"
@@ -103,7 +103,7 @@ export const attitudeData = {
     {
       "id": "sensitive",
       "name": "敏感词",
-      "observation": "课堂语言健康，无敏感词",
+      "observation": "课堂语言健康，无敏感词。",
       "status": "正常"
     },
     {
@@ -133,7 +133,7 @@ export const attitudeData = {
     {
       "id": "abnormal",
       "name": "教师异常行为",
-      "observation": "看手机 4 次、接打电话 0 次、吸烟 0 次。",
+      "observation": "课堂中出现看手机4次，接打电话0次，吸烟0次。",
       "status": "需关注"
     }
   ],

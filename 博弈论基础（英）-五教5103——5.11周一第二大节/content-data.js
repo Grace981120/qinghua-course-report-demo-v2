@@ -441,7 +441,7 @@ export const contentData = {
     {
       "id": "features",
       "name": "学科特点",
-      "observation": "学科思维 3 次；学科历史 1 次；跨学科联系 5 次；学科前沿 2 次",
+      "observation": "未提及学科思维；未提及跨学科联系；未提及学科历史；未提及学科前沿",
       "status": "有证据",
       "summary": "课堂体现博弈论特有的存在性定理与策略空间逻辑，跨学科引用军事、历史、体育与政治学案例，建议补充学科前沿显性介绍。"
     },
@@ -464,7 +464,7 @@ export const contentData = {
       "name": "知识性错误",
       "observation": "未发现知识性错误",
       "status": "正常",
-      "summary": "本课堂未发现知识性错误。"
+      "summary": "本节课未发现知识性错误。"
     }
   ]
 };

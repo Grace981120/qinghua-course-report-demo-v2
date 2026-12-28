@@ -52,9 +52,9 @@ export const methodData =
     {
       "id": "teaching-methods",
       "name": "教学方法",
-      "observation": "识别 3 类有独立目的的教学活动",
+      "observation": "本节课采用3种教学方法。",
       "status": "有证据",
-      "summary": "本节课互动类型为讲授型，衰变纲图算例、基态判据追问与势垒穿透投票等教学活动均有课堂证据。"
+      "summary": "本节课以讲授为主，结合衰变纲图算例、基态判据追问与势垒穿透投票。"
     }
   ],
   "teachingMethods": [

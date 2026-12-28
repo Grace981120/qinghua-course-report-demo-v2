@@ -52,9 +52,9 @@ export const methodData = {
   {
    "id": "teaching-methods",
    "name": "教学方法",
-   "observation": "本课堂识别 4 类有独立目的的教学活动",
+   "observation": "本节课采用5种教学方法。",
    "status": "有证据",
-   "summary": "任务驱动、讨论式、启发式、案例教学均有课堂语音证据，任务与状态机设计流程高度适配；学生自主完成成果的证据相对较弱。"
+   "summary": "教师采用讲授法、任务驱动、讨论式、启发式和案例教学，紧扣状态机设计流程。"
   }
  ],
  // 规则 §759：examples 改为 text（模型归纳总结）+ asr（原文逐字，仅抽屉渲染）；平台无此块 explanation，总结经上下文核实

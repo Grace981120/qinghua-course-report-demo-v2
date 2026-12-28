@@ -7,7 +7,7 @@ var literacyData = {
   "insight": "\u8BFE\u7A0B\u601D\u653F\u81EA\u7136\u878D\u5165\u623F\u5730\u4EA7\u6848\u4F8B\u3001\u4F20\u7EDF\u6587\u5316\u9610\u91CA\u3001\u5DE5\u7A0B\u4F26\u7406\u4E0E\u594B\u6597\u6545\u4E8B\uFF0C\u8986\u76D6\u653F\u6CBB\u8BA4\u540C\u3001\u6587\u5316\u7D20\u517B\u3001\u804C\u4E1A\u9053\u5FB7\u3001\u5BB6\u56FD\u60C5\u6000\uFF1B\u5BA1\u8FA9\u601D\u7EF4\u7A81\u51FA\uFF0C\u901A\u8FC7\u6982\u5FF5\u5F20\u529B\u3001\u7406\u8BBA\u8FB9\u754C\u3001\u8303\u5F0F\u5BF9\u6BD4\u6301\u7EED\u5F15\u5BFC\uFF1B\u5B66\u751F\u56DE\u7B54\u591A\u4E3A\u7B80\u77ED\u5E94\u7B54\uFF0C\u5408\u4F5C\u80FD\u529B\u672A\u8BC6\u522B\u5230\u3002\u5EFA\u8BAE\u8865\u5145\u5C0F\u7EC4\u4EFB\u52A1\uFF1A\u5206\u7EC4\u5BF9\u6BD4\u5206\u6790\u9AD8\u7AEF\u697C\u5E02\u706B\u7206\u80CC\u540E\u7684\u653F\u7B56\u3001\u6280\u672F\u4E0E\u4EBA\u53E3\u56E0\u7D20\uFF0C\u5F62\u6210\u89C2\u70B9\u9648\u8FF0\u3002",
   "civic": {
     "title": "\u8BFE\u7A0B\u601D\u653F",
-    "summary": "\u672C\u8282\u8BFE\u8BC6\u522B\u5230 4 \u4E2A\u8BFE\u7A0B\u601D\u653F\u6848\u4F8B\uFF0C\u8986\u76D6\u653F\u6CBB\u8BA4\u540C\u3001\u6587\u5316\u7D20\u517B\u3001\u804C\u4E1A\u4FEE\u517B\u4E0E\u5BB6\u56FD\u60C5\u6000\u56DB\u7C7B\u5143\u7D20\u3002",
+    "summary": "教师从住房选择谈到传统安居观念，结合内力图绘制说明工程实践对基本功的要求，并用马拉松比喻个人成长需要长期积累。",
     "items": [
       {
         "name": "\u601D\u653F\u5143\u7D20\u8BB2\u6388\u7684\u4E30\u5BCC\u6027",
@@ -15,26 +15,26 @@ var literacyData = {
           {
             "time": "00:04:19",
             "text": "\u90A3\u4E48\u5B83\u662F\u5728\u6DEE\u6D77\u4E2D\u8DEF\u5462\uFF1F\u53BB\u5E74\u53BB\u5E74\u5E94\u8BE5\u662F\u6211\u5FD8\u4E86\u662F\u4E94\u4E00\u8FD8\u662F\u4E00\u65B0\u5F00\u76D8\u7684\u4E00\u4E2A\u522B\u5885\u9879\u76EE\uFF0C\u90A3\u91CC\u9762\u7684\u522B\u5885\u4E00\u5171\u53EA\u6709\u4E0D\u5230\u4E8C\u5341\u5957\u3002\u6BCF\u4E00\u5957\u7684\u4EF7\u683C\uFF0C\u90FD\u5728\u4E24\u4EBF\u4EE5\u4E0A\u3002",
-            "category": "\u653F\u6CBB\u8BA4\u540C",
-            "summary": "\u4ECB\u7ECD\u6DEE\u6D77\u4E2D\u8DEF\u9AD8\u7AEF\u522B\u5885\u9879\u76EE\uFF08\u4E0D\u8DB3\u4E8C\u5341\u5957\u3001\u5355\u5957\u4E24\u4EBF\u4EE5\u4E0A\uFF09\u7684\u5E02\u573A\u60C5\u51B5"
+            "category": "职业修养",
+            "summary": "教师从住房选择谈到传统安居观念，结合内力图绘制说明工程实践对基本功的要求，并用马拉松比喻个人成长需要长期积累。"
           },
           {
             "time": "00:08:03",
             "text": "\u662F\u5417\uFF1F\u4F1A\u5728\u5317\u4EAC\u4E70\u623F\u5417\uFF1F\u4F60\u8981\u5728\u5317\u4EAC\u8FC7\u65E5\u5B50\u7684\u8BDD\uFF0C\u5176\u5B9E\u662F\u4F1A\u7684\uFF0C\u56E0\u4E3A\u4F60\u73B0\u5728\u5E74\u7EAA\u8FD8\u5C0F\uFF0C\u4F60\u73B0\u5728\u5462\u662F\u4E8C\u5341\u5C81\u8FD9\u4E2A\u5E74\u9F84\u6BB5\uFF0C\u5BF9\u5427\uFF0C\u4F60\u8FD8\u6CA1\u6709\u8FC7\u4EC0\u4E48\u3002\u5BF9\u8C61\uFF0C\u6709\u4E86\u4E08\u6BCD\uFF0C\u5A18\uFF0C\u6709\u4E86\u5CB3\u7236\u3002\u7136\u5373\u5C06\u8981\u6709\u5B69\u5B50\uFF0C\u4F60\u8FD8\u6CA1\u6709\uFF0C\u8FD9\u79CD\u5C31\u662F\u4E2D\u5E74\u4EBA\u7A33\u5B9A\u5B9A\u4E0B\u6765\u7684\u8FD9\u79CD\u611F\u53D7\u3002\u90A3\u4E48\u4E2D\u56FD\u4EBA\u4F20\u7EDF\u7684\u7406\u5FF5\u91CC\u9762\u5462\uFF0C\u5C31\u662F\u4E70\u623F\u5730\uFF0C\u56E0\u4E3A\u4F60\u770B\u5C01\u5EFA\u793E\u4F1A\u8C01\u6709\u94B1\u5462\uFF1F",
-            "category": "\u6587\u5316\u7D20\u517B",
-            "summary": "\u56F4\u7ED5\u300C\u4E70\u5730\u5EFA\u623F\u300D\u7684\u4F20\u7EDF\u89C2\u5FF5\u4E0E\u4EBA\u751F\u4E0D\u540C\u9636\u6BB5\u7684\u7A33\u5B9A\u9700\u6C42\u5C55\u5F00\u8BA8\u8BBA"
+            "category": "文化素养",
+            "summary": "教师从住房选择谈到传统安居观念，结合内力图绘制说明工程实践对基本功的要求，并用马拉松比喻个人成长需要长期积累。"
           },
           {
             "time": "00:45:19",
             "text": "\u597D\u4E86\uFF0C\u8FD9\u4E2A\u95EE\u9898\u662F\u6700\u7B80\u5355\u7684\uFF0C\u6211\u8BB2\u7684\u6BD4\u8F83\u7EC6\u3002\u8FD9\u91CC\u9762\u5305\u62EC\u4E00\u4E2A\uFF0C\u5C31\u3002\u5224\u5B9A\u8FD9\u4E2A\u5F2F\u56FE\u5F62\u72B6\u5229\u7528\u524D\u9762\u4E03\u53E5\u8BDD\uFF0C\u5BF9\u5427\uFF1F\u7B2C\u4E8C\u4E2A\u662F\u5BF9\u4E8E\u5F2F\u5177\u56FE\u548C\u7B80\u529B\u56FE\u753B\u6CD5\u7684\u8FD9\u79CD\u8868\u793A\u65B9\u6CD5\u3002\u8FD9\u4E2A\u65B9\u6CD5\u3002\u5341\u4E5D\u4E16\u7EAA\u7684\u65F6\u5019\u7531\u8FD9\u4F4D\u5361\u5C14\u5E93\u5C14\u66FC\u63D0\u51FA\u6765\u7684\uFF0C\u4ECE\u800C\u4F7F\u5F97\u672A\u6765\u51E0\u767E\u5E74\u7684\u5DE5\u7A0B\u5E08\u90FD\u6DF1\u53D7\u5176\u5BB3\u800C\u8981\u53BB\u5B66\u4E60\u600E\u4E48\u6837\u3002",
-            "category": "\u804C\u4E1A\u4FEE\u517B",
-            "summary": "\u56DE\u987E\u4EE5\u300C\u4E03\u53E5\u8BDD\u300D\u5224\u5B9A\u5F2F\u77E9\u56FE\u5F62\u72B6\u7684\u65B9\u6CD5\u53CA\u8BE5\u753B\u6CD5\u7684\u63D0\u51FA\u5386\u53F2"
+            "category": "职业修养",
+            "summary": "教师从住房选择谈到传统安居观念，结合内力图绘制说明工程实践对基本功的要求，并用马拉松比喻个人成长需要长期积累。"
           },
           {
             "time": "00:50:43",
             "text": "\u6211\u7684\u540C\u5B66\uFF0C\u6211\u662F\u4E00\u4E5D\u4E5D\u5E74\u5165\u5B66\u3002\u7136\u540E\u4E4B\u540E\u7684\u8BDD\uFF0C\u5E94\u8BE5\u662F\u524D\u4E24\u5E74\uFF0C\u6211\u4EEC\u6709\u4E00\u4E2A\u6BD5\u4E1A\u4E8C\u5341\u5E74\u7684\u8FD9\u4E2A\u6267\u3002\u7136\u540E\u5F53\u65F6\u5462\uFF0C\u7CFB\u91CC\u5C31\u8BA9\u6211\u53BB\u7EC4\u7EC7\u4ED6\u4EEC\u6D3B\u52A8\uFF0C\u7EC4\u7EC7\u4ED6\u4EEC\u6D3B\u52A8\uFF0C\u9886\u5BFC\u8FD8\u6CA1\u6765\uFF0C\u6211\u5C31\u662F\u7EC4\u4ED6\u4EEC\u804A\u5929\u513F\u561B\uFF0C\u6211\u5C31\u5148\u95EE\u4ED6\u4EEC\u3002",
-            "category": "\u5BB6\u56FD\u60C5\u6000",
-            "summary": "\u5206\u4EAB\u7EC4\u7EC7\u6BD5\u4E1A\u4E8C\u5341\u5E74\u6821\u53CB\u8FD4\u6821\u4EA4\u6D41\u6D3B\u52A8\u7684\u7ECF\u5386"
+            "category": "职业修养",
+            "summary": "教师从住房选择谈到传统安居观念，结合内力图绘制说明工程实践对基本功的要求，并用马拉松比喻个人成长需要长期积累。"
           }
         ]
       },
@@ -44,14 +44,14 @@ var literacyData = {
           {
             "time": "00:50:31",
             "text": "\u8FD9\u662F\u6240\u6709\u641E\u8FD9\u4E2A\u6562\u5EFA\u529B\u5B66\u7684\uFF0C\u6240\u6709\u641E\u571F\u6728\u5DE5\u7A0B\u7684\u4EBA\u8111\u5B50\u91CC\u90FD\u4F1A\u6DF1\u6DF1\u5370\u4E0A\u7684\u8FD9\u6837\u4E00\u4E2A\u6570\u5B57\u3002",
-            "category": "\u804C\u4E1A\u4FEE\u517B",
-            "summary": "\u5F3A\u8C03\u571F\u6728\u5DE5\u7A0B\u4E13\u4E1A\u57FA\u7840\u7ED3\u8BBA\u5728\u4ECE\u4E1A\u8005\u5FC3\u4E2D\u7684\u6DF1\u523B\u5730\u4F4D"
+            "category": "职业修养",
+            "summary": "教师从住房选择谈到传统安居观念，结合内力图绘制说明工程实践对基本功的要求，并用马拉松比喻个人成长需要长期积累。"
           },
           {
             "time": "00:46:34",
             "text": "\u4ECA\u5929\u5728\u8FD9\u5802\u8BFE\u4E0A\u4F60\u53EF\u4EE5\u6162\u6162\u60A0\u60A0\u7684\u753B\uFF0C\u90A3\u4E48\u5F53\u4F60\u51FA\u4E86\u8FD9\u4E2A\u6559\u5BA4\u7684\u95E8\u4E4B\u540E\u3002",
-            "category": "\u804C\u4E1A\u4FEE\u517B",
-            "summary": "\u5BF9\u6BD4\u8BFE\u5802\u5185\u5BBD\u677E\u7684\u7ED8\u56FE\u8282\u594F\u4E0E\u8D70\u51FA\u6559\u5BA4\u540E\u7684\u5DE5\u7A0B\u5B9E\u8DF5\u8981\u6C42"
+            "category": "职业修养",
+            "summary": "教师从住房选择谈到传统安居观念，结合内力图绘制说明工程实践对基本功的要求，并用马拉松比喻个人成长需要长期积累。"
           }
         ]
       },
@@ -61,14 +61,14 @@ var literacyData = {
           {
             "time": "00:46:41",
             "text": "\u4F60\u5C31\u4E0D\u53EF\u4EE5\u6162\u60A0\u60A0\u7684\u753B\uFF0C\u4F60\u5C31\u9700\u8981\u95ED\u7740\u773C\u775B\u4E00\u4E0B\u5C31\u80FD\u628A\u5B83\u4EEC\u7684\u5F62\u72B6\u80FD\u753B\u51FA\u6765\uFF0C\u8FD9\u5C31\u662F\u5DE5\u7A0B\u4E0A\u7684\u611F\u77E5\u548C\u8BA4\u77E5\u3002",
-            "category": "\u804C\u4E1A\u4FEE\u517B",
-            "summary": "\u8981\u6C42\u95ED\u7740\u773C\u775B\u4E5F\u80FD\u5FEB\u901F\u753B\u51FA\u5185\u529B\u56FE\u5F62\u72B6\uFF0C\u5F62\u6210\u5DE5\u7A0B\u611F\u77E5\u4E0E\u8BA4\u77E5"
+            "category": "职业修养",
+            "summary": "教师从住房选择谈到传统安居观念，结合内力图绘制说明工程实践对基本功的要求，并用马拉松比喻个人成长需要长期积累。"
           },
           {
             "time": "00:53:17",
             "text": "\u597D\u5566\uFF0C\u4F11\u606F\u4E94\u5206\u949F\u5427\uFF0C\u4F11\u606F\u4E94\u5206\u949F\u7684\u65F6\u5019\u628A\u8FD9\u4E2A\u56FE\u5C31\u753B\u4E00\u4E0B\u3002",
-            "category": "\u804C\u4E1A\u4FEE\u517B",
-            "summary": "\u5B89\u6392\u4E94\u5206\u949F\u4F11\u606F\u5E76\u5B8C\u6210\u5185\u529B\u56FE\u7ED8\u5236\u7EC3\u4E60"
+            "category": "职业修养",
+            "summary": "教师从住房选择谈到传统安居观念，结合内力图绘制说明工程实践对基本功的要求，并用马拉松比喻个人成长需要长期积累。"
           }
         ]
       },
@@ -78,8 +78,8 @@ var literacyData = {
           {
             "time": "00:52:14",
             "text": "\u4EBA\u751F\u662F\u4E2A\u5F88\u5947\u5999\u7684\u4E8B\u60C5\uFF0C\u5B83\u662F\u4E2A\u9A6C\u62C9\u677E\uFF0C\u4E0D\u662F\u54EA\u4E00\u5929\u5C31\u622A\u6B62\u3002",
-            "category": "\u804C\u4E1A\u4FEE\u517B",
-            "summary": "\u4EE5\u9A6C\u62C9\u677E\u6BD4\u55BB\u4EBA\u751F\u4E0E\u6210\u957F\u662F\u957F\u671F\u8FC7\u7A0B\u800C\u975E\u4E00\u8E74\u800C\u5C31"
+            "category": "职业修养",
+            "summary": "教师从住房选择谈到传统安居观念，结合内力图绘制说明工程实践对基本功的要求，并用马拉松比喻个人成长需要长期积累。"
           }
         ]
       }
@@ -6233,7 +6233,7 @@ function advancedCard(item, index) {
   return '<article class="content-detail-card" id="literacy-advanced-' + index + '"><div class="content-card-heading"><h3>' + escapeHTML3(item.name) + '</h3><span class="content-card-count">' + item.examples.length + " \u6761</span></div>" + body + "</article>";
 }
 function civicSection() {
-  return '<section class="card section" id="literacy-values" aria-labelledby="literacy-values-title"><div class="section-heading"><h2 id="literacy-values-title">' + escapeHTML3(literacyData.civic.title) + '</h2></div><div class="attitude-insight"><img src="' + asset("ai") + '" width="16" height="16" alt=""><p>' + escapeHTML3(literacyData.civic.summary) + '</p></div><div class="content-feature-grid">' + literacyData.civic.items.map(civicCard).join("") + "</div></section>";
+  return '<section class="card section" id="literacy-values" aria-labelledby="literacy-values-title"><div class="section-heading"><h2 id="literacy-values-title">' + escapeHTML3(literacyData.civic.title) + '</h2></div><div class="attitude-insight"><img src="' + asset("ai") + '" width="16" height="16" alt=""><p>' + escapeHTML3((literacyData.civic.items.find(item => item.name.includes('丰富性')) || literacyData.civic.items[0])?.examples?.length ? literacyData.civic.summary : '建议教师在教学中融入家国情怀、社会责任、文化自信等育人元素，实现知识传授、能力培养与价值引领的有机统一。') + '</p></div><div class="content-feature-grid">' + literacyData.civic.items.map(civicCard).join("") + "</div></section>";
 }
 function initLiteracy({ openDialog }) {
   const root = document.querySelector("#literacy");
@@ -6256,8 +6256,8 @@ function initLiteracy({ openDialog }) {
       <div class="section-heading"><h2 id="literacy-analysis-title">\u6559\u5B66\u7D20\u517B</h2></div>
       <div class="attitude-insight"><img src="${asset("ai")}" width="16" height="16" alt=""><p>${literacyData.insight}</p></div>
       <div class="literacy-skill-grid">${skillSections.map((s) => `<article class="content-detail-card" id="literacy-${s.id}" aria-labelledby="literacy-${s.id}-title">
-        <div class="content-card-heading"><h3 id="literacy-${s.id}-title">${s.name}</h3><span class="content-card-count">${s.examples.length} \u6761</span></div><p class="literacy-card-summary">${s.summary}</p>
-        <div class="content-examples">${s.examples.length ? s.examples.map((e, i) => `<button class="content-example" data-literacy-example="${s.id}" data-example="${i}" aria-label="\u67E5\u770B${s.name} ${evidenceTimeMS(e.time)}\u8BFE\u5802\u8BC1\u636E\uFF1A${escapeHTML3(e.summary)}"><span class="content-time"><img src="${asset("clock")}" width="14" height="14" alt=""><time>${evidenceTimeMS(e.time)}</time></span><span>${escapeHTML3(e.summary)}</span></button>`).join("") : `<span class="literacy-skill-empty">${escapeHTML3(s.empty || "\u5F53\u524D\u8BFE\u7A0B\u672A\u8BC6\u522B\u5230\u53EF\u6838\u9A8C\u4E8B\u4EF6")}</span>`}</div>
+        <div class="content-card-heading"><h3 id="literacy-${s.id}-title">${s.name}</h3><span class="content-card-count">${s.examples.length} \u6761</span></div><p class="literacy-card-summary">${s.id==='collaboration' && !s.examples.length ? '课堂缺乏小组协作任务，不利于培养学生团队合作的能力，建议设置小组学习任务或项目，培养学生有效沟通、协作解决问题的能力。' : s.id==='communication' && !s.examples.length ? '本课节为学生提供的口头或书面表达观点的机会较少，建议增加互动环节，鼓励学生清晰、准确、有条理地表达自己的理解和见解。' : s.summary}</p>
+        ${s.examples.length ? `<div class="content-examples">${s.examples.map((e, i) => `<button class="content-example" data-literacy-example="${s.id}" data-example="${i}" aria-label="\u67E5\u770B${s.name} ${evidenceTimeMS(e.time)}\u8BFE\u5802\u8BC1\u636E\uFF1A${escapeHTML3(e.summary)}"><span class="content-time"><img src="${asset("clock")}" width="14" height="14" alt=""><time>${evidenceTimeMS(e.time)}</time></span><span>${escapeHTML3(e.summary)}</span></button>`).join("")}</div>` : ""}
       </article>`).join("")}</div>
     </section>
     <section class="card section" id="literacy-advanced" aria-labelledby="literacy-advanced-title">

@@ -139,7 +139,7 @@ export const rubricData =
         "points": [
           {
             "name": "下装类型",
-            "performance": "教师穿着得体且规范。",
+            "performance": "教师穿着及膝以下裤子/裙子。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -168,7 +168,7 @@ export const rubricData =
         "points": [
           {
             "name": "敏感词（涉黄/涉政/涉暴）次数",
-            "performance": "敏感词0次。",
+            "performance": "无敏感词",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -207,7 +207,7 @@ export const rubricData =
         "points": [
           {
             "name": "看手机、接打电话以及吸烟次数",
-            "performance": "看手机、接打电话和吸烟共3次。",
+            "performance": "教师看手机、接打电话和吸烟共3次",
             "scored": true,
             "score": 5.0,
             "max": 10,
@@ -246,7 +246,7 @@ export const rubricData =
         "points": [
           {
             "name": "关注课堂秩序（考勤、纪律管理）次数",
-            "performance": "关注课堂秩序1次。",
+            "performance": "关注课堂秩序1次",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -267,7 +267,7 @@ export const rubricData =
           },
           {
             "name": "关注学习状态（提醒学生看黑板/屏幕、提醒学生看书/教材、提醒学生做笔记）次数",
-            "performance": "关注学习状态0次。",
+            "performance": "未关注",
             "scored": true,
             "score": 3.0,
             "max": 10,
@@ -501,7 +501,7 @@ export const rubricData =
         "points": [
           {
             "name": "教学内容深度",
-            "performance": "涵盖概念介绍、计算运用与模态辨析，识别 18 个实质展开的知识点。",
+            "performance": "本节知识点深度覆盖记忆、运用、发现3个层级。",
             "scored": false,
             "score": null,
             "max": null,
@@ -512,7 +512,7 @@ export const rubricData =
           },
           {
             "name": "教学内容广度",
-            "performance": "覆盖几何构造分析、多余约束与自由度、位移模态、矩阵位移法等知识主题。",
+            "performance": "本节共识别18个知识点，覆盖几何构造分析、多余约束与自由度、位移模态、矩阵位移法等知识主题。",
             "scored": false,
             "score": null,
             "max": null,
@@ -577,7 +577,7 @@ export const rubricData =
           {
             "name": "使用四何提问模型(4MAT)的类型数",
             "performance": "使用2类四何提问模型",
-            "scored": false,
+            "scored": true,
             "score": 8.0,
             "max": 10,
             "matchedGrade": "B",
@@ -608,7 +608,7 @@ export const rubricData =
           {
             "name": "使用布鲁姆类型数",
             "performance": "使用3类布鲁姆提问",
-            "scored": false,
+            "scored": true,
             "score": 10.0,
             "max": 10,
             "matchedGrade": "A",
@@ -638,7 +638,7 @@ export const rubricData =
           },
           {
             "name": "平均教师侯答时间",
-            "performance": "5秒以上",
+            "performance": "详见图表",
             "scored": false,
             "score": null,
             "max": null,
@@ -649,7 +649,7 @@ export const rubricData =
           },
           {
             "name": "平均学生应答时间",
-            "performance": "5-15秒",
+            "performance": "详见图表",
             "scored": false,
             "score": null,
             "max": null,
@@ -660,7 +660,7 @@ export const rubricData =
           },
           {
             "name": "教师评价类型",
-            "performance": "具体肯定",
+            "performance": "使用1种类型评价",
             "scored": false,
             "score": null,
             "max": null,
@@ -668,31 +668,9 @@ export const rubricData =
             "grades": [],
             "sourceRow": 29,
             "reason": "未配置评分档位"
-          },
-          {
-            "name": "对学生的表现给予及时的反馈和评价",
-            "performance": "教师对学生表现给予具体肯定反馈3次。",
-            "scored": false,
-            "score": 10.0,
-            "max": 10,
-            "matchedGrade": "A",
-            "grades": [
-              {
-                "level": "A",
-                "condition": "x>0 分钟",
-                "score": 10.0
-              },
-              {
-                "level": "D",
-                "condition": "x≤0分钟",
-                "score": 8.0
-              }
-            ],
-            "sourceRow": 30
-          },
-          {
+          },{
             "name": "学生回答建构水平层级",
-            "performance": "本课堂未识别到回答构建分类数据",
+            "performance": "详见图表",
             "scored": false,
             "score": null,
             "max": null,
@@ -987,7 +965,7 @@ export const rubricData =
         "points": [
           {
             "name": "教师行为和学生行为的时间分布",
-            "performance": "教师行为和学生行为时间分布见图表",
+            "performance": "详见图表",
             "scored": false,
             "score": null,
             "max": null,
@@ -1034,7 +1012,7 @@ export const rubricData =
           {
             "name": "表达能力：提供机会让学生进行口头表达、书面表达的时长",
             "performance": "提及表达能力1次",
-            "scored": false,
+            "scored": true,
             "score": 10.0,
             "max": 10,
             "matchedGrade": "A",
@@ -1060,7 +1038,7 @@ export const rubricData =
           {
             "name": "合作能力：设计小组活动和合作任务，让学生共同解决和汇报的时长",
             "performance": "未提及",
-            "scored": false,
+            "scored": true,
             "score": 10.0,
             "max": 10,
             "matchedGrade": "A",
@@ -1077,10 +1055,18 @@ export const rubricData =
               }
             ],
             "sourceRow": 47
-          },
+          }
+        ]
+      },
+      {
+        "name": "课程思政",
+        "description": "结合专业知识开展课程思政教育",
+        "target": "values",
+        "defaultScored": false,
+        "points": [
           {
-            "name": "课程思政：思政元素讲授的时长",
-            "performance": "提及思政元素讲授11次",
+            "name": "思政元素的丰富性",
+            "performance": "提及课程思政11次",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -1106,8 +1092,8 @@ export const rubricData =
           },
           {
             "name": "思政元素与专业知识的融合性",
-            "performance": "提及思政元素与专业知识融合7次",
-            "scored": true,
+            "performance": "★★★★☆",
+            "scored": false,
             "score": 8.0,
             "max": 10,
             "matchedGrade": "B",
@@ -1137,7 +1123,7 @@ export const rubricData =
           },
           {
             "name": "思政元素融合的适切性",
-            "performance": "提及思政元素融合适切性6次",
+            "performance": "★★★★☆",
             "scored": false,
             "score": 8.0,
             "max": 10,
@@ -1168,7 +1154,7 @@ export const rubricData =
           },
           {
             "name": "课程思政教学的情景性",
-            "performance": "提及课程思政教学情景性4次",
+            "performance": "★★★☆☆",
             "scored": false,
             "score": 5.0,
             "max": 10,
@@ -1287,7 +1273,7 @@ export const rubricData =
         "points": [
           {
             "name": "整体参与度",
-            "performance": "无法评估（本报告不展示学生参与度、出勤与学习行为指标）",
+            "performance": "—",
             "scored": false,
             "score": 10.0,
             "max": 10,
@@ -1321,7 +1307,7 @@ export const rubricData =
         "points": [
           {
             "name": "学生出勤率",
-            "performance": "无法评估（本报告不展示学生参与度、出勤与学习行为指标）",
+            "performance": "—",
             "scored": false,
             "score": 5.0,
             "max": 10,
@@ -1352,7 +1338,7 @@ export const rubricData =
           },
           {
             "name": "学生迟到率",
-            "performance": "无法评估（本报告不展示学生参与度、出勤与学习行为指标）",
+            "performance": "—",
             "scored": false,
             "score": 10.0,
             "max": 10,
@@ -1383,7 +1369,7 @@ export const rubricData =
           },
           {
             "name": "学生早退率",
-            "performance": "无法评估（本报告不展示学生参与度、出勤与学习行为指标）",
+            "performance": "—",
             "scored": false,
             "score": 10.0,
             "max": 10,
@@ -1414,7 +1400,7 @@ export const rubricData =
           },
           {
             "name": "学生前排就坐率",
-            "performance": "无法评估（本报告不展示学生参与度、出勤与学习行为指标）",
+            "performance": "—",
             "scored": false,
             "score": 5.0,
             "max": 10,
@@ -1440,7 +1426,7 @@ export const rubricData =
           },
           {
             "name": "学生抬头率",
-            "performance": "无法评估（本报告不展示学生参与度、出勤与学习行为指标）",
+            "performance": "—",
             "scored": false,
             "score": 10.0,
             "max": 10,
@@ -1474,7 +1460,7 @@ export const rubricData =
         "points": [
           {
             "name": "运用听讲、阅读、视听、演示、讨论、实验、教给他人的类型数",
-            "performance": "无法评估（本报告不展示学生参与度、出勤与学习行为指标）",
+            "performance": "—",
             "scored": false,
             "score": null,
             "max": null,
@@ -1514,7 +1500,7 @@ export const rubricData =
         "points": [
           {
             "name": "看手机、睡觉、交头接耳、吃东西、随便走动、吸烟的次数",
-            "performance": "无法评估（本报告不展示学生参与度、出勤与学习行为指标）",
+            "performance": "—",
             "scored": false,
             "score": 5.0,
             "max": 10,
@@ -1553,7 +1539,7 @@ export const rubricData =
         "points": [
           {
             "name": "学生举手、站立、回头、书写行为的次数",
-            "performance": "无法评估（本报告不展示学生参与度、出勤与学习行为指标）",
+            "performance": "—",
             "scored": false,
             "score": null,
             "max": null,
@@ -1572,7 +1558,7 @@ export const rubricData =
         "points": [
           {
             "name": "学生积极、消极、平淡表情",
-            "performance": "无法评估（本报告不展示学生参与度、出勤与学习行为指标）",
+            "performance": "—",
             "scored": false,
             "score": null,
             "max": null,

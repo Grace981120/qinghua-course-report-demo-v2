@@ -21,7 +21,7 @@ export const attitudeData = {
     },
     {
       "label": "教师离开",
-      "value": "按时离开",
+      "value": "准时下课",
       "status": "正常",
       // time 为注册展示值：计划下课=实际上课起点+合并时长 6001 秒推算 13:00，与 §6.3/§17 三方对齐。
       "time": "13:00",
@@ -33,7 +33,7 @@ export const attitudeData = {
       "value": "规范",
       "status": "可提升",
       "time": "全课节",
-      "detail": "着装规范度 10，教师着装规范。"
+      "detail": "教师着装规范。"
     },
     {
       "label": "敏感词",
@@ -83,7 +83,7 @@ export const attitudeData = {
     {
       "id": "dress",
       "name": "教师着装",
-      "observation": "着装规范度 10，教师着装规范。",
+      "observation": "教师穿着得体且规范。",
       "status": "可提升"
     },
     {
@@ -122,7 +122,7 @@ export const attitudeData = {
       "id": "abnormal",
       "name": "教师异常行为",
       // 与 rubric performance 及 5.11/4.27 洞察同口径（§7.6 跨面一致、§9 同一份结果）。
-      "observation": "看手机 2 次，接打电话 0 次，吸烟 0 次。",
+      "observation": "课堂中出现看手机2次，接打电话0次，吸烟0次。",
       "status": "可提升"
     }
   ],

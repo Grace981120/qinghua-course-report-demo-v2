@@ -16,7 +16,7 @@ function literacyEvidenceButton(name,index,kind,count){
  return '<button type="button" class="literacy-card-evidence" data-literacy-'+kind+'="'+index+'" data-example="0" aria-label="查看'+escapeHTML(name)+'课堂证据，共 '+count+' 条">查看课堂证据 <span aria-hidden="true">›</span></button>';
 }
 function civicCard(item,index){
- const rows=item.examples.map((example,exampleIndex)=>'<button type="button" class="content-example literacy-evidence-row" data-literacy-civic="'+index+'" data-example="'+exampleIndex+'"><span class="content-time"><time>'+escapeHTML(example.time)+'</time></span><span class="content-example-copy">'+escapeHTML(summaryText(example))+'</span><span class="content-example-type is-civic">'+escapeHTML(example.category)+'</span></button>').join('');
+ const rows=item.examples.map((example,exampleIndex)=>'<button type="button" class="content-example literacy-evidence-row" data-literacy-civic="'+index+'" data-example="'+exampleIndex+'"><span class="content-time"><time>'+escapeHTML(example.time)+'</time></span><span class="content-example-copy">'+escapeHTML(summaryText(example))+'</span><span class="content-example-type is-civic" data-category="'+escapeHTML(example.category)+'">'+escapeHTML(example.category)+'</span></button>').join('');
  return '<article class="content-detail-card"><div class="content-card-heading"><h3>'+escapeHTML(item.name)+'</h3><span class="content-card-count">'+item.examples.length+' 条</span></div>'+(item.examples.length?'<div class="content-examples">'+rows+'</div>':'<p class="content-depth-empty">本节课未检测到相关内容。</p>')+'</article>';
 }
 function advancedCard(item,index){

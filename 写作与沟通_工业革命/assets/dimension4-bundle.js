@@ -2,11 +2,11 @@
 var literacyData = {
   "score": 92.5,
   "summary": "\u8BFE\u5802\u901A\u8FC7\u771F\u5B9E\u6848\u4F8B\u5F52\u56E0\u3001\u65B9\u6CD5\u8FF7\u601D\u89E3\u6784\u4E0E\u7530\u91CE\u4EFB\u52A1\u8BBE\u8BA1\u57F9\u517B\u5BA1\u8FA9\u601D\u7EF4\uFF0C\u8BB2\u8FF0\u5BA1\u8FA9\u601D\u7EF4 5 \u5206 13 \u79D2\u3001\u5408\u4F5C\u80FD\u529B 2 \u5206 04 \u79D2\u3002\u5EFA\u8BAE\u8865\u5145\u5B66\u751F\u53E3\u5934\u8868\u8FBE\u4E0E\u534F\u4F5C\u4EA7\u51FA\u7684\u53EF\u6838\u9A8C\u8BB0\u5F55\u3002",
-  "description": "\u5BA1\u8FA9\u601D\u7EF4\u4E0E\u5408\u4F5C\u4EFB\u52A1\u8BBE\u8BA1\u5747\u6709\u8BFE\u5802\u8BC1\u636E\u652F\u6491\uFF0C\u8868\u8FBE\u80FD\u529B\u4ECD\u6709\u63D0\u5347\u7A7A\u95F4\u3002",
+  "description": "审辩思维与合作任务设计均融入课堂教学，表达能力仍有提升空间。",
   "insight": "\u4EE5\u5DE5\u4E1A\u9769\u547D\u7814\u7A76\u65B9\u6CD5\u4E0E\u7530\u91CE\u8BBF\u8C08\u4E3A\u4E3B\u7EBF\u5C55\u5F00\u5BA1\u8FA9\u8BAD\u7EC3\u3001\u5408\u4F5C\u4EFB\u52A1\u8BBE\u8BA1\u4E0E\u8BFE\u7A0B\u601D\u653F\u878D\u5165\uFF1B\u672C\u8BFE\u5802\u672A\u8BC6\u522B\u5230\u5B66\u751F\u72EC\u7ACB\u53D1\u8A00\uFF0C\u5EFA\u8BAE\u5728\u63D0\u95EE\u4E0E\u4EFB\u52A1\u5E03\u7F6E\u73AF\u8282\u589E\u52A0\u5B66\u751F\u53E3\u5934\u8868\u8FBE\u4E0E\u534F\u4F5C\u4EA7\u51FA\u7684\u673A\u4F1A\u3002",
   "civic": {
     "title": "\u8BFE\u7A0B\u601D\u653F",
-    "summary": "\u672C\u8282\u8BC6\u522B\u51FA 4 \u6B21\u601D\u653F\u8BB2\u6388\uFF0C\u5747\u5C5E\u804C\u4E1A\u4FEE\u517B\u4E0E\u6587\u5316\u7D20\u517B\uFF0C\u5D4C\u5165\u53C2\u4E0E\u89C2\u5BDF\u3001\u8BBF\u8C08\u3001\u95EE\u5377\u53CA\u90AE\u4EF6\u89C4\u8303\u8BB2\u89E3\uFF0C\u4EE5\u5973\u6559\u5E08\u5B66\u8F66\u5E8A\u3001\u5F55\u97F3\u88AB\u62D2\u3001\u65E0\u4E3B\u9898\u90AE\u4EF6\u7B49\u4EB2\u5386\u6848\u4F8B\u5F15\u51FA\u6CBB\u5B66\u4F26\u7406\u4E0E\u6055\u9053\uFF0C\u878D\u5408\u81EA\u7136\u3002\u5EFA\u8BAE\u8BBF\u8C08\u793A\u8303\u73AF\u8282\u540E\u5B89\u6392\u4E00\u6B21\u6A21\u62DF\u8BBF\u8C08\uFF0C\u68C0\u67E5\u5B66\u751F\u80FD\u5426\u4E3B\u52A8\u8BF4\u660E\u5F55\u97F3\u540C\u610F\u4E0E\u5982\u5B9E\u8BB0\u5F55\u8981\u6C42\u4EE5\u6838\u9A8C\u6548\u679C\u3002",
+    "summary": "教师以进厂学车床和访谈经历说明实地研究的要求，强调录音前征得同意、整理时忠实记录，并引导学生尊重受访者。",
     "items": [
       {
         "name": "\u601D\u653F\u5143\u7D20\u8BB2\u6388\u7684\u4E30\u5BCC\u6027",
@@ -15,25 +15,25 @@ var literacyData = {
             "time": "31:26",
             "text": "\u5F15\u5165\u6700\u656C\u4F69\u7684\u8001\u5E08\u4F5C\u4E3A\u6CBB\u5B66\u699C\u6837\u6848\u4F8B\u3002",
             "asr": "\u6700\u8BA9\u6211\u656C\u4F69\u7684\u4E00\u4E2A\u8001\u5E08\uFF0C\u662F\u5230\u4E00",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "category": "职业修养"
           },
           {
             "time": "58:15",
             "text": "\u5F3A\u8C03\u5F55\u97F3\u5FC5\u987B\u53D6\u5F97\u8BBF\u8C08\u5BF9\u8C61\u540C\u610F\uFF0C\u8FD9\u662F\u91CD\u8981\u7684\u5B66\u672F\u4F26\u7406\u8981\u6C42\u3002",
             "asr": "\u5F55\u97F3\u8FD9\u4E2A\u5927\u5BB6\u8BB2\u7684\u6CA1\u9519\uFF0C\u5F55\u97F3\u4E00\u5B9A\u8981\u53D6\u5F97\u5BF9\u65B9\u7684\u540C\u610F\uFF0C\u8FD9\u662F\u5F88\u91CD\u8981\u7684\u4E00\u4E2A\u5B66\u672F\u4F26\u7406\u95EE\u3002",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "category": "职业修养"
           },
           {
             "time": "59:24",
             "text": "\u63D0\u9192\u6574\u7406\u8BBF\u8C08\u6750\u6599\u65F6\u4E0D\u5F97\u5BF9\u8BBF\u8C08\u6587\u672C\u505A\u4E3B\u89C2\u589E\u6539\u3002",
             "asr": "\u7136\u540E\u518D\u7136\u540E\uFF0C\u8FD9\u4E2A\u4F60\u56DE\u6765\u5C31\u5FEB\u8981\u505A\u4FE1\u606F\u7684\u6574\u7406\u54C8\uFF0C\u8FD9\u4E2A\u6574\u7406\u4E00\u5B9A\u6CE8\u610F\u4E86\uFF0C\u4E0D\u8981\u5BF9\u90A3\u4E2A\u8BBF\u8C08\u7684\u6587\u672C\u505A\u52A0\uFF0C\u5305\u62EC\u4F60\u8BB0\u7684\u8FC7\u7A0B\u91CC\u5934\uFF0C\u4F60\u4E0D\u8981\u6839\u636E\u81EA\u5DF1\u7684\u7406\u89E3\u53BB\u3002",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "category": "职业修养"
           },
           {
             "time": "96:25",
             "text": "\u4EE5\u5C06\u5FC3\u6BD4\u5FC3\u7684\u65B9\u5F0F\u8BF4\u660E\u8BBF\u8C08\u4E0E\u95EE\u5377\u90FD\u5E94\u5E73\u7B49\u5BF9\u5F85\u8BBF\u8C08\u5BF9\u8C61\u3002",
             "asr": "\u4F60\u60F3\u522B\u4EBA\u600E\u4E48\u6837\u5BF9\u5F85\u4F60\uFF0C\u90A3\u4F60\u4E5F\u600E\u4E48\u6837\u53BB\u5BF9\u5F85\u522B\u4EBA\uFF0C\u6240\u4EE5\u8FD9\u4E2A\u4E0D\u7BA1\u662F\u8BBF\u8C08\uFF0C\u505A\u95EE\u5377\u3002",
-            "category": "\u6587\u5316\u7D20\u517B"
+            "category": "职业修养"
           }
         ]
       },
@@ -44,25 +44,25 @@ var literacyData = {
             "time": "31:32",
             "text": "\u5F15\u7528\u8FDB\u5DE5\u5382\u8DDF\u5E08\u5085\u5B66\u8F66\u5E8A\u64CD\u4F5C\u7684\u793E\u4F1A\u5B66\u7814\u7A76\u4EB2\u5386\u6848\u4F8B\u3002",
             "asr": "\u793E\u4F1A\u5B66\u505A\u90A3\u79CD\u5DE5\u4E1A\u4F7F\u547D\u7684\u7814\u7A76\uFF0C\u5230\u5DE5\u5382\u91CC\u8DDF\u7740\u90A3\u4E2A\u5E08\u5085\u5B66\u90A3\u4E2A\u8F66\u5E8A\u7684\u64CD\u4F5C\u3002",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "category": "职业修养"
           },
           {
             "time": "58:15",
             "text": "\u5F3A\u8C03\u5F55\u97F3\u5FC5\u987B\u53D6\u5F97\u8BBF\u8C08\u5BF9\u8C61\u540C\u610F\uFF0C\u8FD9\u662F\u91CD\u8981\u7684\u5B66\u672F\u4F26\u7406\u8981\u6C42\u3002",
             "asr": "\u5F55\u97F3\u8FD9\u4E2A\u5927\u5BB6\u8BB2\u7684\u6CA1\u9519\uFF0C\u5F55\u97F3\u4E00\u5B9A\u8981\u53D6\u5F97\u5BF9\u65B9\u7684\u540C\u610F\uFF0C\u8FD9\u662F\u5F88\u91CD\u8981\u7684\u4E00\u4E2A\u5B66\u672F\u4F26\u7406\u95EE\u3002",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "category": "职业修养"
           },
           {
             "time": "59:24",
             "text": "\u63D0\u9192\u6574\u7406\u8BBF\u8C08\u6750\u6599\u65F6\u4E0D\u5F97\u5BF9\u8BBF\u8C08\u6587\u672C\u505A\u4E3B\u89C2\u589E\u6539\u3002",
             "asr": "\u7136\u540E\u518D\u7136\u540E\uFF0C\u8FD9\u4E2A\u4F60\u56DE\u6765\u5C31\u5FEB\u8981\u505A\u4FE1\u606F\u7684\u6574\u7406\u54C8\uFF0C\u8FD9\u4E2A\u6574\u7406\u4E00\u5B9A\u6CE8\u610F\u4E86\uFF0C\u4E0D\u8981\u5BF9\u90A3\u4E2A\u8BBF\u8C08\u7684\u6587\u672C\u505A\u52A0\uFF0C\u5305\u62EC\u4F60\u8BB0\u7684\u8FC7\u7A0B\u91CC\u5934\uFF0C\u4F60\u4E0D\u8981\u6839\u636E\u81EA\u5DF1\u7684\u7406\u89E3\u53BB\u3002",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "category": "职业修养"
           },
           {
             "time": "95:53",
             "text": "\u6307\u51FA\u8981\u8BA9\u53D7\u8BBF\u8005\u63A5\u53D7\u8BBF\u8C08\uFF0C\u81F3\u5C11\u5E94\u63D0\u524D\u628A\u63D0\u7EB2\u53D1\u7ED9\u5BF9\u65B9\u3002",
             "asr": "\u5982\u679C\u8BA9\u4F60\u7684\u8FD9\u4E2A\u53D7\u8BBF\u8005\u8FD9\u4E2A\u63A5\u53D7\u4F60\u7684\u8BBF\u8C08\uFF0C\u90A3\u4F60\u81F3\u5C11\u63D0\u524D\u628A\u63D0\u7EB2\u7ED9\u4EBA\u5BB6\u3002",
-            "category": "\u6587\u5316\u7D20\u517B"
+            "category": "职业修养"
           }
         ]
       },
@@ -73,13 +73,13 @@ var literacyData = {
             "time": "58:15",
             "text": "\u5F3A\u8C03\u5F55\u97F3\u5FC5\u987B\u53D6\u5F97\u8BBF\u8C08\u5BF9\u8C61\u540C\u610F\uFF0C\u8FD9\u662F\u91CD\u8981\u7684\u5B66\u672F\u4F26\u7406\u8981\u6C42\u3002",
             "asr": "\u5F55\u97F3\u8FD9\u4E2A\u5927\u5BB6\u8BB2\u7684\u6CA1\u9519\uFF0C\u5F55\u97F3\u4E00\u5B9A\u8981\u53D6\u5F97\u5BF9\u65B9\u7684\u540C\u610F\uFF0C\u8FD9\u662F\u5F88\u91CD\u8981\u7684\u4E00\u4E2A\u5B66\u672F\u4F26\u7406\u95EE\u3002",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "category": "职业修养"
           },
           {
             "time": "96:34",
             "text": "\u70B9\u660E\u505A\u7814\u7A76\u7684\u8FC7\u7A0B\u4E5F\u662F\u4E0E\u4ED6\u4EBA\u6253\u4EA4\u9053\u7684\u8FC7\u7A0B\u3002",
             "asr": "\u8FD8\u662F\u5728\u505A\u7814\u7A76\u7684\u8FC7\u7A0B\u4E2D\u8DDF\u5176\u4ED6\u4EBA\u6253\u4EA4\u9053\uFF0C\u6253\u4EA4\u9053\u3002",
-            "category": "\u6587\u5316\u7D20\u517B"
+            "category": "职业修养"
           }
         ]
       },
@@ -90,19 +90,19 @@ var literacyData = {
             "time": "31:32",
             "text": "\u5F15\u7528\u8FDB\u5DE5\u5382\u8DDF\u5E08\u5085\u5B66\u8F66\u5E8A\u64CD\u4F5C\u7684\u793E\u4F1A\u5B66\u7814\u7A76\u4EB2\u5386\u6848\u4F8B\u3002",
             "asr": "\u793E\u4F1A\u5B66\u505A\u90A3\u79CD\u5DE5\u4E1A\u4F7F\u547D\u7684\u7814\u7A76\uFF0C\u5230\u5DE5\u5382\u91CC\u8DDF\u7740\u90A3\u4E2A\u5E08\u5085\u5B66\u90A3\u4E2A\u8F66\u5E8A\u7684\u64CD\u4F5C\u3002",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "category": "职业修养"
           },
           {
             "time": "58:37",
             "text": "\u56DE\u5FC6\u5728\u6D1B\u9633\u56FD\u4F01\u505A\u8BBF\u8C08\u7684\u4EB2\u5386\u7ECF\u5386\uFF0C\u4EE5\u771F\u5B9E\u60C5\u5883\u652F\u6491\u8BB2\u6388\u3002",
             "asr": "\u6211\u660E\u663E\u7684\u6709\u9047\u5230\u8FC7\uFF0C\u6211\u5728\u4E00\u5BB6\u6D1B\u9633\u7684\u56FD\u4F01\u505A\u8BBF\u8C08\uFF0C\u7136\u540E\u6765\u7684\u662F\u53C8\u5DE5\u4EBA\uFF0C\u7136\u540E\u6211\u5F53\u65F6\u95EE\u4ED6\u8BF4\u3002",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "category": "职业修养"
           },
           {
             "time": "75:04",
             "text": "\u4EE5\u540C\u5B66\u4F5C\u4E1A\u672A\u4EA4\u5E76\u53D1\u8A00\u7684\u771F\u5B9E\u8BFE\u5802\u60C5\u5883\u5C55\u5F00\u8BB2\u6388\u3002",
             "asr": "\u5B9E\u9645\u4E0A\u8FD9\u4E2A\u540C\u5B66\u9519\u8BEF\u592A\u70C2\u4E86\uFF0C\u7136\u540E\u4ED6\u53D1\u73B0\u81EA\u5DF1\u4EA4\u4E0D\u4E0A\u4F5C\u4E1A\uFF0C\u7136\u540E\u5C31\u7ED9\u6211\u53D1\u8A00\u3002",
-            "category": "\u6587\u5316\u7D20\u517B"
+            "category": "职业修养"
           }
         ]
       }
@@ -6312,7 +6312,7 @@ function advancedCard(item, index) {
   return '<article class="content-detail-card" id="literacy-advanced-' + index + '"><div class="content-card-heading"><h3>' + escapeHTML3(item.name) + '</h3><span class="content-card-count">' + item.examples.length + " \u6761</span></div>" + body + "</article>";
 }
 function civicSection() {
-  return '<section class="card section" id="literacy-values" aria-labelledby="literacy-values-title"><div class="section-heading"><h2 id="literacy-values-title">' + escapeHTML3(literacyData.civic.title) + '</h2></div><div class="attitude-insight"><img src="' + asset("ai") + '" width="16" height="16" alt=""><p>' + escapeHTML3(literacyData.civic.summary) + '</p></div><div class="content-feature-grid">' + literacyData.civic.items.map(civicCard).join("") + "</div></section>";
+  return '<section class="card section" id="literacy-values" aria-labelledby="literacy-values-title"><div class="section-heading"><h2 id="literacy-values-title">' + escapeHTML3(literacyData.civic.title) + '</h2></div><div class="attitude-insight"><img src="' + asset("ai") + '" width="16" height="16" alt=""><p>' + escapeHTML3((literacyData.civic.items.find(item => item.name.includes('丰富性')) || literacyData.civic.items[0])?.examples?.length ? literacyData.civic.summary : '建议教师在教学中融入家国情怀、社会责任、文化自信等育人元素，实现知识传授、能力培养与价值引领的有机统一。') + '</p></div><div class="content-feature-grid">' + literacyData.civic.items.map(civicCard).join("") + "</div></section>";
 }
 function initLiteracy({ openDialog }) {
   const root = document.querySelector("#literacy");
@@ -6335,7 +6335,7 @@ function initLiteracy({ openDialog }) {
       <div class="section-heading"><h2 id="literacy-analysis-title">\u6559\u5B66\u7D20\u517B</h2></div>
       <div class="attitude-insight"><img src="${asset("ai")}" width="16" height="16" alt=""><p>${literacyData.insight}</p></div>
       <div class="literacy-skill-grid">${skillSections.map((s) => `<article class="content-detail-card" id="literacy-${s.id}" aria-labelledby="literacy-${s.id}-title">
-        <div class="content-card-heading"><h3 id="literacy-${s.id}-title">${s.name}</h3><span class="content-card-count">${s.examples.length} \u6761</span></div><p class="literacy-card-summary">${s.summary}</p>
+        <div class="content-card-heading"><h3 id="literacy-${s.id}-title">${s.name}</h3><span class="content-card-count">${s.examples.length} \u6761</span></div><p class="literacy-card-summary">${s.id==='collaboration' && !s.examples.length ? '课堂缺乏小组协作任务，不利于培养学生团队合作的能力，建议设置小组学习任务或项目，培养学生有效沟通、协作解决问题的能力。' : s.id==='communication' && !s.examples.length ? '本课节为学生提供的口头或书面表达观点的机会较少，建议增加互动环节，鼓励学生清晰、准确、有条理地表达自己的理解和见解。' : s.summary}</p>
         <div class="content-examples">${s.examples.map((e, i) => `<button class="content-example" data-literacy-example="${s.id}" data-example="${i}" aria-label="\u67E5\u770B${s.name} ${hhmm(e.time)}\u8BFE\u5802\u8BC1\u636E\uFF1A${escapeHTML3(e.text)}"><span class="content-time"><img src="${asset("clock")}" width="14" height="14" alt=""><time>${hhmm(e.time)}</time></span><span>${escapeHTML3(e.text)}</span></button>`).join("")}</div>
       </article>`).join("")}</div>
     </section>

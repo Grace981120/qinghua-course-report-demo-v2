@@ -6,7 +6,7 @@ var literacyData = {
   "insight": "\u4EE5\u8F7D\u6D41\u5B50\u6F02\u79FB\u3001\u96EA\u5D29\u500D\u589E\u4E0E\u611F\u5E94\u7535\u8377\u7684\u63A8\u5BFC\u4E3A\u4E3B\u7EBF\uFF0C\u89C2\u5BDF\u8BC1\u636E\u5224\u65AD\u3001\u8868\u8FBE\u673A\u4F1A\u3001\u534F\u4F5C\u4EFB\u52A1\u4E0E\u4EF7\u503C\u5F15\u5BFC\uFF1B\u5B66\u751F\u4EA7\u51FA\u4E0E\u4EF7\u503C\u5F15\u5BFC\u5C1A\u7F3A\u5C11\u53EF\u6838\u9A8C\u8BB0\u5F55\u3002",
   "civic": {
     "title": "\u8BFE\u7A0B\u601D\u653F",
-    "summary": "\u672C\u8282\u8BFE\u4EE5\u6C14\u4F53\u63A2\u6D4B\u5668\u7684\u6269\u6563\u3001\u590D\u5408\u3001\u6F02\u79FB\u3001\u96EA\u5D29\u4E0E\u611F\u5E94\u7535\u8377\u7B49\u4E13\u4E1A\u63A8\u5BFC\u548C\u4F8B\u9898\u95EE\u7B54\u4E3A\u4E3B\u7EBF\uFF0C\u4EC5\u5728\u8BB2\u5DE5\u4F5C\u6C14\u4F53\u65F6\u987A\u5E26\u63D0\u53CA\u6C26\u4E09\u4F9B\u5E94\u53D7\u56FD\u9645\u653F\u6CBB\u73AF\u5883\u5F71\u54CD\uFF0C\u672A\u5C55\u5F00\u4EF7\u503C\u5F15\u5BFC\uFF0C\u672A\u8BC6\u522B\u5230\u660E\u786E\u80B2\u4EBA\u6307\u5411\uFF0C\u56DB\u9879\u5747\u65E0\u53EF\u6838\u5B9E\u8BC1\u636E\u3002",
+    "summary": "本节课以气体探测器的扩散、复合、漂移、雪崩与感应电荷等专业推导和例题问答为主线，仅在讲工作气体时顺带提及氦三供应受国际政治环境影响，未展开价值引导，未识别到明确育人指向。",
     "items": [
       {
         "name": "\u601D\u653F\u5143\u7D20\u8BB2\u6388\u7684\u4E30\u5BCC\u6027",
@@ -110,7 +110,7 @@ var literacyData = {
       "name": "\u8868\u8FBE\u80FD\u529B",
       "status": "\u65E0\u6CD5\u8BC4\u4F30",
       "observation": "\u672C\u8BFE\u5802\u8BB0\u5F55\u8868\u8FBE\u80FD\u529B 0 \u79D2\uFF0C\u5B66\u751F\u7B80\u77ED\u53D1\u8A00\u4EC5 10 \u6BB5\uFF08\u7EA6 53:16\u201398:44\uFF09",
-      "summary": "\u8BFE\u5802\u4EE5\u6559\u5E08\u8BB2\u6388\u4E3A\u4E3B\uFF0C\u5B66\u751F\u7B80\u77ED\u53D1\u8A00\u4E0D\u8DB3\u4EE5\u6784\u6210\u53EF\u6838\u9A8C\u7684\u8868\u8FBE\u8BC1\u636E\uFF0C\u5EFA\u8BAE\u5B89\u6392\u590D\u8FF0\u4E0E\u8BBA\u8BC1\u4EFB\u52A1\u3002",
+      "summary": "课堂以教师讲授为主，学生发言较简短，建议安排复述与论证任务。",
       "examples": []
     },
     {
@@ -6506,7 +6506,7 @@ function advancedCard(item, index) {
   return '<article class="content-detail-card" id="literacy-advanced-' + index + '"><div class="content-card-heading"><h3>' + escapeHTML3(item.name) + '</h3><span class="content-card-count">' + item.examples.length + " \u6761</span></div>" + body + "</article>";
 }
 function civicSection() {
-  return '<section class="card section" id="literacy-values" aria-labelledby="literacy-values-title"><div class="section-heading"><h2 id="literacy-values-title">' + escapeHTML3(literacyData.civic.title) + '</h2></div><div class="attitude-insight"><img src="' + asset("ai") + '" width="16" height="16" alt=""><p>' + escapeHTML3(literacyData.civic.summary) + '</p></div><div class="content-feature-grid">' + literacyData.civic.items.map(civicCard).join("") + "</div></section>";
+  return '<section class="card section" id="literacy-values" aria-labelledby="literacy-values-title"><div class="section-heading"><h2 id="literacy-values-title">' + escapeHTML3(literacyData.civic.title) + '</h2></div><div class="attitude-insight"><img src="' + asset("ai") + '" width="16" height="16" alt=""><p>' + escapeHTML3((literacyData.civic.items.find(item => item.name.includes('丰富性')) || literacyData.civic.items[0])?.examples?.length ? literacyData.civic.summary : '建议教师在教学中融入家国情怀、社会责任、文化自信等育人元素，实现知识传授、能力培养与价值引领的有机统一。') + '</p></div><div class="content-feature-grid">' + literacyData.civic.items.map(civicCard).join("") + "</div></section>";
 }
 function initLiteracy({ openDialog }) {
   const root = document.querySelector("#literacy");
@@ -6529,7 +6529,7 @@ function initLiteracy({ openDialog }) {
       <div class="section-heading"><h2 id="literacy-analysis-title">\u6559\u5B66\u7D20\u517B</h2></div>
       <div class="attitude-insight"><img src="${asset("ai")}" width="16" height="16" alt=""><p>${literacyData.insight}</p></div>
       <div class="literacy-skill-grid">${skillSections.map((s) => `<article class="content-detail-card" id="literacy-${s.id}" aria-labelledby="literacy-${s.id}-title">
-        <div class="content-card-heading"><h3 id="literacy-${s.id}-title">${s.name}</h3><span class="content-card-count">${s.examples.length} \u6761</span></div><p class="literacy-card-summary">${s.summary}</p>
+        <div class="content-card-heading"><h3 id="literacy-${s.id}-title">${s.name}</h3><span class="content-card-count">${s.examples.length} \u6761</span></div><p class="literacy-card-summary">${s.id==='collaboration' && !s.examples.length ? '课堂缺乏小组协作任务，不利于培养学生团队合作的能力，建议设置小组学习任务或项目，培养学生有效沟通、协作解决问题的能力。' : s.id==='communication' && !s.examples.length ? '本课节为学生提供的口头或书面表达观点的机会较少，建议增加互动环节，鼓励学生清晰、准确、有条理地表达自己的理解和见解。' : s.summary}</p>
         <div class="content-examples">${s.examples.map((e, i) => `<button class="content-example" data-literacy-example="${s.id}" data-example="${i}" aria-label="\u67E5\u770B${s.name} ${fmtClock(e.time)}\u8BFE\u5802\u8BC1\u636E\uFF1A${escapeHTML3(e.text)}"><span class="content-time"><img src="${asset("clock")}" width="14" height="14" alt=""><time>${fmtClock(e.time)}</time></span><span>${escapeHTML3(e.text)}</span></button>`).join("")}</div>
       </article>`).join("")}</div>
     </section>

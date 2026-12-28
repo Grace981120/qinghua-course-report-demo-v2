@@ -2,19 +2,19 @@ import {installVerifiedAsr,verifiedDialogMarkup} from '../verified-asr.js?v=veri
 import {recordingData as verifiedRecording,recordingTime as verifiedTime} from './recording-data.js?v=mmss-20261225';
 import {courseData} from './course-data.js?lecture12-rebuild=3';
 import {mergedReportData} from './merged-report-data.js?merged=2';
-import {literacyData} from './literacy-data.js?v=421copy2';
-import {initLiteracy} from './assets/dimension4-bundle.js';
+import {literacyData} from './literacy-data.js?v=outer-label-v1';
+import {initLiteracy} from './assets/dimension4-bundle.js?v=civic-labels-v1';
 import {effectData} from './effect-data.js?v=mmss-20261225';
 // 本课仅展示四个维度，课堂效果只参与总分计算。
-import {methodData} from './method-data.js?v=421copy2';
-import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v5';
-import {contentData} from './content-data.js?v=421-goal-types-v1';
-import {initContent} from './content.js?v=verified16';
-import {attitudeData} from './attitude-data.js?v=421copy2';
-import {initAttitude,seatedText} from './attitude.js?v=421-donut-center-v1';
+import {methodData} from './method-data.js?v=method-axis-count-v2';
+import {initMethod, teachingMethodCount} from './method.js?v=board-seconds-v4';
+import {contentData} from './content-data.js?v=subject-time-v2';
+import {initContent} from './content.js?v=subject-time-v2';
+import {attitudeData} from './attitude-data.js?v=sensitive-clean-v2';
+import {initAttitude,seatedText} from './attitude.js?v=management-match-v1';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=audit-20261224b';
-import {rubricData} from './rubric-data.js?v=421copy2';
+import {rubricData} from './rubric-data.js?v=subject-count-v4';
 for(const indicator of rubricData[0].indicators){
   for(const point of indicator.points){
     if(point.name==='教师就坐时长') point.performance=seatedText;
@@ -31,7 +31,7 @@ const rubricDimensionScore = dimensionIndex => {
   return max ? score / max * 100 : null;
 };
 const methodPoints = rubricData[2].indicators.flatMap(item=>item.points);
-const counts = new Map([[34, '语气词'+methodData.language[3].value+'次'],[35,'高频词共出现'+methodData.language[2].value+'次'],[36,'常用口头禅'+methodData.language[4].value+'次'],[43,'运用'+teachingMethodCount+'种教学方法']]);
+const counts = new Map([[34, '语气词'+methodData.language[3].value+'次'],[35,'高频词'+methodData.language[2].value+'次'],[36,'常用口头禅'+methodData.language[4].value+'次'],[43,'运用'+teachingMethodCount+'种教学方法']]);
 for(const point of methodPoints) if(counts.has(point.sourceRow)) point.performance=counts.get(point.sourceRow);
 const dimensionScores = [0, 1, 2, 3].map(rubricDimensionScore);
 const dimensionPageData = [attitudeData, contentData, methodData, literacyData];

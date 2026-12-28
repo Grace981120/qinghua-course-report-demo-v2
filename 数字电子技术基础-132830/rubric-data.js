@@ -60,17 +60,6 @@ export const rubricData =
               }
             ],
             "sourceRow": 5
-          },
-          {
-            "name": "是否本人授课",
-            "performance": "",
-            "scored": false,
-            "score": null,
-            "max": null,
-            "matchedGrade": null,
-            "grades": [],
-            "sourceRow": 6,
-            "reason": "未配置评分档位"
           }
         ]
       },
@@ -151,7 +140,7 @@ export const rubricData =
         "points": [
           {
             "name": "下装类型",
-            "performance": "教师穿着得体且规范。",
+            "performance": "教师穿着及膝以下裤子/裙子。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -180,7 +169,7 @@ export const rubricData =
         "points": [
           {
             "name": "敏感词（涉黄/涉政/涉暴）次数",
-            "performance": "敏感词0次。",
+            "performance": "无敏感词",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -219,7 +208,7 @@ export const rubricData =
         "points": [
           {
             "name": "看手机、接打电话和吸烟次数",
-            "performance": "看手机、接打电话和吸烟共0次。",
+            "performance": "无教师异常行为",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -258,7 +247,7 @@ export const rubricData =
         "points": [
           {
             "name": "关注课堂秩序（考勤、纪律管理）次数",
-            "performance": "关注课堂秩序1次。",
+            "performance": "关注课堂秩序1次",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -279,7 +268,7 @@ export const rubricData =
           },
           {
             "name": "关注学习状态（提醒学生看黑板/屏幕、提醒学生看书/教材、提醒学生做笔记）次数",
-            "performance": "课堂提醒学生看黑板/屏幕0次、提醒学生看书/教材0次、提醒学生做笔记0次。",
+            "performance": "未关注",
             "scored": true,
             "score": 3.0,
             "max": 10,
@@ -421,7 +410,7 @@ export const rubricData =
         "points": [
           {
             "name": "学科思维：介绍学科特有核心理论和方法论的时长",
-            "performance": "提及或讲述学科思维12分21秒",
+            "performance": "提及学科思维6次",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -463,7 +452,7 @@ export const rubricData =
           },
           {
             "name": "跨学科联系：提及其他学科的概念、知识、方法、技能、案例的时长",
-            "performance": "提及或讲述跨学科联系1分43秒",
+            "performance": "提及跨学科联系1次",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -513,7 +502,7 @@ export const rubricData =
         "points": [
           {
             "name": "教学内容深度",
-            "performance": "识别25个知识点",
+            "performance": "本节知识点深度覆盖记忆、运用、发现3个层级。",
             "scored": false,
             "score": null,
             "max": null,
@@ -524,7 +513,7 @@ export const rubricData =
           },
           {
             "name": "教学内容广度",
-            "performance": "覆盖反相器互补结构、延迟参数 tpd/tcd、噪声容限、逻辑门串并联实现、OD 门、传输门与三态总线等知识主题",
+            "performance": "本节共识别25个知识点，覆盖反相器互补结构、延迟参数 tpd/tcd、噪声容限、逻辑门串并联实现、OD 门、传输门与三态总线等知识主题。",
             "scored": false,
             "score": null,
             "max": null,
@@ -589,7 +578,7 @@ export const rubricData =
           {
             "name": "使用四何提问模型(4MAT)的类型数",
             "performance": "使用4类四何提问模型",
-            "scored": false,
+            "scored": true,
             "score": 10.0,
             "max": 10,
             "matchedGrade": "A",
@@ -620,7 +609,7 @@ export const rubricData =
           {
             "name": "使用布鲁姆类型数",
             "performance": "使用5类布鲁姆提问",
-            "scored": false,
+            "scored": true,
             "score": 10.0,
             "max": 10,
             "matchedGrade": "A",
@@ -650,7 +639,7 @@ export const rubricData =
           },
           {
             "name": "平均教师侯答时间",
-            "performance": "识别4处候答时间，均不足3秒",
+            "performance": "详见图表",
             "scored": false,
             "score": null,
             "max": null,
@@ -661,7 +650,7 @@ export const rubricData =
           },
           {
             "name": "平均学生应答时间",
-            "performance": "识别4处学生应答",
+            "performance": "详见图表",
             "scored": false,
             "score": null,
             "max": null,
@@ -672,7 +661,7 @@ export const rubricData =
           },
           {
             "name": "教师评价类型",
-            "performance": "识别教师评价9次",
+            "performance": "使用3种类型评价",
             "scored": false,
             "score": null,
             "max": null,
@@ -680,31 +669,9 @@ export const rubricData =
             "grades": [],
             "sourceRow": 29,
             "reason": "未配置评分档位"
-          },
-          {
-            "name": "对学生的表现给予及时的反馈和评价",
-            "performance": "识别教师反馈9次",
-            "scored": false,
-            "score": 10.0,
-            "max": 10,
-            "matchedGrade": "A",
-            "grades": [
-              {
-                "level": "A",
-                "condition": "x>0 分钟",
-                "score": 10.0
-              },
-              {
-                "level": "D",
-                "condition": "x≤0分钟",
-                "score": 8.0
-              }
-            ],
-            "sourceRow": 30
-          },
-          {
+          },{
             "name": "学生回答建构水平层级",
-            "performance": "本课堂未识别到回答构建分类数据",
+            "performance": "详见图表",
             "scored": false,
             "score": null,
             "max": null,
@@ -998,7 +965,7 @@ export const rubricData =
         "points": [
           {
             "name": "教师行为和学生行为的时间分布",
-            "performance": "教师行为和学生行为时间分布见图表",
+            "performance": "详见图表",
             "scored": false,
             "score": null,
             "max": null,
@@ -1023,7 +990,7 @@ export const rubricData =
         "points": [
           {
             "name": "审辩思维：提出开放性问题或观点，鼓励学生进行不同观点的分析或回答的时长",
-            "performance": "提及或讲述审辩思维5分32秒",
+            "performance": "提及审辩思维3次",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -1044,8 +1011,8 @@ export const rubricData =
           },
           {
             "name": "表达能力：提供机会让学生进行口头表达、书面表达的时长",
-            "performance": "提及或讲述表达能力1分46秒",
-            "scored": false,
+            "performance": "提及表达能力4次",
+            "scored": true,
             "score": 8.0,
             "max": 10,
             "matchedGrade": "B",
@@ -1070,8 +1037,8 @@ export const rubricData =
           },
           {
             "name": "合作能力：设计小组活动和合作任务，让学生共同解决和汇报的时长",
-            "performance": "提及或讲述合作能力2分36秒",
-            "scored": false,
+            "performance": "提及合作能力2次",
+            "scored": true,
             "score": 10.0,
             "max": 10,
             "matchedGrade": "A",
@@ -1088,9 +1055,17 @@ export const rubricData =
               }
             ],
             "sourceRow": 47
-          },
+          }
+        ]
+      },
+      {
+        "name": "课程思政",
+        "description": "结合专业知识开展课程思政教育",
+        "target": "values",
+        "defaultScored": false,
+        "points": [
           {
-            "name": "课程思政：思政元素讲授的时长",
+            "name": "思政元素的丰富性",
             "performance": "提及课程思政6次",
             "scored": true,
             "score": 8.0,
@@ -1117,8 +1092,8 @@ export const rubricData =
           },
           {
             "name": "思政元素与专业知识的融合性",
-            "performance": "思政讲授把连线规范、模块协作、选值余量、模块化复用与 CMOS 原理、OD 门、上拉电阻计算、代入定理等专业知识相联系，情境具体、转接自然；多为规范提醒，缺少情境化价值引领。",
-            "scored": true,
+            "performance": "★★★★☆",
+            "scored": false,
             "score": 8.0,
             "max": 10,
             "matchedGrade": "B",
@@ -1148,7 +1123,7 @@ export const rubricData =
           },
           {
             "name": "思政元素融合的适切性",
-            "performance": "思政元素嵌入禁止线语推理、选值计算等专业主线，未见教学任务被打断，情境选择适切。",
+            "performance": "★★★★☆",
             "scored": false,
             "score": 8.0,
             "max": 10,
@@ -1179,7 +1154,7 @@ export const rubricData =
           },
           {
             "name": "课程思政教学的情景性",
-            "performance": "思政教学依托学生分模块搭建电路却对逻辑一定义各选电平、借「高压线」生活比喻等真实工程情境，情景具体。",
+            "performance": "★★★★☆",
             "scored": false,
             "score": 8.0,
             "max": 10,

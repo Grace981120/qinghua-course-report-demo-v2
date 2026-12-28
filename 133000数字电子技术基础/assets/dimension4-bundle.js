@@ -1,7 +1,7 @@
 // 133000数字电子技术基础/literacy-data.js?v=133000-20261225-r12
 var literacyData = {
   "score": 90,
-  "summary": "\u8BFE\u5802\u901A\u8FC7\u6311\u6218\u60EF\u6027\u8BA4\u77E5\u3001\u8FA8\u6790\u540C\u6B65\u7535\u8DEF\u5229\u5F0A\u4E0E\u6295\u7968\u591A\u6570\u9677\u9631\u57F9\u517B\u5BA1\u8FA9\u601D\u7EF4\uFF0C\u5BA1\u8FA9\u601D\u7EF4\u7D2F\u8BA1 3\u520652\u79D2\u3001\u8868\u8FBE\u80FD\u529B 1\u520620\u79D2\u3001\u5408\u4F5C\u80FD\u529B 42\u79D2\uFF1B\u672C\u8282\u8BFE\u8BC6\u522B\u9AD8\u9636\u6027 5 \u5904\u3001\u521B\u65B0\u6027 4 \u5904\u3001\u6311\u6218\u5EA6 4 \u5904\u4E0E\u8BFE\u7A0B\u601D\u653F 4 \u7EF4\u5EA6\u8BC1\u636E\u3002\u5EFA\u8BAE\u8865\u5145\u5B66\u751F\u4E66\u9762\u8868\u8FBE\u4E0E\u53EF\u6838\u9A8C\u7684\u4EF7\u503C\u5224\u65AD\u4EA7\u51FA\u3002",
+  "summary": "课堂通过挑战惯性认知、辨析同步电路利弊与投票多数陷阱培养审辩思维，审辩思维累计 3分52秒、表达能力 1分20秒、合作能力 42秒。建议补充学生书面表达与可核验的价值判断产出。",
   "description": "\u5BA1\u8FA9\u601D\u7EF4\u3001\u8868\u8FBE\u80FD\u529B\u4E0E\u5408\u4F5C\u80FD\u529B\u6709\u8BFE\u5802\u65F6\u957F\u4E0E\u8BC1\u636E\u8BB0\u5F55\uFF1B\u8BFE\u7A0B\u601D\u653F\u3001\u9AD8\u9636\u6027\u3001\u521B\u65B0\u6027\u4E0E\u6311\u6218\u5EA6\u4EE5\u8BFE\u5802\u5B8C\u6574\u539F\u8BDD\u4E3A\u636E\u3002",
   "insight": "\u4EE5\u6709\u9650\u72B6\u6001\u673A\uFF08FSM\uFF09\u5EFA\u6A21\u4E0E\u540C\u6B65\u7535\u8DEF\u8BBE\u8BA1\u4E3A\u4E3B\u7EBF\uFF0C\u89C2\u5BDF\u8D28\u7591\u8BBA\u8BC1\u3001\u8868\u8FBE\u673A\u4F1A\u3001\u534F\u4F5C\u4EFB\u52A1\u4E0E\u4EF7\u503C\u5F15\u5BFC\uFF1B\u5B66\u751F\u5C0F\u7EC4\u4EA7\u51FA\u4E0E\u4EF7\u503C\u5224\u65AD\u5C1A\u7F3A\u5C11\u53EF\u6838\u9A8C\u8BB0\u5F55\u3002",
   "civic": {
@@ -15,19 +15,19 @@ var literacyData = {
             "time": "16:18",
             "text": "\u4ECE\u8FF7\u5BAB\u4E8B\u5B9E\u63D0\u70BC\u51FA\u9047\u4E8B\u4E0D\u614C\u3001\u987A\u7740\u95EE\u9898\u53BB\u627E\u89E3\u6CD5\u7684\u4EBA\u751F\u54F2\u7406\uFF0C\u5E76\u8054\u7CFB\u5B66\u4E60 app \u5E7F\u544A\u8BED\u5F15\u5BFC\u4EF7\u503C\u601D\u8003\u3002",
             "asr": "\u5C31\u662F\u6211\u4EEC\u9047\u5230\u95EE\u9898\u7684\u65F6\u5019\u522B\u5BB3\u6015\u3002",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "category": "职业修养"
           },
           {
             "time": "39:04",
             "text": "\u4EE5\u5168\u4E16\u754C\u5BF9\u8868\u540E\u540C\u8282\u594F\u5DE5\u4F5C\u7C7B\u6BD4\u540C\u6B65\u7535\u8DEF\u7684\u8282\u62CD\u7EDF\u4E00\uFF0C\u5F15\u51FA\u9519\u5CF0\u95EE\u9898\u7684\u8BA8\u8BBA\u3002",
             "asr": "\u6211\u4EEC\u5BF9\u8868\u4E4B\uFF0C\u8FD9\u65F6\u5019\u5168\u4E16\u754C\u90FD\u5F00\u59CB\u4EE5\u540C\u6837\u7684\u8282\u594F\u5DE5\u4F5C\u3002",
-            "category": "\u6587\u5316\u7D20\u517B"
+            "category": "职业修养"
           },
           {
             "time": "39:38",
             "text": "\u4EE5\u7B97\u529B\u5806\u53E0\u4F7F\u4E13\u4E1A\u6210\u4E3A\u671D\u9633\u884C\u4E1A\u7684\u8BF4\u6CD5\uFF0C\u8054\u7CFB\u529F\u8017\u95EE\u9898\u5F15\u53D1\u5B66\u751F\u5BF9\u884C\u4E1A\u524D\u666F\u7684\u8BA8\u8BBA\u3002",
             "asr": "\u4F60\u4EEC\u73B0\u5728\u90FD\u662F\u671D\u9633\u884C\u4E1A\u7684\u4E86\u3002",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "category": "职业修养"
           }
         ]
       },
@@ -38,19 +38,19 @@ var literacyData = {
             "time": "16:42",
             "text": "\u4ECE\u8682\u8681\u987A\u7740\u5899\u5C31\u80FD\u51FA\u6765\u7684\u8BA8\u8BBA\u7ED3\u8BBA\u4E2D\u63D0\u70BC\u627E\u5230\u5899\u3001\u4E0D\u4E22\u5899\u7684\u7B56\u7565\u8868\u8FBE\uFF0C\u628A\u4E13\u4E1A\u8BA8\u8BBA\u5F15\u5411\u89E3\u51B3\u95EE\u9898\u7684\u65B9\u6CD5\u3002",
             "asr": "\u987A\u7740\u5899\u5C31\u80FD\u51FA\u6765\uFF0C\u5BF9\u5417\u3002",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "category": "职业修养"
           },
           {
             "time": "65:07",
             "text": "\u7531\u89E6\u53D1\u5668\u5404\u53F8\u5176\u804C\u3001\u534F\u540C\u5DE5\u4F5C\u7C7B\u6BD4\u4EBA\u7C7B\u6587\u660E\u4E2D\u7684\u534F\u4F5C\u7CBE\u795E\uFF0C\u8BF4\u660E\u534F\u4F5C\u5E26\u6765\u751F\u4EA7\u529B\u3002",
             "asr": "\u5B83\u7684\u5DE5\u4F5C\u5468\u671F\u662F\u786E\u5B9E\u662F\u53EF\u4EE5\u5F88\u5FEB\u7684\uFF0C\u56E0\u4E3A\u6BCF\u4E00\u4E2A\u89E6\u53D1\u5668\u5176\u5B9E\u5C31\u628A\u81EA\u5DF1\u7684\u8FD9\u70B9\u4E8B\u513F\u5E72\u597D\uFF0C\u7136\u540E\u6211\u4EEC\u4E00\u8D77\u534F\u540C\uFF0C\u5BF9\u5417\uFF1F",
-            "category": "\u6587\u5316\u7D20\u517B"
+            "category": "职业修养"
           },
           {
             "time": "39:20",
             "text": "\u5206\u6790\u540C\u6B65\u7535\u8DEF\u5CF0\u503C\u529F\u8017\u9AD8\u7684\u7F3A\u70B9\uFF0C\u8054\u7CFB\u7B97\u529B\u5806\u53E0\u5E26\u6765\u7684\u7535\u529B\u9700\u6C42\u53D8\u5316\u3002",
             "asr": "\u4F46\u662F\u5B83\u7684\u7F3A\u70B9\u7279\u522B\u7684\u660E\u663E\uFF0C\u7F3A\u70B9\u5C31\u662F\u5B83\u7684\u5CF0\u503C\u7684\u529F\u8017\u592A\u9AD8\uFF0C\u5C31\u662F\u4EFB\u4F55\u65F6\u5019\u5207\u6362\u7684\u65F6\u5019\u5CF0\u503C\u592A\u5B83\u8BC4\u4E0D\u4E0B\u6765\uFF0C\u5CF0\u503C\u9AD8\u7684\u8BDD\u5176\u5B9E\u5BF9\u4E8E\u7535\u6E90\u7684\u8981\u6C42\u5C31\u9AD8\uFF0C\u5BF9\u5417\uFF1F",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "category": "职业修养"
           }
         ]
       },
@@ -61,19 +61,19 @@ var literacyData = {
             "time": "16:42",
             "text": "\u4ECE\u8682\u8681\u987A\u7740\u5899\u5C31\u80FD\u51FA\u6765\u7684\u8BA8\u8BBA\u7ED3\u8BBA\u4E2D\u63D0\u70BC\u627E\u5230\u5899\u3001\u4E0D\u4E22\u5899\u7684\u7B56\u7565\u8868\u8FBE\uFF0C\u628A\u4E13\u4E1A\u8BA8\u8BBA\u5F15\u5411\u89E3\u51B3\u95EE\u9898\u7684\u65B9\u6CD5\u3002",
             "asr": "\u987A\u7740\u5899\u5C31\u80FD\u51FA\u6765\uFF0C\u5BF9\u5417\u3002",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "category": "职业修养"
           },
           {
             "time": "39:17",
             "text": "\u7531\u9519\u5CF0\u95EE\u9898\u5F15\u51FA\u540C\u6B65\u7535\u8DEF\u7684\u4F18\u52BF\uFF0C\u968F\u5373\u5206\u6790\u5176\u529F\u8017\u7F3A\u70B9\uFF0C\u5448\u73B0\u5229\u5F0A\u5E76\u7F6E\u7684\u5206\u6790\u8DEF\u5F84\u3002",
             "asr": "\u6240\u4EE5\u540C\u6B65\u7535\u8DEF\u6709\u5B83\u7684\u4F18\u52BF\u3002",
-            "category": "\u6587\u5316\u7D20\u517B"
+            "category": "职业修养"
           },
           {
             "time": "40:00",
             "text": "\u4ECE\u529F\u8017\u8BAE\u9898\u6536\u675F\u56DE\u7535\u8DEF\u8BBE\u8BA1\uFF0C\u63D0\u9192\u5B66\u751F\u8BBE\u8BA1\u7535\u8DEF\u5373\u786E\u5B9A\u89E6\u53D1\u5668\u4E2A\u6570\u4E0E\u9A71\u52A8\u65B9\u7A0B\uFF0C\u547C\u5E94\u524D\u9762\u6240\u5B66\u3002",
             "asr": "\u5927\u7684\u95EE\u9898\uFF0C\u90A3\u4E48\u73B0\u5728\u6211\u4EEC\u56DE\u5230\u8FD9\u513F\uFF0C\u6211\u5C31\u662F\u63D0\u9192\u4E00\u53E5\uFF0C\u90A3\u4E48\u73B0\u5982\u679C\u6211\u4EEC\u8BBE\u8BA1\u7684\u6240\u6709\u7535\u8DEF\uFF0C\u5927\u5BB6\u73B0\u5728\u770B\u662F\u4E0D\u662F\u90FD\u957F\u8FD9\u6837\u3002",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "category": "职业修养"
           }
         ]
       },
@@ -84,13 +84,13 @@ var literacyData = {
             "time": "15:00",
             "text": "\u4EE5\u964C\u751F\u73AF\u5883\u4E2D\u7A81\u7136\u505C\u7535\u7684\u60C5\u5883\u8BBE\u95EE\uFF0C\u5F15\u5BFC\u5B66\u751F\u8BBE\u8EAB\u5904\u5730\u7406\u89E3\u8682\u8681\u6478\u5899\u7B56\u7565\u7684\u5408\u7406\u6027\u3002",
             "asr": "\u5982\u679C\u73B0\u5728\u7A81\u7136\u505C\u7535\u4E86\uFF0C\u4E00\u7247\u6F06\u9ED1\u3002",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "category": "职业修养"
           },
           {
             "time": "38:38",
             "text": "\u4EE5\u5168\u57CE\u4EBA\u540C\u65F6\u4E0A\u4E0B\u73ED\u9020\u6210\u5835\u8F66\u7684\u60C5\u5883\uFF0C\u5F15\u51FA\u4EBA\u7C7B\u63D0\u9AD8\u751F\u4EA7\u6548\u7387\u7684\u7B2C\u4E00\u4E2A\u65B9\u6CD5\u662F\u76F8\u4E92\u534F\u4F5C\u3002",
             "asr": "\u5F53\u6211\u4EEC\u6240\u6709\u7684\u4EBA\u4E0A\u4E0B\u73ED\u65F6\u95F4\u4E00\u6837\u7684\u65F6\u5019\u3002",
-            "category": "\u6587\u5316\u7D20\u517B"
+            "category": "职业修养"
           }
         ]
       }
@@ -98,7 +98,7 @@ var literacyData = {
   },
   "advanced": {
     "title": "\u9AD8\u9636\u6027\u3001\u521B\u65B0\u6027\u4E0E\u6311\u6218\u5EA6",
-    "summary": "\u9AD8\u9636\u6027\u6709\u5FAA\u5899\u7B56\u7565\u53D6\u820D\u3001\u7EC4\u5408\u7535\u8DEF\u4E0D\u8DB3\u4EE5\u51FA\u8FF7\u5BAB\u4E0E\u9891\u7387\u74F6\u9888\u8BBA\u8BC1\u7B49\u8BC1\u636E\uFF1B\u521B\u65B0\u6027\u6709\u771F\u5B9E\u5C0F\u8F66\u9879\u76EE\u3001\u673A\u5668\u4EBA\u8D5B\u4E8B\u7C7B\u6BD4\u4E0E MIT \u6D41\u6C34\u7EBF\u6848\u4F8B\uFF1B\u6311\u6218\u5EA6\u6709\u8FF7\u5BAB\u72B6\u6001\u56FE\u9650\u65F6\u6784\u5EFA\u4E0E JK \u89E6\u53D1\u5668\u91CD\u505A\u4F5C\u4E1A\u3002\u5EFA\u8BAE\u5728\u81EA\u4E3B\u5BB6\u7535 FSM \u8BBE\u8BA1\u73AF\u8282\uFF0C\u8BA9\u5B66\u751F\u8BF4\u660E\u72B6\u6001\u6570\u4E0E\u89E6\u53D1\u5668\u4E2A\u6570\u5982\u4F55\u786E\u5B9A\uFF0C\u5E76\u7528\u9A71\u52A8\u65B9\u7A0B\u6570\u91CF\u6838\u9A8C\u3002",
+    "summary": "高阶性有循墙策略取舍、组合电路不足以出迷宫与频率瓶颈论证等任务；创新性有真实小车项目、机器人赛事类比与 MIT 流水线案例；挑战度有迷宫状态图限时构建与 JK 触发器重做作业。建议在自主家电 FSM 设计环节，让学生说明状态数与触发器个数如何确定，并用驱动方程数量核验。",
     "items": [
       {
         "name": "\u9AD8\u9636\u6027",
@@ -8546,7 +8546,7 @@ var civicAsr = Object.fromEntries(literacyData.civic.items.flatMap((item) => ite
 var advancedAsr = Object.fromEntries(literacyData.advanced.items.flatMap((item) => item.examples.map((e) => [e.time, e.asr])));
 function literacyEvidenceRows(item, index, kind) {
   return '<div class="content-examples">' + item.examples.map(
-    (example, exampleIndex) => '<button type="button" class="content-example" data-literacy-' + kind + '="' + index + '" data-example="' + exampleIndex + '" aria-label="\u67E5\u770B' + escapeHTML3(item.name) + " " + escapeHTML3(example.time) + " " + escapeHTML3(example.category || "") + "\u8BFE\u5802\u8BC1\u636E\uFF1A" + escapeHTML3(example.text) + '"><span class="content-time"><img src="assets/figma/content-img.svg" width="14" height="14" alt=""><time>' + escapeHTML3(example.time) + '</time></span><span class="content-example-copy">' + escapeHTML3(example.text) + '</span><span class="literacy-civic-category" data-category="' + escapeHTML3(example.category || "") + '">' + escapeHTML3(example.category || "") + "</span></button>"
+    (example, exampleIndex) => '<button type="button" class="content-example" data-literacy-' + kind + '="' + index + '" data-example="' + exampleIndex + '" aria-label="\u67E5\u770B' + escapeHTML3(item.name) + " " + escapeHTML3(example.time) + " " + escapeHTML3(item.name) + "\u8BFE\u5802\u8BC1\u636E\uFF1A" + escapeHTML3(example.text) + '"><span class="content-time"><img src="assets/figma/content-img.svg" width="14" height="14" alt=""><time>' + escapeHTML3(example.time) + '</time></span><span class="content-example-copy">' + escapeHTML3(example.text) + "</span>" + (kind === "civic" ? '<span class="literacy-civic-category" data-category="' + escapeHTML3(example.category || "") + '">' + escapeHTML3(example.category || "") + "</span>" : "") + "</button>"
   ).join("") + "</div>";
 }
 function civicCard(item, index) {
@@ -8557,7 +8557,7 @@ function advancedCard(item, index) {
   return '<article class="content-detail-card" id="literacy-advanced-' + index + '"><div class="content-card-heading"><h3>' + escapeHTML3(item.name) + '</h3><span class="content-card-count">' + item.examples.length + " \u6761</span></div>" + body + "</article>";
 }
 function civicSection() {
-  return '<section class="card section" id="literacy-values" aria-labelledby="literacy-values-title"><div class="section-heading"><h2 id="literacy-values-title">' + escapeHTML3(literacyData.civic.title) + '</h2></div><div class="attitude-insight"><img src="' + asset("ai") + '" width="16" height="16" alt=""><p>' + escapeHTML3(literacyData.civic.summary) + '</p></div><div class="content-feature-grid">' + literacyData.civic.items.map(civicCard).join("") + "</div></section>";
+  return '<section class="card section" id="literacy-values" aria-labelledby="literacy-values-title"><div class="section-heading"><h2 id="literacy-values-title">' + escapeHTML3(literacyData.civic.title) + '</h2></div><div class="attitude-insight"><img src="' + asset("ai") + '" width="16" height="16" alt=""><p>' + escapeHTML3((literacyData.civic.items.find(item => item.name.includes('丰富性')) || literacyData.civic.items[0])?.examples?.length ? literacyData.civic.summary : '建议教师在教学中融入家国情怀、社会责任、文化自信等育人元素，实现知识传授、能力培养与价值引领的有机统一。') + '</p></div><div class="content-feature-grid">' + literacyData.civic.items.map(civicCard).join("") + "</div></section>";
 }
 function initLiteracy({ openDialog }) {
   const root = document.querySelector("#literacy");
@@ -8580,7 +8580,7 @@ function initLiteracy({ openDialog }) {
       <div class="section-heading"><h2 id="literacy-analysis-title">\u6559\u5B66\u7D20\u517B</h2></div>
       <div class="attitude-insight"><img src="${asset("ai")}" width="16" height="16" alt=""><p>${literacyData.insight}</p></div>
       <div class="literacy-skill-grid">${skillSections.map((s) => `<article class="content-detail-card" id="literacy-${s.id}" aria-labelledby="literacy-${s.id}-title">
-        <div class="content-card-heading"><h3 id="literacy-${s.id}-title">${s.name}</h3><span class="content-card-count">${s.examples.length} \u6761</span></div><p class="literacy-card-summary">${s.summary}</p>
+        <div class="content-card-heading"><h3 id="literacy-${s.id}-title">${s.name}</h3><span class="content-card-count">${s.examples.length} \u6761</span></div><p class="literacy-card-summary">${s.id==='collaboration' && !s.examples.length ? '课堂缺乏小组协作任务，不利于培养学生团队合作的能力，建议设置小组学习任务或项目，培养学生有效沟通、协作解决问题的能力。' : s.id==='communication' && !s.examples.length ? '本课节为学生提供的口头或书面表达观点的机会较少，建议增加互动环节，鼓励学生清晰、准确、有条理地表达自己的理解和见解。' : s.summary}</p>
         <div class="content-examples">${s.examples.map((e, i) => `<button class="content-example" data-literacy-example="${s.id}" data-example="${i}" aria-label="\u67E5\u770B${s.name} ${e.time}\u8BFE\u5802\u8BC1\u636E\uFF1A${escapeHTML3(e.text)}"><span class="content-time"><img src="${asset("clock")}" width="14" height="14" alt=""><time>${e.time}</time></span><span>${escapeHTML3(e.text)}</span></button>`).join("")}</div>
       </article>`).join("")}</div>
     </section>

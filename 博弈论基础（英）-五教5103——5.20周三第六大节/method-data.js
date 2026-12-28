@@ -50,9 +50,9 @@ export const methodData = {
     {
       "id": "teaching-methods",
       "name": "教学方法",
-      "observation": "识别 4 类有独立目的的教学活动",
+      "observation": "本节课采用5种教学方法。",
       "status": "有证据",
-      "summary": "依据本节课识别案例教学、任务驱动、角色扮演与小组合作学习，排除常规讲授。"
+      "summary": "本节课采用讲授法、案例教学、任务驱动、角色扮演与小组合作学习。"
     }
   ],
   "teachingMethods": [

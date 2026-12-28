@@ -327,7 +327,7 @@ export const contentData = {
     {
       "id": "knowledge-errors",
       "name": "知识性错误",
-      "summary": "未识别到知识性错误。"
+      "summary": "本节课未发现知识性错误。"
     }
   ]
 };

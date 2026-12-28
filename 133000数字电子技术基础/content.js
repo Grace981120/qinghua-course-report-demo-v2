@@ -1,4 +1,4 @@
-import {contentData as data} from './content-data.js?v=interaction-20261231-v1';
+import {contentData as data} from './content-data.js?v=knowledge-normal-v3';
 import {renderDimensionSummary} from './dimension-summary.js?v=133000-20261225-r12';
 import {initGoalEvidenceDrawer} from './goal-evidence.js?v=133000-20261225-r12';
 import {initContentEvidenceDrawer} from './content-evidence.js?v=133000-20261225-r12';
@@ -31,11 +31,11 @@ function practiceEvidenceTopics(){
   });
 }
 function renderPracticeEvidence(topic,groupIndex,topicIndex){
-  return `<div class="practice-evidence-cases">${topic.cases.map(item=>`<article class="practice-evidence-case"><p class="practice-evidence-summary">${escapeHTML(item.title)}<span class="content-example-type is-${item.type==='生活'?'life':'production'}">${escapeHTML(item.type)}</span></p><div class="practice-evidence-asr">${item.asrRows.filter(row=>String(row.text||'').trim()).map(row=>`<button type="button" class="goal-evidence-item practice-evidence-row" data-evidence-time="${timeSeconds(row.time)}" data-group="${groupIndex}" data-topic="${topicIndex}" data-example="${row.exampleIndex}" aria-label="播放 ${row.time} 的课堂原文"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${escapeHTML(row.time)}</time></span><span class="goal-evidence-quote">${escapeHTML(row.text)}</span></button>`).join('')}</div></article>`).join('')}</div>`;
+  return `<div class="practice-evidence-cases">${topic.cases.map(item=>`<article class="practice-evidence-case"><div class="practice-evidence-asr">${item.asrRows.filter(row=>String(row.text||'').trim()).map(row=>`<button type="button" class="goal-evidence-item practice-evidence-row" data-evidence-time="${timeSeconds(row.time)}" data-group="${groupIndex}" data-topic="${topicIndex}" data-example="${row.exampleIndex}" aria-label="播放 ${row.time} 的课堂原文"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${escapeHTML(row.time)}</time></span><span class="goal-evidence-quote">${escapeHTML(row.text)}</span></button>`).join('')}</div></article>`).join('')}</div>`;
 }
 function outcomeMap(kind) {
   const goals=kind==='goals';
-  if(goals&&!data.goalGroups.length) return '<div class="method-raw-unavailable">未识别到教师明确呈现的教学目标，无法评估。</div>';
+  if(goals&&!data.goalGroups.length) return '';
   if(!goals&&!data.challenges.length) return '<div class="method-raw-unavailable">未识别到教师显性呈现的教学重难点，无法评估。</div>';
   const goalGroups=[...data.goalGroups];
   ['知识目标','能力目标','素质目标'].forEach(title=>{if(!goalGroups.some(group=>group.title===title))goalGroups.push({title,items:[]});});

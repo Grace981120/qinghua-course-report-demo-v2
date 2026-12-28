@@ -1,4 +1,4 @@
-import {contentData as data} from './content-data.js?v=practice-knowledge-20261231';
+import {contentData as data} from './content-data.js?v=subject-time-v2';
 import {renderDimensionSummary} from './dimension-summary.js?gt-r12-20261225';
 import {initGoalEvidenceDrawer} from './goal-evidence.js?gt-r11-20261225';
 import {initContentEvidenceDrawer} from './content-evidence.js?gt-r11-20261225';
@@ -35,7 +35,7 @@ function practiceEvidenceTopics(){
   });
 }
 function renderPracticeEvidence(topic,groupIndex,topicIndex){
-  return `<div class="practice-evidence-cases">${topic.cases.map(item=>`<article class="practice-evidence-case"><p class="practice-evidence-summary">${escapeHTML(item.title)}</p><div class="practice-evidence-asr">${item.asrRows.map(row=>{const seconds=timeSeconds(row.time);return `<button type="button" class="goal-evidence-item practice-evidence-row" data-evidence-time="${seconds}" data-group="${groupIndex}" data-topic="${topicIndex}" data-example="${row.exampleIndex}" aria-label="播放 ${recordingTime(seconds)} 的课堂原文"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${recordingTime(seconds)}</time></span><span class="goal-evidence-quote">${escapeHTML(row.text||ASR_FALLBACK)}</span></button>`;}).join('')}</div></article>`).join('')}</div>`;
+  return `<div class="practice-evidence-cases">${topic.cases.map(item=>`<article class="practice-evidence-case"><div class="practice-evidence-asr">${item.asrRows.map(row=>{const seconds=timeSeconds(row.time);return `<button type="button" class="goal-evidence-item practice-evidence-row" data-evidence-time="${seconds}" data-group="${groupIndex}" data-topic="${topicIndex}" data-example="${row.exampleIndex}" aria-label="播放 ${recordingTime(seconds)} 的课堂原文"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${recordingTime(seconds)}</time></span><span class="goal-evidence-quote">${escapeHTML(row.text||ASR_FALLBACK)}</span></button>`;}).join('')}</div></article>`).join('')}</div>`;
 }
 function outcomeMap(kind) {
   const goals=kind==='goals';

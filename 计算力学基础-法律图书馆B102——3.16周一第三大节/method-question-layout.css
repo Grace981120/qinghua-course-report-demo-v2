@@ -18,8 +18,3 @@
 @media(max-width:1100px){#method .method-question-layout{grid-template-columns:1fr;gap:24px}#method .method-question-classifications{min-height:400px}#method .method-question-classification .method-bars{min-height:280px}}
 @media(max-width:560px){#method .method-question-ratios{grid-template-columns:1fr;gap:28px}#method .method-question-ratio{max-width:360px;width:100%;margin:0 auto}#method .method-question-classifications{min-height:360px}#method .method-question-classification .method-bars{min-height:240px}}
 @media print{#method .method-question-layout{grid-template-columns:1fr 1fr}#method .method-question-classifications{min-height:500px}}
-/* 教学提问四宫格图表尺寸与参考图保持一致 */
-#method .method-question-ratio .method-donut{width:150px;height:125px;margin:8px auto 0}
-#method .method-question-ratio .method-donut svg{width:150px;height:125px}
-#method .method-question-ratios .method-legend{max-width:230px;min-height:38px;font-size:11px;line-height:18px}
-#method .method-question-ratios .method-legend button{font-size:11px;line-height:18px}

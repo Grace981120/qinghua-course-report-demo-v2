@@ -50,9 +50,9 @@ export const methodData = {
     {
       "id": "teaching-methods",
       "name": "教学方法",
-      "observation": "识别 3 类有独立目的的教学活动",
+      "observation": "本节课采用4种教学方法。",
       "status": "有证据",
-      "summary": "本课堂识别启发式追问、情境案例与任务练习等有证据的教学活动，排除常规讲授。"
+      "summary": "教师通过启发式追问、情境案例和任务练习组织课堂。"
     }
   ],
   "teachingMethods": [

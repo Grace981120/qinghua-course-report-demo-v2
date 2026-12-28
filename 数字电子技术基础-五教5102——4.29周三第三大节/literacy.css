@@ -3,14 +3,15 @@
 #literacy .content-detail-card{scroll-margin-top:90px}
 #literacy .literacy-civic-category{display:inline-flex;align-items:center;justify-content:center;min-width:46px;height:24px;padding:2px 9px;border:0;border-radius:4px;flex-shrink:0;background:#e8f1ff;color:var(--blue);font-size:12px;line-height:20px;white-space:nowrap}
 #literacy .literacy-civic-category[data-category="政治认同"]{background:#e8fff6;color:#22a06b}
+#literacy .literacy-civic-category[data-category="家国情怀"]{background:#fff0e6;color:#e56717}
 #literacy .literacy-civic-category[data-category="文化素养"]{background:#e8f7ff;color:#1d9fe8}
 #literacy .literacy-civic-category[data-category="法治意识"]{background:#f0edff;color:#6554e8}
-#literacy .literacy-civic-category[data-category="职业素养"]{background:#e6faff;color:#00a9bf}
+#literacy .literacy-civic-category[data-category="职业修养"]{background:#e6faff;color:#00a9bf}
 #literacy .literacy-civic-category[data-category="其他"]{background:#fff0f8;color:#df4b99}
 .analysis-evidence-topic-tag{display:inline-flex;align-items:center;justify-content:center;min-height:24px;margin-left:8px;padding:2px 9px;border:0;border-radius:4px;background:#e8f1ff;color:var(--blue);font-size:12px;line-height:20px;font-weight:600;vertical-align:middle;white-space:nowrap}
 .analysis-evidence-topic-tag[data-category="文化素养"]{background:#e8f7ff;color:#1d9fe8}
 .analysis-evidence-topic-tag[data-category="法治意识"]{background:#f0edff;color:#6554e8}
-.analysis-evidence-topic-tag[data-category="职业素养"]{background:#e6faff;color:#00a9bf}
+.analysis-evidence-topic-tag[data-category="职业修养"]{background:#e6faff;color:#00a9bf}
 @media(max-width:560px){
   .literacy-card-summary{font-size:13px;line-height:23px}
   #literacy footer{align-items:flex-start;gap:12px}

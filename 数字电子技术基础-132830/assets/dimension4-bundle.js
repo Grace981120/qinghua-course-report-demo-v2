@@ -5,158 +5,170 @@ var literacyData = {
   "description": "\u672C\u8282\u8BFE\u5BA1\u8FA9\u601D\u7EF4 5\u520632\u79D2\u3001\u8868\u8FBE\u80FD\u529B 1\u520646\u79D2\u3001\u5408\u4F5C\u80FD\u529B 2\u520636\u79D2\uFF1B\u8BFE\u7A0B\u601D\u653F 4 \u5904\u3001\u9AD8\u9636\u6027 6 \u5904\u3001\u521B\u65B0\u6027 3 \u5904\u3001\u6311\u6218\u5EA6 3 \u5904\u3002",
   "insight": "\u4EE5 CMOS \u53CD\u76F8\u5668\u4E92\u8865\u7ED3\u6784\u4E0E\u903B\u8F91\u95E8\u4E32\u5E76\u8054\u63A8\u5BFC\u4E3A\u4E3B\u7EBF\uFF0C\u89C2\u5BDF\u8D28\u7591\u8BBA\u8BC1\u3001\u8868\u8FBE\u673A\u4F1A\u3001\u534F\u4F5C\u4EFB\u52A1\u4E0E\u4EF7\u503C\u5F15\u5BFC\uFF1B\u5B66\u751F\u5C0F\u7EC4\u4EA7\u51FA\u4E0E\u4EF7\u503C\u5224\u65AD\u5C1A\u7F3A\u5C11\u53EF\u6838\u9A8C\u8BB0\u5F55\u3002",
   "civic": {
-    "title": "\u8BFE\u7A0B\u601D\u653F",
-    "summary": "\u8BFE\u5802\u56F4\u7ED5\u8FDE\u7EBF\u89C4\u8303\u3001\u6A21\u5757\u534F\u4F5C\u3001\u9009\u503C\u4F59\u91CF\u4E0E\u65B9\u6CD5\u5F15\u5BFC\u5F00\u5C55 4 \u6B21\u601D\u653F\u8BB2\u6388\uFF0C\u5747\u5C5E\u804C\u4E1A\u4FEE\u517B\uFF1A\u4E0E\u975E\u95E8\u8FDE\u7EBF\u89C4\u8303\u7684\u96F6\u5BB9\u5FCD\u8981\u6C42\u3001\u6A21\u5757\u63A5\u53E3\u7535\u5E73\u672A\u534F\u5546\u7684\u534F\u4F5C\u6848\u4F8B\u3001\u4E0A\u62C9\u7535\u963B\u53D6\u503C\u7559\u4F59\u91CF\u7684\u5DE5\u7A0B\u4F5C\u98CE\u63D0\u9192\u3001\u6A21\u5757\u5316\u590D\u7528\u7684\u79D1\u5B66\u601D\u7EF4\u5F15\u5BFC\u3002\u4E0E\u4E13\u4E1A\u77E5\u8BC6\u7ED3\u5408\u81EA\u7136\uFF0C\u4F46\u591A\u4E3A\u89C4\u8303\u63D0\u9192\uFF0C\u7F3A\u5C11\u60C5\u5883\u5316\u4EF7\u503C\u5F15\u9886\u3002\u5EFA\u8BAE\u5728 OD \u95E8\u4E0E\u7EBF\u4E0E\u73AF\u8282\u5B89\u6392\u4E00\u6B21\u5C0F\u7EC4\u63A5\u53E3\u7535\u5E73\u534F\u5546\u6848\u4F8B\u8BA8\u8BBA\uFF0C\u8BA9\u5404\u7EC4\u5199\u660E\u7EDF\u4E00\u6807\u51C6\u7684\u8D23\u4EFB\u5206\u5DE5\uFF0C\u5E76\u4EE5\u4E66\u9762\u4F5C\u4E1A\u4E0E\u8BFE\u5802\u53D1\u8A00\u8BB0\u5F55\u6838\u9A8C\u5176\u89C4\u8303\u610F\u8BC6\u3002",
+    "title": "课程思政",
+    "summary": "教师把连线规范贯穿考试与实验，用模块接口电平不一致说明团队协作的重要性，并用高压线比喻参数取值的安全边界，提醒学生为电路变化留出余量。",
     "items": [
       {
-        "name": "\u601D\u653F\u5143\u7D20\u8BB2\u6388\u7684\u4E30\u5BCC\u6027",
+        "name": "思政元素讲授的丰富性",
         "examples": [
           {
             "time": "68:24",
-            "text": "\u6211\u4E0D\u7BA1\uFF0C\u6211\u4E0D\u7BA1\u6211\u51FA\u9898\u91CC\u8FB9\u6709\u6CA1\u6709\u5206\u503C\uFF0C\u53EA\u8981\u4F60\u51FA\u73B0\u4E86\uFF0C\u6211\u5C31\u6263\u4E24\u3002",
-            "digest": "\u4EE5\u6263\u5206\u6807\u51C6\u4E3A\u4F8B\uFF0C\u5F3A\u8C03\u8003\u8BD5\u4E2D\u5BF9\u8FDE\u7EBF\u89C4\u8303\u7684\u4E25\u683C\u8981\u6C42",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "text": "我不管，我不管我出题里边有没有分值，只要你出现了，我就扣两。",
+            "digest": "以扣分标准为例，强调考试中对连线规范的严格要求",
+            "category": "职业修养"
           },
           {
             "time": "70:18",
-            "text": "\u65E0\u8BBA\u662F\u8003\u8BD5\u8FD8\u662F\u5B9E\u9A8C\u8FD8\u662F\u54EA\u513F\uFF0C\u53EA\u8981\u51FA\u73B0\u6211\uFF0C\u4E0D\u7BA1\u6709\u6CA1\u6709\u5206\u503C\uFF0C\u671F\u4E2D\u671F\u672B\u53EA\u8981\u770B\u89C1\u4F60\u8FD9\u4E48\u8FDE\u7EBF\u5C31\u662F\u4E24\u5206\u513F\u3002",
-            "digest": "\u8BF4\u660E\u8FDE\u7EBF\u89C4\u8303\u8981\u6C42\u8D2F\u7A7F\u8003\u8BD5\u3001\u5B9E\u9A8C\u7B49\u573A\u666F",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "text": "无论是考试还是实验还是哪儿，只要出现我，不管有没有分值，期中期末只要看见你这么连线就是两分儿。",
+            "digest": "说明连线规范要求贯穿考试、实验等场景",
+            "category": "职业修养"
           },
           {
             "time": "72:48",
-            "text": "\u5176\u5B9E\u4F60\u60F3\u5176\u5B9E\u8FD9\u5728\u590D\u6742\u7684\u8FC7\u7A0B\u5F53\u4E2D\uFF0C\u4E00\u590D\u6742\u7CFB\u7EDF\u8BBE\u8BA1\u5F53\u4E2D\u4E00\u5B9A\u4F1A\u9762\u4E34\u8FD9\u6837\u6211\u4EEC\u76F8\u4E92\u4E4B\u95F4\u7684\u534F\u4F5C\uFF0C\u6211\u4EEC\u5728\u4E00\u5F00\u59CB\u7684\u65F6\u5019\u6700\u5173\u6CE8\u7684\u5C31\u662F\u903B\u8F91\u8FD0\u7B97\uFF0C\u5BF9\u5417\u3002",
-            "digest": "\u4EE5\u590D\u6742\u7CFB\u7EDF\u8BBE\u8BA1\u4E3A\u4F8B\uFF0C\u8BF4\u660E\u76F8\u4E92\u534F\u4F5C\u4E0E\u903B\u8F91\u8FD0\u7B97\u7684\u91CD\u8981\u6027",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "text": "其实你想其实这在复杂的过程当中，一复杂系统设计当中一定会面临这样我们相互之间的协作，我们在一开始的时候最关注的就是逻辑运算，对吗。",
+            "digest": "以复杂系统设计为例，说明相互协作与逻辑运算的重要性",
+            "category": "职业修养"
           },
           {
             "time": "81:27",
-            "text": "\u6570\u5B57\u7535\u8DEF\u9009\u503C\u6570\u5B57\u7535\u8DEF\u901A\u5E38\u7684\u90FD\u662F\u4E00\u4E2A\u4E0A\u9650\u4E00\u4E2A\u4E0B\u9650\u7684\u65F6\u5019\uFF0C\u5176\u5B9E\u4F60\u5728\u9009\u503C\u7684\u65F6\u5019\uFF0C\u62DC\u6258\u4F60\u4EEC\u4FE9\u4E00\u5B9A\u79BB\u5F97\u8001\u8FDC\u5462\uFF0C\u62DC\u6258\u4F60\u5728\u4E2D\u95F4\u9009\u4E2A\u503C\u597D\u5417\u3002",
-            "digest": "\u5F15\u5BFC\u53C2\u6570\u5408\u7406\u9009\u503C\uFF0C\u6E17\u900F\u4E25\u8C28\u7684\u5DE5\u7A0B\u6001\u5EA6",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "text": "数字电路选值数字电路通常的都是一个上限一个下限的时候，其实你在选值的时候，拜托你们俩一定离得老远呢，拜托你在中间选个值好吗。",
+            "digest": "引导参数合理选值，渗透严谨的工程态度",
+            "category": "职业修养"
           },
           {
             "time": "64:00",
-            "text": "\u7535\u8DEF\u8BBE\u8BA1\u7684\u6A21\u5757\u5316\u548C\u5B83\u7684\u590D\u7528\u6027\uFF0C\u5BF9\u5417\uFF1F",
-            "digest": "\u70B9\u660E\u7535\u8DEF\u8BBE\u8BA1\u6A21\u5757\u5316\u4E0E\u590D\u7528\u6027\u7684\u4EF7\u503C",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "text": "电路设计的模块化和它的复用性，对吗？",
+            "digest": "点明电路设计模块化与复用性的价值",
+            "category": "职业修养"
           },
           {
             "time": "64:05",
-            "text": "\u4F60\u4E5F\u653E\u5F03\u4E86\u4EE3\u5165\u5B9A\u7406\uFF0C\u90A3\u4F60\u5C31\u6D3B\u8BE5\u5217\u771F\u3002",
-            "digest": "\u4EE5\u653E\u5F03\u4EE3\u5165\u5B9A\u7406\u7684\u540E\u679C\u4E3A\u4F8B\uFF0C\u63D0\u9192\u592F\u5B9E\u57FA\u7840\u65B9\u6CD5",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "text": "你也放弃了代入定理，那你就活该列真。",
+            "digest": "以放弃代入定理的后果为例，提醒夯实基础方法",
+            "category": "职业修养"
           }
         ]
       },
       {
-        "name": "\u601D\u653F\u5143\u7D20\u4E0E\u4E13\u4E1A\u77E5\u8BC6\u7684\u878D\u5408\u6027",
+        "name": "思政元素与专业知识的融合性",
         "examples": [
           {
             "time": "69:23",
-            "text": "\u5C31\u662F\u4E0A\u8FB9\u4E5F\u662F\u5C0F\u7535\u963B\uFF0C\u4E0B\u8FB9\u4E5F\u662F\u5C0F\u7535\u963B\uFF0C\u76F4\u63A5\u628A\u90A3\u4E2A\u7535\u6E90\u77ED\u4E86\u3002",
-            "digest": "\u5206\u6790\u7535\u963B\u53D6\u503C\u4E0D\u5F53\u5BFC\u81F4\u7535\u6E90\u77ED\u8DEF\u7684\u540E\u679C",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "text": "就是上边也是小电阻，下边也是小电阻，直接把那个电源短了。",
+            "digest": "分析电阻取值不当导致电源短路的后果",
+            "category": "职业修养"
           },
           {
             "time": "70:18",
-            "text": "\u65E0\u8BBA\u662F\u8003\u8BD5\u8FD8\u662F\u5B9E\u9A8C\u8FD8\u662F\u54EA\u513F\uFF0C\u53EA\u8981\u51FA\u73B0\u6211\uFF0C\u4E0D\u7BA1\u6709\u6CA1\u6709\u5206\u503C\uFF0C\u671F\u4E2D\u671F\u672B\u53EA\u8981\u770B\u89C1\u4F60\u8FD9\u4E48\u8FDE\u7EBF\u5C31\u662F\u4E24\u5206\u513F\u3002",
-            "digest": "\u8BF4\u660E\u8FDE\u7EBF\u89C4\u8303\u8981\u6C42\u8D2F\u7A7F\u8003\u8BD5\u3001\u5B9E\u9A8C\u7B49\u573A\u666F",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "text": "无论是考试还是实验还是哪儿，只要出现我，不管有没有分值，期中期末只要看见你这么连线就是两分儿。",
+            "digest": "说明连线规范要求贯穿考试、实验等场景",
+            "category": "职业修养"
           },
           {
             "time": "72:48",
-            "text": "\u5176\u5B9E\u4F60\u60F3\u5176\u5B9E\u8FD9\u5728\u590D\u6742\u7684\u8FC7\u7A0B\u5F53\u4E2D\uFF0C\u4E00\u590D\u6742\u7CFB\u7EDF\u8BBE\u8BA1\u5F53\u4E2D\u4E00\u5B9A\u4F1A\u9762\u4E34\u8FD9\u6837\u6211\u4EEC\u76F8\u4E92\u4E4B\u95F4\u7684\u534F\u4F5C\uFF0C\u6211\u4EEC\u5728\u4E00\u5F00\u59CB\u7684\u65F6\u5019\u6700\u5173\u6CE8\u7684\u5C31\u662F\u903B\u8F91\u8FD0\u7B97\uFF0C\u5BF9\u5417\u3002",
-            "digest": "\u4EE5\u590D\u6742\u7CFB\u7EDF\u8BBE\u8BA1\u4E3A\u4F8B\uFF0C\u8BF4\u660E\u76F8\u4E92\u534F\u4F5C\u4E0E\u903B\u8F91\u8FD0\u7B97\u7684\u91CD\u8981\u6027",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "text": "其实你想其实这在复杂的过程当中，一复杂系统设计当中一定会面临这样我们相互之间的协作，我们在一开始的时候最关注的就是逻辑运算，对吗。",
+            "digest": "以复杂系统设计为例，说明相互协作与逻辑运算的重要性",
+            "category": "职业修养"
           },
           {
             "time": "76:28",
-            "text": "\u5B83\u628A\u903B\u8F91\u9AD8\u7535\u9891\u7684\u5B9A\u4E49\u6743\u4EA4\u7ED9\u4E86\u540E\u7AEF\uFF0C\u5B8C\u6210\u4E86\u6570\u5B57\u7535\u8DEF\u6A21\u5757\u548C\u6A21\u5757\u4E4B\u95F4\u9AD8\u7535\u9891\u7684\u53D8\u6362\u3002",
-            "digest": "\u8BF4\u660E\u6F0F\u6781\u5F00\u8DEF\u7ED3\u6784\u5B8C\u6210\u6A21\u5757\u95F4\u7535\u5E73\u53D8\u6362\u7684\u5DE5\u7A0B\u4EF7\u503C",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "text": "它把逻辑高电频的定义权交给了后端，完成了数字电路模块和模块之间高电频的变换。",
+            "digest": "说明漏极开路结构完成模块间电平变换的工程价值",
+            "category": "职业修养"
           },
           {
             "time": "81:17",
-            "text": "\u6240\u4EE5\u4F60\u770B\u4E00\u4E0B\u4F1A\u8F93\u51FA\u9AD8\u4F4E\u7535\u74F6\u7684\u65F6\u5019\uFF0C\u4E00\u4E2A\u51B3\u5B9A\u4E0A\u9650\uFF0C\u4E00\u4E2A\u51B3\u5B9A\u4E0B\u9650\uFF0C\u7136\u540E\u4F60\u5728\u8FD9\u4E2A\u4E2D\u95F4\u9009\u4E00\u4E2A\u503C\u5BF9\u5427\u5C31\u53EF\u4EE5\u4E86\uFF0C\u6CE8\u610F\u3002",
-            "digest": "\u660E\u786E\u4E0A\u4E0B\u9650\u5404\u51B3\u5B9A\u4E00\u7AEF\u7535\u5E73\uFF0C\u5F15\u5BFC\u5728\u4E2D\u95F4\u9009\u503C",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "text": "所以你看一下会输出高低电瓶的时候，一个决定上限，一个决定下限，然后你在这个中间选一个值对吧就可以了，注意。",
+            "digest": "明确上下限各决定一端电平，引导在中间选值",
+            "category": "职业修养"
           },
           {
             "time": "82:08",
-            "text": "\u5982\u679C\u4F60\u4F46\u51E1\u540E\u8FB9\u8D1F\u8F7D\u518D\u591A\u5E26\u4E00\u4E2A\u95E8",
-            "digest": "\u8BF4\u660E\u8D1F\u8F7D\u589E\u52A0\u4E00\u4E2A\u95E8\u7535\u8DEF\u5BF9\u8F93\u51FA\u7684\u5F71\u54CD",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "text": "如果你但凡后边负载再多带一个门",
+            "digest": "说明负载增加一个门电路对输出的影响",
+            "category": "职业修养"
           },
           {
             "time": "64:00",
-            "text": "\u7535\u8DEF\u8BBE\u8BA1\u7684\u6A21\u5757\u5316\u548C\u5B83\u7684\u590D\u7528\u6027\uFF0C\u5BF9\u5417\uFF1F",
-            "digest": "\u70B9\u660E\u7535\u8DEF\u8BBE\u8BA1\u6A21\u5757\u5316\u4E0E\u590D\u7528\u6027\u7684\u4EF7\u503C",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "text": "电路设计的模块化和它的复用性，对吗？",
+            "digest": "点明电路设计模块化与复用性的价值",
+            "category": "职业修养"
           },
           {
             "time": "61:07",
-            "text": "\u903B\u8F91\u8F93\u5165\u7684\u4E0D\u4E00\u6837\uFF0C\u6211\u7684\u5185\u7EC4\u4E0D\u4E00\u6837\uFF0C\u6211\u7684\u8D28\u91CF\u8FD8\u4E0D\u4E00\u6837\uFF0C\u6211\u662F\u6709\u6CE2\u52A8\u7684\uFF0C\u8FD9\u662F\u6211\u7279\u522B\u4E0D\u559C\u6B22\u7684\uFF0C\u6240\u4EE5\u8FD9\u4E48\u4E0B\u6765\u4E4B\u540E\u4F60\u4F1A\u53D1\u73B0\u3002",
-            "digest": "\u5206\u6790\u903B\u8F91\u8F93\u5165\u4E0D\u540C\u5E26\u6765\u7684\u5185\u963B\u6CE2\u52A8\u53CA\u5176\u5DE5\u7A0B\u4E0D\u5B9C",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "text": "逻辑输入的不一样，我的内组不一样，我的质量还不一样，我是有波动的，这是我特别不喜欢的，所以这么下来之后你会发现。",
+            "digest": "分析逻辑输入不同带来的内阻波动及其工程不宜",
+            "category": "职业修养"
           }
         ]
       },
       {
-        "name": "\u601D\u653F\u5143\u7D20\u878D\u5408\u7684\u9002\u5207\u6027",
+        "name": "思政元素融合的适切性",
         "examples": [
           {
             "time": "69:34",
-            "text": "\u5176\u5B9E\u8FD9\u4E2A\u4F60\u4EEC\u5728\u6A21\u62DF\u7535\u8DEF\u5F53\u4E2D\u5DF2\u7ECF\u8BB2\u8FC7\uFF0C\u4FE1\u53F7\u6E90\u80FD\u77ED\u5417\uFF1F",
-            "digest": "\u56DE\u987E\u6A21\u7535\u4E2D\u4FE1\u53F7\u6E90\u4E0D\u80FD\u77ED\u8DEF\u7684\u7ED3\u8BBA\uFF0C\u8854\u63A5\u65B0\u77E5",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "text": "其实这个你们在模拟电路当中已经讲过，信号源能短吗？",
+            "digest": "回顾模电中信号源不能短路的结论，衔接新知",
+            "category": "职业修养"
           },
           {
             "time": "70:32",
-            "text": "\u90A3\uFF0C\u4E0B\u8FB9\u513F\uFF0C\u6211\u4EEC\u5F00\u3002",
-            "digest": "\u6F14\u793A\u5F00\u5173\u6253\u5F00\u64CD\u4F5C",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "text": "那，下边儿，我们开。",
+            "digest": "演示开关打开操作",
+            "category": "职业修养"
           },
           {
             "time": "73:20",
-            "text": "\u8FD8\u597D\u5927\u5BB6\u8FD8\u6BD4\u8F83\u6709\u826F\u6027\uFF0C\u4F60\u4EEC\u5B66\u957F\u7ECF\u5E38\u5E72\u8FD9\u4E8B\u513F\uFF0C\u8BA9\u4ED6\u4EEC\u4ECE\u5927\u3002",
-            "digest": "\u63D0\u53CA\u5B66\u957F\u7684\u5E38\u89C1\u64CD\u4F5C\u60EF\u4F8B\uFF0C\u4E88\u4EE5\u63D0\u9192",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "text": "还好大家还比较有良性，你们学长经常干这事儿，让他们从大。",
+            "digest": "提及学长的常见操作惯例，予以提醒",
+            "category": "职业修养"
           },
           {
             "time": "73:28",
-            "text": "\u90A3\u5927\u5BB6\u8FD8\u8BB0\u5F97\u4E0A\u8282\u8BFE\u6211\u4EEC\u8BB2\u90A3\u4E2A\u4FDD\u62A4\u7535\u8DEF\u7684\u65F6\u5019\uFF0C\u90A3\u4E2A\u4FDD\u62A4\u7535\u8DEF\u600E\u4E48\u3002",
-            "digest": "\u56DE\u987E\u4E0A\u8282\u8BFE\u4FDD\u62A4\u7535\u8DEF\u5185\u5BB9\uFF0C\u5F62\u6210\u77E5\u8BC6\u8854\u63A5",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "text": "那大家还记得上节课我们讲那个保护电路的时候，那个保护电路怎么。",
+            "digest": "回顾上节课保护电路内容，形成知识衔接",
+            "category": "职业修养"
           },
           {
             "time": "82:34",
-            "text": "\u9664\u4E86\u8FD9\u4E2A\u6211\u4EEC\u770B\u5230\u7684\u8FD9\u4E2A od\u95E8\u4E4B\u5916\uFF0C\u6211\u4EEC\u5728 cmos\u5F53\u4E2D\u8FD8\u6709\u4F20\u8F93\u95E8\uFF0C\u4E5F\u5C31\u662F\u6211\u4EEC\u7684\u53CC\u5411\u6A21\u62DF\u5F00\u5173\u3002",
-            "digest": "\u7531\u6F0F\u6781\u5F00\u8DEF\u95E8\u5EF6\u4F38\u5230\u4F20\u8F93\u95E8\u4E0E\u53CC\u5411\u6A21\u62DF\u5F00\u5173",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "text": "除了这个我们看到的这个 od门之外，我们在 cmos当中还有传输门，也就是我们的双向模拟开关。",
+            "digest": "由漏极开路门延伸到传输门与双向模拟开关",
+            "category": "职业修养"
+          },
+          {
+            "time": "70:18",
+            "text": "无论是考试还是实验还是哪儿，只要出现我，不管有没有分值，期中期末只要看见你这么连线就是两分儿。",
+            "digest": "教师把考试中的连线要求延伸到实验操作，提醒学生在不同场合遵守同一规范。",
+            "category": "职业修养"
+          },
+          {
+            "time": "82:18",
+            "text": "既然是上线和下线，其实就像高压线一样，你往中间站好吗？",
+            "digest": "讲解电阻选值时用高压线打比方，提醒学生避开上下限，为电路变化留出余量。",
+            "category": "职业修养"
           }
         ]
       },
       {
-        "name": "\u8BFE\u7A0B\u601D\u653F\u6559\u5B66\u7684\u60C5\u666F\u6027",
+        "name": "课程思政教学的情景性",
         "examples": [
           {
             "time": "71:56",
-            "text": "\u4F46\u662F\uFF0C\u6709\u4E00\u4E2A\u4E8B\u60C5\uFF0C\u4ED6\u4EEC\u6CA1\u5546\u3002",
-            "digest": "\u6307\u51FA\u5B66\u751F\u95F4\u672A\u5145\u5206\u5546\u5B9A\u7684\u4E8B\u9879",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "text": "但是，有一个事情，他们没商。",
+            "digest": "指出学生间未充分商定的事项",
+            "category": "职业修养"
           },
           {
             "time": "72:48",
-            "text": "\u5176\u5B9E\u4F60\u60F3\u5176\u5B9E\u8FD9\u5728\u590D\u6742\u7684\u8FC7\u7A0B\u5F53\u4E2D\uFF0C\u4E00\u590D\u6742\u7CFB\u7EDF\u8BBE\u8BA1\u5F53\u4E2D\u4E00\u5B9A\u4F1A\u9762\u4E34\u8FD9\u6837\u6211\u4EEC\u76F8\u4E92\u4E4B\u95F4\u7684\u534F\u4F5C\uFF0C\u6211\u4EEC\u5728\u4E00\u5F00\u59CB\u7684\u65F6\u5019\u6700\u5173\u6CE8\u7684\u5C31\u662F\u903B\u8F91\u8FD0\u7B97\uFF0C\u5BF9\u5417\u3002",
-            "digest": "\u4EE5\u590D\u6742\u7CFB\u7EDF\u8BBE\u8BA1\u4E3A\u4F8B\uFF0C\u8BF4\u660E\u76F8\u4E92\u534F\u4F5C\u4E0E\u903B\u8F91\u8FD0\u7B97\u7684\u91CD\u8981\u6027",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "text": "其实你想其实这在复杂的过程当中，一复杂系统设计当中一定会面临这样我们相互之间的协作，我们在一开始的时候最关注的就是逻辑运算，对吗。",
+            "digest": "以复杂系统设计为例，说明相互协作与逻辑运算的重要性",
+            "category": "职业修养"
           },
           {
             "time": "82:18",
-            "text": "\u65E2\u7136\u662F\u4E0A\u7EBF\u548C\u4E0B\u7EBF\uFF0C\u5176\u5B9E\u5C31\u50CF\u9AD8\u538B\u7EBF\u4E00\u6837\uFF0C\u4F60\u5F80\u4E2D\u95F4\u7AD9\u597D\u5417\uFF1F",
-            "digest": "\u4EE5\u9AD8\u538B\u7EBF\u4E3A\u55BB\uFF0C\u5F3A\u8C03\u53C2\u6570\u53D6\u503C\u7684\u5B89\u5168\u8FB9\u754C",
-            "category": "\u804C\u4E1A\u4FEE\u517B"
+            "text": "既然是上线和下线，其实就像高压线一样，你往中间站好吗？",
+            "digest": "以高压线为喻，强调参数取值的安全边界",
+            "category": "职业修养"
           }
         ]
       }
@@ -6661,8 +6673,7 @@ var escapeHTML3 = (value) => String(value).replace(/[&<>"']/g, (c) => ({ "&": "&
 var asset = (name) => `assets/figma/literacy-${name}.svg`;
 var civicAsr = Object.fromEntries(literacyData.civic.items.flatMap((item) => item.examples.map((e) => [e.time, e.text])));
 var advancedAsr = Object.fromEntries(literacyData.advanced.items.flatMap((item) => item.examples.map((e) => [e.time, e.text])));
-var civicTimes = /* @__PURE__ */ new Set(["68:24", "70:18", "72:48", "81:27", "64:00"]);
-var civicItems = literacyData.civic.items.map((item) => ({ ...item, examples: item.examples.filter((example) => civicTimes.has(example.time)).map((example) => ({ ...example, category: example.time === "72:48" ? "\u534F\u4F5C\u8D23\u4EFB" : example.time === "64:00" ? "\u79D1\u5B66\u7CBE\u795E" : "\u5DE5\u7A0B\u89C4\u8303" })) })).filter((item) => item.examples.length);
+var civicItems = literacyData.civic.items.map(item => ({...item, examples: item.examples.filter(example => ["68:24","70:18","72:48","81:27","64:00","82:18"].includes(example.time))}));
 function literacyEvidenceRows(item, index, kind) {
   return '<div class="content-examples">' + item.examples.map(
     (example, exampleIndex) => '<button type="button" class="content-example" data-literacy-' + kind + '="' + index + '" data-example="' + exampleIndex + '" aria-label="\u67E5\u770B' + escapeHTML3(item.name) + " " + escapeHTML3(example.time) + " " + escapeHTML3(item.name) + "\u8BFE\u5802\u8BC1\u636E\uFF1A" + escapeHTML3(example.digest) + '"><span class="content-time"><img src="assets/figma/content-img.svg" width="14" height="14" alt=""><time>' + escapeHTML3(example.time) + '</time></span><span class="content-example-copy">' + escapeHTML3(example.digest) + "</span>" + (kind === "civic" ? '<span class="literacy-civic-category" data-category="' + escapeHTML3(example.category || "") + '">' + escapeHTML3(example.category || "") + "</span>" : "") + "</button>"
@@ -6676,7 +6687,7 @@ function advancedCard(item, index) {
   return '<article class="content-detail-card" id="literacy-advanced-' + index + '"><div class="content-card-heading"><h3>' + escapeHTML3(item.name) + '</h3><span class="content-card-count">' + item.examples.length + " \u6761</span></div>" + body + "</article>";
 }
 function civicSection() {
-  return '<section class="card section" id="literacy-values" aria-labelledby="literacy-values-title"><div class="section-heading"><h2 id="literacy-values-title">' + escapeHTML3(literacyData.civic.title) + '</h2></div><div class="attitude-insight"><img src="' + asset("ai") + '" width="16" height="16" alt=""><p>\u8BFE\u5802\u4E2D\u8BC6\u522B\u5230 ' + civicItems.length + ' \u7C7B\u8BFE\u7A0B\u601D\u653F\u60C5\u5883\uFF0C\u6D89\u53CA\u89C4\u8303\u610F\u8BC6\u3001\u534F\u4F5C\u8D23\u4EFB\u4E0E\u5DE5\u7A0B\u4E25\u8C28\u6027\u3002</p></div><div class="content-feature-grid">' + civicItems.map(civicCard).join("") + "</div></section>";
+  return '<section class="card section" id="literacy-values" aria-labelledby="literacy-values-title"><div class="section-heading"><h2 id="literacy-values-title">' + escapeHTML3(literacyData.civic.title) + '</h2></div><div class="attitude-insight"><img src="' + asset("ai") + '" width="16" height="16" alt=""><p>' + escapeHTML3(literacyData.civic.summary) + '</p></div><div class="content-feature-grid">' + civicItems.map(civicCard).join("") + "</div></section>";
 }
 function initLiteracy({ openDialog }) {
   const root = document.querySelector("#literacy");
@@ -6699,7 +6710,7 @@ function initLiteracy({ openDialog }) {
       <div class="section-heading"><h2 id="literacy-analysis-title">\u6559\u5B66\u7D20\u517B</h2></div>
       <div class="attitude-insight"><img src="${asset("ai")}" width="16" height="16" alt=""><p>${literacyData.insight}</p></div>
       <div class="literacy-skill-grid">${skillSections.map((s) => `<article class="content-detail-card" id="literacy-${s.id}" aria-labelledby="literacy-${s.id}-title">
-        <div class="content-card-heading"><h3 id="literacy-${s.id}-title">${s.name}</h3><span class="content-card-count">${s.examples.length} \u6761</span></div><p class="literacy-card-summary">${s.summary}</p>
+        <div class="content-card-heading"><h3 id="literacy-${s.id}-title">${s.name}</h3><span class="content-card-count">${s.examples.length} \u6761</span></div><p class="literacy-card-summary">${s.id==='collaboration' && !s.examples.length ? '课堂缺乏小组协作任务，不利于培养学生团队合作的能力，建议设置小组学习任务或项目，培养学生有效沟通、协作解决问题的能力。' : s.id==='communication' && !s.examples.length ? '本课节为学生提供的口头或书面表达观点的机会较少，建议增加互动环节，鼓励学生清晰、准确、有条理地表达自己的理解和见解。' : s.summary}</p>
         <div class="content-examples">${s.examples.map((e, i) => `<button class="content-example" data-literacy-example="${s.id}" data-example="${i}" aria-label="\u67E5\u770B${s.name} ${e.time}\u8BFE\u5802\u8BC1\u636E\uFF1A${escapeHTML3(e.digest)}"><span class="content-time"><img src="${asset("clock")}" width="14" height="14" alt=""><time>${e.time}</time></span><span>${escapeHTML3(e.digest)}</span></button>`).join("")}</div>
       </article>`).join("")}</div>
     </section>

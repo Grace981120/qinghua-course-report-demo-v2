@@ -2,17 +2,17 @@ import {installVerifiedAsr,verifiedDialogMarkup} from '../verified-asr.js?v=veri
 import {recordingData as verifiedRecording,recordingTime as verifiedTime} from './recording-data.js?v=316-r785';
 import {courseData} from './course-data.js?v=316-r785';
 import {mergedReportData} from './merged-report-data.js?v=316-r785';
-import {literacyData} from './literacy-data.js?v=316-r785';
-import {initLiteracy} from './assets/dimension4-bundle.js';
-import {methodData} from './method-data.js?v=316-r785';
-import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
-import {contentData} from './content-data.js?v=316-r785';
-import {initContent} from './content.js?v=verified16';
-import {attitudeData} from './attitude-data.js?v=316-r785';
-import {initAttitude,seatedText} from './attitude.js?v=pose16';
+import {literacyData} from './literacy-data.js?v=outer-label-v1';
+import {initLiteracy} from './assets/dimension4-bundle.js?v=civic-labels-v1';
+import {methodData} from './method-data.js?v=method-axis-count-v2';
+import {initMethod, teachingMethodCount} from './method.js?v=board-seconds-v4';
+import {contentData} from './content-data.js?v=knowledge-normal-v3';
+import {initContent} from './content.js?v=skill-empty-v1';
+import {attitudeData} from './attitude-data.js?v=abnormal-summary-v3';
+import {initAttitude,seatedText} from './attitude.js?v=management-match-v1';
 import {initReportSectionNav} from './report-section-nav.js?v=316-r785';
 import {initAiAssistant} from './ai-assistant.js?v=316-r785';
-import {rubricData} from './rubric-data.js?v=remove-patrol-20261231';
+import {rubricData} from './rubric-data.js?v=subject-count-v3';
 for(const indicator of rubricData[0].indicators){
   for(const point of indicator.points){
     if(point.name==='教师就坐时长') point.performance=seatedText;
@@ -47,7 +47,7 @@ const overviewInsights = [
  {id:'highlights',title:'课堂亮点',items:[
   {title:'课堂以弯矩图绘制为主线，串联四类学科方法',description:'教师以弯矩图绘制为主线，依次介绍欧拉-伯努利梁理论、微分关系法、增量关系法与叠加法，说明各方法的适用条件与选用依据。'},
   {title:'课堂剖析理论假定边界，以范式对比培养审辩思维',description:'教师通过取矩位置设问、理论假定边界剖析与学科范式对比培养审辩思维，引导学生辨析理论适用条件。'},
-  {title:'课程思政以校友成长故事创设情境',description:'以校友成长故事创设奋斗教育情境，自然衔接专业知识，覆盖政治认同、文化素养、职业修养、家国情怀四个元素。'}
+  {title:'课程思政以校友成长故事创设情境',description:'以校友成长故事创设奋斗教育情境，自然衔接专业知识，涉及社会观察、文化素养、学科历史与校友情谊。'}
  ]},
  {id:'improvements',title:'可提升',items:[
   {title:'课堂以教师讲授为主，学生应答多为简短回复',description:'课堂为讲授型（Rt ≈ 0.70），识别到 11 次学生回答、多为简短应答，未识别到小组协作；建议在叠加法环节请学生说明绘图思路与依据。'},
@@ -125,7 +125,7 @@ function renderRubricPanel(index) {
     const action = indicator.target ? `<button type="button" data-rubric-dimension="${index}" data-rubric-target="${escapeHTML(indicator.target)}" aria-label="查看${escapeHTML(indicator.name)}详细分析">查看分析 <span aria-hidden="true">↗</span></button>` : '';
     return `<article class="rubric-indicator-card" aria-labelledby="rubric-indicator-${index}-${indicatorIndex}"><div class="rubric-indicator-head"><div class="rubric-indicator-heading"><h4 id="rubric-indicator-${index}-${indicatorIndex}">${escapeHTML(indicator.name)}</h4></div>${action}</div><div class="rubric-point-list">${rows}</div></article>`;
   }).join('');
-  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100。维度得分保留 1 位小数。</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档依据本节课实际表现；无证据项显示未提及或未识别到。</p>`;
+  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100。维度得分保留 1 位小数。</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档依据本节课实际表现。</p>`;
 }
 function showRubricGradePopover(trigger) {
   const [dimensionIndex,indicatorIndex,pointIndex] = trigger.dataset.rubricScore.split('-').map(Number);

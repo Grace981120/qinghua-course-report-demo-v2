@@ -60,17 +60,6 @@ export const rubricData = [
               }
             ],
             "sourceRow": 5
-          },
-          {
-            "name": "是否本人授课",
-            "performance": "本人授课",
-            "scored": false,
-            "score": null,
-            "max": null,
-            "matchedGrade": null,
-            "grades": [],
-            "sourceRow": 6,
-            "reason": "未配置评分档位"
           }
         ]
       },
@@ -151,7 +140,7 @@ export const rubricData = [
         "points": [
           {
             "name": "下装类型",
-            "performance": "教师穿着得体且规范。",
+            "performance": "教师穿着及膝以下裤子/裙子。",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -180,7 +169,7 @@ export const rubricData = [
         "points": [
           {
             "name": "敏感词（涉黄/涉政/涉暴）次数",
-            "performance": "敏感词0次。",
+            "performance": "无敏感词",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -219,7 +208,7 @@ export const rubricData = [
         "points": [
           {
             "name": "看手机、接打电话和吸烟次数",
-            "performance": "看手机、接打电话和吸烟共0次。",
+            "performance": "无教师异常行为",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -258,7 +247,7 @@ export const rubricData = [
         "points": [
           {
             "name": "关注课堂秩序（考勤、纪律管理）次数",
-            "performance": "关注课堂秩序1次。",
+            "performance": "关注课堂秩序1次",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -279,7 +268,7 @@ export const rubricData = [
           },
           {
             "name": "关注学习状态（提醒学生看黑板/屏幕、提醒学生看书/教材、提醒学生做笔记）次数",
-            "performance": "课堂提醒学生看黑板 / 屏幕0次、提醒看书本 / 教材0次、提醒做笔记0次。",
+            "performance": "未关注",
             "scored": true,
             "score": 3,
             "max": 10,
@@ -353,7 +342,7 @@ export const rubricData = [
         "points": [
           {
             "name": "教学重难点讲述时长",
-            "performance": "讲述教学重难点 6 项。",
+            "performance": "提及教学重难点6项",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -421,7 +410,7 @@ export const rubricData = [
         "points": [
           {
             "name": "学科思维：介绍学科特有核心理论和方法论的时长",
-            "performance": "提及或讲述学科思维4分29秒",
+            "performance": "未提及",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -463,7 +452,7 @@ export const rubricData = [
           },
           {
             "name": "跨学科联系：提及其他学科的概念、知识、方法、技能、案例的时长",
-            "performance": "提及或讲述跨学科联系4分20秒",
+            "performance": "未提及",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -513,7 +502,7 @@ export const rubricData = [
         "points": [
           {
             "name": "教学内容深度",
-            "performance": "本节课知识点深度覆盖记忆、发现与运用3个层次。",
+            "performance": "本节知识点深度覆盖记忆、运用、发现3个层级。",
             "scored": false,
             "score": null,
             "max": null,
@@ -524,7 +513,7 @@ export const rubricData = [
           },
           {
             "name": "教学内容广度",
-            "performance": "本节课共识别 20 个知识点，覆盖时序电路设计流程、状态压缩与自启动检查、驱动方程、同步异步电路优缺点等知识主题。",
+            "performance": "本节共识别20个知识点，覆盖时序电路设计流程、状态压缩与自启动检查、驱动方程、同步异步电路优缺点等知识主题。",
             "scored": false,
             "score": null,
             "max": null,
@@ -650,7 +639,7 @@ export const rubricData = [
           },
           {
             "name": "平均教师侯答时间",
-            "performance": "识别4处教师候答时间：3秒内3处、3–5秒1处。",
+            "performance": "详见图表",
             "scored": false,
             "score": null,
             "max": null,
@@ -661,7 +650,7 @@ export const rubricData = [
           },
           {
             "name": "平均学生应答时间",
-            "performance": "识别4处学生应答：5秒内3处、5–15秒1处。",
+            "performance": "详见图表",
             "scored": false,
             "score": null,
             "max": null,
@@ -672,7 +661,7 @@ export const rubricData = [
           },
           {
             "name": "教师评价类型",
-            "performance": "教师反馈：简单肯定20%、针对肯定60%、激励10%、否定10%、重复0%。",
+            "performance": "使用4种类型评价",
             "scored": false,
             "score": null,
             "max": null,
@@ -680,31 +669,9 @@ export const rubricData = [
             "grades": [],
             "sourceRow": 29,
             "reason": "未配置评分档位"
-          },
-          {
-            "name": "对学生的表现给予及时的反馈和评价",
-            "performance": "本节课识别学生应答4处，教师反馈以针对肯定为主（60%），反馈及时。",
-            "scored": true,
-            "score": 10,
-            "max": 10,
-            "matchedGrade": "A",
-            "grades": [
-              {
-                "level": "A",
-                "condition": "x>0 分钟",
-                "score": 10
-              },
-              {
-                "level": "D",
-                "condition": "x≤0分钟",
-                "score": 8
-              }
-            ],
-            "sourceRow": 30
-          },
-          {
+          },{
             "name": "学生回答建构水平层级",
-            "performance": "本课堂未识别到应答建构分类数据",
+            "performance": "详见图表",
             "scored": false,
             "score": null,
             "max": null,
@@ -799,7 +766,7 @@ export const rubricData = [
           },
           {
             "name": "高频词",
-            "performance": "高频词10类",
+            "performance": "高频词485次",
             "scored": false,
             "score": null,
             "max": null,
@@ -998,7 +965,7 @@ export const rubricData = [
         "points": [
           {
             "name": "教师行为和学生行为的时间分布",
-            "performance": "教师行为和学生行为时间分布见图表",
+            "performance": "详见图表",
             "scored": false,
             "score": null,
             "max": null,
@@ -1023,7 +990,7 @@ export const rubricData = [
         "points": [
           {
             "name": "审辩思维：提出开放性问题或观点，鼓励学生进行不同观点的分析或回答的时长",
-            "performance": "提及或讲述审辩思维3分52秒",
+            "performance": "提及审辩思维3次",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -1044,7 +1011,7 @@ export const rubricData = [
           },
           {
             "name": "表达能力：提供机会让学生进行口头表达、书面表达的时长",
-            "performance": "提及或讲述表达能力1分20秒",
+            "performance": "提及表达能力4次",
             "scored": true,
             "score": 8,
             "max": 10,
@@ -1070,7 +1037,7 @@ export const rubricData = [
           },
           {
             "name": "合作能力：设计小组活动和合作任务，让学生共同解决和汇报的时长",
-            "performance": "提及或讲述合作能力42秒",
+            "performance": "提及合作能力3次",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -1088,10 +1055,18 @@ export const rubricData = [
               }
             ],
             "sourceRow": 47
-          },
+          }
+        ]
+      },
+      {
+        "name": "课程思政",
+        "description": "结合专业知识开展课程思政教育",
+        "target": "values",
+        "defaultScored": false,
+        "points": [
           {
-            "name": "课程思政：思政元素讲授的时长",
-            "performance": "提及或讲述课程思政1分55秒。",
+            "name": "思政元素的丰富性",
+            "performance": "提及课程思政3次",
             "scored": true,
             "score": 8,
             "max": 10,
@@ -1117,7 +1092,7 @@ export const rubricData = [
           },
           {
             "name": "思政元素与专业知识的融合性",
-            "performance": "提及思政元素与专业知识的融合3次",
+            "performance": "☆☆☆☆☆",
             "scored": false,
             "score": null,
             "max": null,
@@ -1149,7 +1124,7 @@ export const rubricData = [
           },
           {
             "name": "思政元素融合的适切性",
-            "performance": "提及思政元素融合的适切性3次",
+            "performance": "☆☆☆☆☆",
             "scored": false,
             "score": null,
             "max": null,
@@ -1181,7 +1156,7 @@ export const rubricData = [
           },
           {
             "name": "课程思政教学的情景性",
-            "performance": "提及课程思政教学的情景性3次",
+            "performance": "☆☆☆☆☆",
             "scored": false,
             "score": null,
             "max": null,

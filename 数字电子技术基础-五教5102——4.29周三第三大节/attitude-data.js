@@ -1,9 +1,9 @@
 // 数字电子技术基础-五教5102——4.29周三第三大节 课程真实数据（教学态度，单视频口径）
 export const attitudeData = {
-  "description": "教师按时上课、按时离开，着装规范，课堂无敏感词与异常行为；肢体语言活跃动作占比偏低，学生区域巡堂充足。",
+  "description": "教师按时上课、准时下课，着装规范，课堂无敏感词与异常行为；肢体语言活跃动作占比偏低，学生区域巡堂充足。",
   "score": 80.0,
   "duration": 6000,
-  "summary": "教师按时上课、按时离开；着装规范，课堂无敏感词与异常行为。肢体语言活跃动作占比 11.39%，手部动作较少；学生区域巡堂累计 64 分 19 秒（占比 64.3%），巡堂充足。",
+  "summary": "教师按时上课、准时下课；着装规范，课堂无敏感词与异常行为。肢体语言活跃动作占比 11.39%，手部动作较少；学生区域巡堂累计 64 分 19 秒（占比 64.3%），巡堂充足。",
   "sensitiveTerms": [],
   // 规则 §7.4/§15.1：本课堂无人脸库与教师识别数据，不显示代课情况卡片；
   // 规则 §7.6：教师异常行为按固定名称拆分为看手机、接打电话、吸烟三个观测点，未命中显示0次；
@@ -18,7 +18,7 @@ export const attitudeData = {
     },
     {
       "label": "教师离开",
-      "value": "按时离开",
+      "value": "准时下课",
       "status": "正常",
       "time": "11:17",
       "detail": "教师离开教室时间11:17，准时下课。"
@@ -93,13 +93,13 @@ export const attitudeData = {
       "id": "dress",
       "name": "教师着装",
       "status": "正常",
-      "observation": "教师着装规范、得体"
+      "observation": "教师穿着得体且规范。"
     },
     {
       "id": "sensitive",
       "name": "敏感词",
       "status": "正常",
-      "observation": "0 次；课堂语言健康，无敏感词"
+      "observation": "课堂语言健康，无敏感词。"
     },
     {
       "id": "posture",
@@ -110,7 +110,7 @@ export const attitudeData = {
     {
       "id": "bodylanguage",
       "name": "肢体语言",
-      "status": "正常",
+      "status": "单一",
       "observation": "活跃动作时长占比 11.39%"
     },
     {
@@ -129,7 +129,7 @@ export const attitudeData = {
       "id": "abnormal",
       "name": "教师异常行为",
       "status": "正常",
-      "observation": "0 次；课堂行为正常"
+      "observation": "课堂行为正常。"
     }
   ],
   "posture": [

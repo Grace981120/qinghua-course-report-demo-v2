@@ -6,15 +6,15 @@ import {literacyData} from './literacy-data.js?v=ch8-core-20261225';
 import {initLiteracy} from './literacy.js?v=ch8-literacy-fix-20261226';
 import {effectData} from './effect-data.js?v=ch8-copy-20261225';
 import {initEffect} from './effect.js?v=ch8-copy2-20261225';
-import {methodData} from './method-data.js?v=ch8-copy-20261225';
-import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
-import {contentData} from './content-data.js?v=ch8-copy-20261225';
-import {initContent} from './content.js?v=verified16';
-import {attitudeData} from './attitude-data.js?v=ch8-copy-20261225';
-import {initAttitude,seatedText} from './attitude.js?v=pose16';
+import {methodData} from './method-data.js?v=teaching-copy-v1';
+import {initMethod, teachingMethodCount} from './method.js?v=behavior-continuous-v1';
+import {contentData} from './content-data.js?v=errors-zero-v2';
+import {initContent} from './content.js?v=errors-zero-v2';
+import {attitudeData} from './attitude-data.js?v=sensitive-clean-v2';
+import {initAttitude,seatedText} from './attitude.js?v=sensitive-clean-v2';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=ch8-summary-20261224';
-import {rubricData} from './rubric-data.js?v=remove-patrol-20261231';
+import {rubricData} from './rubric-data.js?v=civic-empty-v1';
 for(const indicator of rubricData[0].indicators){
   for(const point of indicator.points){
     if(point.name==='教师就坐时长') point.performance=seatedText;
@@ -128,7 +128,7 @@ function renderRubricPanel(index) {
     const action = indicator.target ? `<button type="button" data-rubric-dimension="${index}" data-rubric-target="${escapeHTML(indicator.target)}" aria-label="查看${escapeHTML(indicator.name)}详细分析">查看分析 <span aria-hidden="true">↗</span></button>` : '';
     return `<article class="rubric-indicator-card" aria-labelledby="rubric-indicator-${index}-${indicatorIndex}"><div class="rubric-indicator-head"><div class="rubric-indicator-heading"><h4 id="rubric-indicator-${index}-${indicatorIndex}">${escapeHTML(indicator.name)}</h4></div>${action}</div><div class="rubric-point-list">${rows}</div></article>`;
   }).join('');
-  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100。维度得分保留 1 位小数。</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档依据本节课观测情况；未识别到证据的项目会单独注明。</p>`;
+  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100。维度得分保留 1 位小数。</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档依据本节课观测情况。</p>`;
 }
 function showRubricGradePopover(trigger) {
   const [dimensionIndex,indicatorIndex,pointIndex] = trigger.dataset.rubricScore.split('-').map(Number);

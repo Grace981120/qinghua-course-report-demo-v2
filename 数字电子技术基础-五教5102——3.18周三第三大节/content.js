@@ -1,4 +1,4 @@
-import {contentData as data} from './content-data.js?v=knowledge-review-20261225';
+import {contentData as data} from './content-data.js?v=subject-time-v2';
 import {renderDimensionSummary} from './dimension-summary.js?v=rules-761l-20261225';
 import {initGoalEvidenceDrawer} from './goal-evidence.js?v=rules-761l-20261225';
 import {initContentEvidenceDrawer} from './content-evidence.js?v=rules-761l-20261225';
@@ -33,7 +33,7 @@ function practiceEvidenceTopics(){
   });
 }
 function renderPracticeEvidence(topic,groupIndex,topicIndex){
-  return `<div class="practice-evidence-cases">${topic.cases.map(item=>`<article class="practice-evidence-case"><p class="practice-evidence-summary">${escapeHTML(item.title)}<span class="content-example-type is-${item.type==='生活'?'life':'production'}">${escapeHTML(item.type)}</span></p><div class="practice-evidence-asr">${item.asrRows.filter(row=>String(row.text||'').trim()).map(row=>`<button type="button" class="goal-evidence-item practice-evidence-row" data-evidence-time="${timeSeconds(row.time)}" data-group="${groupIndex}" data-topic="${topicIndex}" data-example="${row.exampleIndex}" aria-label="播放 ${row.time} 的课堂原文"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${escapeHTML(row.time)}</time></span><span class="goal-evidence-quote">${escapeHTML(row.text)}</span></button>`).join('')}</div></article>`).join('')}</div>`;
+  return `<div class="practice-evidence-cases">${topic.cases.map(item=>`<article class="practice-evidence-case"><div class="practice-evidence-asr">${item.asrRows.filter(row=>String(row.text||'').trim()).map(row=>`<button type="button" class="goal-evidence-item practice-evidence-row" data-evidence-time="${timeSeconds(row.time)}" data-group="${groupIndex}" data-topic="${topicIndex}" data-example="${row.exampleIndex}" aria-label="播放 ${row.time} 的课堂原文"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${escapeHTML(row.time)}</time></span><span class="goal-evidence-quote">${escapeHTML(row.text)}</span></button>`).join('')}</div></article>`).join('')}</div>`;
 }
 function outcomeMap(kind) {
   const goals=kind==='goals';
@@ -129,11 +129,11 @@ export function initContent({openDialog,navigate}) {
   }))}]}))});
   const openPracticeEvidence=initAnalysisEvidenceDrawer({id:'content-practice',title:'理论联系实际',showTabs:false,scrollToCaseOnOpen:true,groups:[{label:'知识',topics:practiceEvidenceTopics()}],renderTopic:renderPracticeEvidence});
   const summaryMetrics=[
-    ...(data.goals.length?[{value:data.goals.length,unit:'项',label:'教学目标',target:'goals'}]:[]),
-    ...(data.challenges.length?[{value:data.challenges.length,unit:'项',label:'教学重难点',target:'challenges'}]:[]),
+    {value:data.goals.length,unit:'项',label:'教学目标',target:'goals'},
+    {value:data.challenges.length,unit:'项',label:'教学重难点',target:'challenges'},
     {value:data.practice.reduce((total,practice)=>total+practice.examples.length,0),unit:'次',label:'理论联系实际',target:'practice'},
     {value:data.depthBreadth.length,unit:'个',label:'内容深度与广度',target:'depth-breadth'},
-    ...(data.knowledgeErrors.length?[{value:data.knowledgeErrors.length,unit:'处',label:'知识性错误',target:'knowledge-errors',tone:'attention'}]:[]),
+    {value:data.knowledgeErrors.length,unit:'处',label:'知识性错误',target:'knowledge-errors',tone:data.knowledgeErrors.length?'attention':''},
     {value:data.features.reduce((total,feature)=>total+feature.examples.length,0),unit:'次',label:'学科特点',target:'features'}
   ];
   const contents={
@@ -146,7 +146,7 @@ export function initContent({openDialog,navigate}) {
   };
   // 页面批注整改（Grace 2026-12-24 22:23）：教学目标/教学重难点无识别数据时整板块不渲染（「无法评估」空态与板块一并隐藏，改进建议已由总览「可提升」承载）；
   // 理论联系实际不渲染零案例的分组（实践环节 0 条不生成卡片，平台未识别即不显示）。
-  const visibleSections=data.sections.filter(s=>(s.id!=='goals'||data.goals.length)&&(s.id!=='challenges'||data.challenges.length)&&(s.id!=='knowledge-errors'||data.knowledgeErrors.length)&&!(s.id==='practice'&&!data.practice.some(p=>p.examples.length)));
+  const visibleSections=data.sections.filter(s=>!(s.id==='practice'&&!data.practice.some(p=>p.examples.length)));
   root.innerHTML=`${renderDimensionSummary({id:'content',title:'教学内容',score:data.score,summary:data.summary,metrics:summaryMetrics})}
     ${visibleSections.map(s=>`<section class="card section" id="content-${s.id}" aria-labelledby="content-${s.id}-title"><div class="section-heading"><h2 id="content-${s.id}-title">${s.name}</h2></div><div class="attitude-insight"><img src="${asset('img111111')}" width="16" height="16" alt=""><p>${s.id==='goals'&&data.goals.length?`共呈现 ${data.goals.length} 个教学目标。`:''}${s.summary}</p></div>${contents[s.id]}</section>`).join('')}
     <footer><span><span class="status-dot"></span>课堂评价报告由人工智能生成，仅供参考</span><a class="text-button muted" href="#overview">返回报告总览 ↑</a></footer>`;

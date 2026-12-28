@@ -139,7 +139,7 @@ export const rubricData = [
         "points": [
           {
             "name": "下装类型",
-            "performance": "教师着装规范、得体。",
+            "performance": "教师穿着及膝以下裤子/裙子。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -207,7 +207,7 @@ export const rubricData = [
         "points": [
           {
             "name": "看手机、接打电话和吸烟次数",
-            "performance": "未记录看手机、接打电话或吸烟行为，课堂行为正常。",
+            "performance": "无教师异常行为",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -246,7 +246,7 @@ export const rubricData = [
         "points": [
           {
             "name": "关注课堂秩序（考勤、纪律管理）次数",
-            "performance": "本节课未识别到课堂秩序管理事件。",
+            "performance": "未关注",
             "scored": true,
             "score": 5.0,
             "max": 10,
@@ -267,7 +267,7 @@ export const rubricData = [
           },
           {
             "name": "关注学习状态（提醒学生看黑板/屏幕、提醒学生看书/教材、提醒学生做笔记）次数",
-            "performance": "本节课未识别到学习状态提醒事件。",
+            "performance": "未关注",
             "scored": true,
             "score": 3.0,
             "max": 10,
@@ -501,7 +501,7 @@ export const rubricData = [
         "points": [
           {
             "name": "教学内容深度",
-            "performance": "涵盖概念介绍、建模运用与频率分析，识别 20 个实质展开的知识点。",
+            "performance": "本节知识点深度覆盖记忆、运用、发现3个层级。",
             "scored": false,
             "score": null,
             "max": null,
@@ -512,7 +512,7 @@ export const rubricData = [
           },
           {
             "name": "教学内容广度",
-            "performance": "覆盖状态转换图、触发器、驱动方程、同步电路等知识主题。",
+            "performance": "本节共识别20个知识点，覆盖状态转换图、触发器、驱动方程、同步电路等知识主题。",
             "scored": false,
             "score": null,
             "max": null,
@@ -576,7 +576,7 @@ export const rubricData = [
         "points": [
           {
             "name": "使用四何提问模型(4MAT)的类型数",
-            "performance": "使用4类四何提问模型：为什么 14、是什么 18、怎么做 14、如果 2。",
+            "performance": "使用4类四何提问模型",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -607,7 +607,7 @@ export const rubricData = [
           },
           {
             "name": "使用布鲁姆类型数",
-            "performance": "使用5类布鲁姆提问：记忆 11、理解 16、应用 9、分析 8、评价 4。",
+            "performance": "使用5类布鲁姆提问",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -638,7 +638,7 @@ export const rubricData = [
           },
           {
             "name": "平均教师侯答时间",
-            "performance": "本课堂未识别到候答时间时序占比。",
+            "performance": "详见图表",
             "scored": false,
             "score": null,
             "max": null,
@@ -649,7 +649,7 @@ export const rubricData = [
           },
           {
             "name": "平均学生应答时间",
-            "performance": "按 30 秒采样检出学生发言 41 点，但应答时间时序数据本课堂未识别到。",
+            "performance": "详见图表",
             "scored": false,
             "score": null,
             "max": null,
@@ -660,7 +660,7 @@ export const rubricData = [
           },
           {
             "name": "教师评价类型",
-            "performance": "本节课识别教师反馈类型：简单肯定 1、针对肯定 6、否定 1、重复 1。",
+            "performance": "使用4种类型评价",
             "scored": false,
             "score": null,
             "max": null,
@@ -668,31 +668,9 @@ export const rubricData = [
             "grades": [],
             "sourceRow": 29,
             "reason": "未配置评分档位"
-          },
-          {
-            "name": "对学生的表现给予及时的反馈和评价",
-            "performance": "学生回答按 30 秒采样检出；本课堂识别到教师评价（针对肯定 6 等）；回答与对应评价的逐段配对时序本课堂未识别到。",
-            "scored": false,
-            "score": null,
-            "max": 10,
-            "matchedGrade": null,
-            "grades": [
-              {
-                "level": "A",
-                "condition": "x>0 分钟",
-                "score": 10.0
-              },
-              {
-                "level": "D",
-                "condition": "x≤0分钟",
-                "score": 8.0
-              }
-            ],
-            "sourceRow": 30
-          },
-          {
+          },{
             "name": "学生回答建构水平层级",
-            "performance": "本课堂未识别到学生回答建构水平层级数据。",
+            "performance": "详见图表",
             "scored": false,
             "score": null,
             "max": null,
@@ -896,7 +874,7 @@ export const rubricData = [
         "points": [
           {
             "name": "提出问题或布置任务的时长",
-            "performance": "布置2项课后任务（JK 触发器电路、时间参数分析）。",
+            "performance": "布置课后任务2项",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -987,7 +965,7 @@ export const rubricData = [
         "points": [
           {
             "name": "教师行为和学生行为的时间分布",
-            "performance": "教师行为和学生行为时间分布见图表",
+            "performance": "详见图表",
             "scored": false,
             "score": null,
             "max": null,
@@ -1077,7 +1055,15 @@ export const rubricData = [
               }
             ],
             "sourceRow": 47
-          },
+          }
+        ]
+      },
+      {
+        "name": "课程思政",
+        "description": "结合专业知识开展课程思政教育",
+        "target": "values",
+        "defaultScored": false,
+        "points": [
           {
             "name": "思政元素的丰富性",
             "performance": "提及思政元素的丰富性2次",
@@ -1106,8 +1092,8 @@ export const rubricData = [
           },
           {
             "name": "思政元素与专业知识的融合性",
-            "performance": "提及思政元素与专业知识的融合性2次",
-            "scored": true,
+            "performance": "★★★★☆",
+            "scored": false,
             "score": 8.0,
             "max": 10,
             "matchedGrade": "B",
@@ -1137,7 +1123,7 @@ export const rubricData = [
           },
           {
             "name": "思政元素融合的适切性",
-            "performance": "提及思政元素融合的适切性2次",
+            "performance": "★★★★☆",
             "scored": false,
             "score": 8.0,
             "max": 10,
@@ -1168,7 +1154,7 @@ export const rubricData = [
           },
           {
             "name": "课程思政教学的情景性",
-            "performance": "提及课程思政教学的情景性2次",
+            "performance": "★★★☆☆",
             "scored": false,
             "score": 5.0,
             "max": 10,

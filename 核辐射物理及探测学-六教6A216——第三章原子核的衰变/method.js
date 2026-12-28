@@ -1,6 +1,9 @@
+import {questionClassifications, classificationChart} from '../question-classification.js';
+import {interactionCharts} from '../interaction-charts.js';
+import {emptyQuestionDonut} from '../question-legend.js';
 import {mergedReportData} from './merged-report-data.js?merged=2';
 import {speechSeries} from './speech-series.js';
-import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=chapter3-review-20261231';
+import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=method-axis-count-v2';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {donutSegmentAttributes} from './attitude.js?v=chapter3-review-20261231';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=topic-tags-20261216-evidence-index-v1';
@@ -14,7 +17,11 @@ const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>
 const img=(name,w,h,cls='')=>`<img class="${cls}" src="${asset(name)}" width="${w}" height="${h}" alt="">`;
 const note='<div class="dialog-note">数据与证据均为本课堂观测结果；未识别到数据的项会注明。</div>';
 function donut(key){
-  const d=data.ratios[key];if(!d.values||!d.values.length){const labels=d.labels||[];return `<div class="method-donut"><svg width="220" height="180" viewBox="0 0 220 180" role="img" aria-label="${d.title}：未识别到占比数据，显示空图表"><circle cx="110" cy="84" r="51.5" fill="none" stroke="#eef1f4" stroke-width="17"/></svg></div><div class="method-legend method-legend-empty">${labels.map(label=>`<span><i style="background:#dfe5ec"></i>${label}</span>`).join('')}</div>`;}let start=0;
+  const d=data.ratios[key];
+  if (!d.values?.length || d.values.every(value => Number(value) === 0)) {
+    return emptyQuestionDonut(key, d, methodColors);
+  }
+  let start=0;
   const slices=d.values.map((value,i)=>{if(!value)return '';const a=(start+value/2)/100*Math.PI*2-Math.PI/2;const x=110+Math.cos(a)*85,y=84+Math.sin(a)*78;const path=donutSegmentAttributes(start,value-.8,220,60,43);start+=value;return `<path ${path} fill="${methodColors[i]}" data-method-ratio="${key}" data-index="${i}" data-corner-radius="4" role="button" tabindex="0" aria-label="${d.title}：${d.labels[i]} ${value}%，查看详情"/><text x="${x.toFixed(2)}" y="${y.toFixed(2)}" dominant-baseline="middle" text-anchor="middle">${value}%</text>`;}).join('');
   return `<div class="method-donut"><svg width="220" height="180" viewBox="0 0 220 180" role="group" aria-label="${d.title}">${slices}</svg></div><div class="method-legend">${d.labels.map((label,i)=>`<button data-method-ratio="${key}" data-index="${i}" aria-label="${d.title}：${label} ${d.values[i]}%，查看详情"><i style="background:${methodColors[i]}"></i>${label}</button>`).join('')}</div>`;
 }
@@ -36,8 +43,9 @@ function classroomTimeline(){
  const axis=Array.from({length:7},(_,index)=>`<span>${methodTime(index*data.duration/6)}</span>`).join('');
  return `<div class="method-timeline-scroll" tabindex="0" role="group" aria-label="教学行为时序图，窄屏可横向滚动"><div class="method-timeline method-classroom-timeline">${rows}<div class="method-axis">${axis}</div></div></div>`;
 }
+const questionTypes = questionClassifications(data.classifications);
 function classification(mode='bloom'){
-  const c=data.classifications[mode];return c.labels&&c.labels.length?`<div class="method-classification ${mode==='mat'?'is-mat':''}" style="--bar-count:${c.labels.length}"><div class="method-bars">${c.labels.map((name,i)=>`<button data-method-question="${mode}" data-index="${i}" aria-label="${name} ${c.values[i]}次，查看详情"><span class="method-bar-value">${c.values[i]}次</span><i style="--method-bar-height:${c.values[i]/15*80}%;background:${methodColors[i]}"></i><span class="method-bar-label">${name}</span></button>`).join('')}</div></div>`:'<div class="method-classification method-empty-classification"><div class="method-empty-bars">暂无分类结果</div></div>';
+  return classificationChart(mode, questionTypes[mode], methodColors);
 }
 function interactionTrace(maxMinutes) {
   const samples = mergedReportData.parts[0].data.indicators.teacherAndStudentInteraction.indicatorData.timeLine;
@@ -52,10 +60,8 @@ function interactionTrace(maxMinutes) {
   }
   return `<polygon points="30,253 ${points.slice(1).join(' ')}" fill="#1d70f2" fill-opacity=".16"/><polyline points="${points.join(' ')}" fill="none" stroke="#1d70f2" stroke-width="2.5" stroke-linejoin="round"><title>教师行为 ${teacher} 分钟，学生行为 ${student} 分钟</title></polyline>`;
 }
-function interactionChart(kind){
-  if(kind==='st'){const stMax=Math.ceil(data.duration/60);return `<svg class="method-analysis-svg" width="283" height="284" viewBox="-12 0 295 284" role="img" aria-label="S-T分析，横轴教师累计活动，纵轴学生累计活动"><g stroke="#e9ecf0" stroke-width="1">${Array.from({length:6},(_,i)=>`<path d="M22 ${253-i*45.6}H251 M${22+i*45.8} 25V253"/>`).join('')}</g><path d="M22 253H251V25H22Z" fill="#f8fafc"/><path d="M22 253L251 25V253Z" fill="#ffffff" opacity=".8"/>${Array.from({length:6},(_,i)=>{const v=Math.round(i*stMax/5);return `<text x="${22+i*45.8}" y="279" text-anchor="middle">${v}</text><text x="10" y="${258-i*45.8}" text-anchor="end">${v}</text>`}).join('')}<text x="7" y="15">S</text><text x="266" y="15">T</text>${interactionTrace(stMax)}</svg>`;}
-  return `<svg class="method-analysis-svg" width="283" height="284" viewBox="-12 0 295 284" role="img" aria-label="Rt-Ch分析，讲授型，当前课堂单一点位 Rt 0.84、Ch 0.21"><g stroke="#e9ecf0" stroke-width="1">${Array.from({length:11},(_,i)=>`<path d="M26 ${25+i*23}H257 M${26+i*23} 25V256"/>`).join('')}</g><path d="M26 256H257V25L26 256Z" fill="#f8fafc"/><path d="M26 256L141 25L141 256Z" fill="#ffd996" opacity=".7"/><path d="M141 25L257 256L141 256Z" fill="#ffb8b8" opacity=".7"/><rect x="95" y="163" width="93" height="93" fill="#9fbfff" opacity=".65"/>${[['混合型',141,195,'#1d70f2'],['讲授型',206,195,'#ff5656'],['练习型',76,195,'#b67e20'],['对话型',141,98,'#009d60']].map(([s,x,y,c])=>`<text x="${x}" y="${y}" style="fill:${c}" text-anchor="middle">${[...s].map((t,i)=>`<tspan x="${x}" dy="${i?18:0}">${t}</tspan>`).join('')}</text>`).join('')}<circle cx="220.04" cy="210.65" r="5" fill="#ff5656" stroke="white" stroke-width="1.5"/>${Array.from({length:6},(_,i)=>`<text x="${26+i*46}" y="279" text-anchor="middle">${i?(i/5).toFixed(1):0}</text>`).join('')}${Array.from({length:6},(_,i)=>`<text x="18" y="${260-i*46}" text-anchor="end">${i?(i/5).toFixed(1):0}</text>`).join('')}<text x="2" y="15">Ch</text><text x="269" y="279">Rt</text></svg>`;
-}
+// 师生互动按原始记录每 30 秒采样，多段课堂按播放顺序合并。
+const interactionActions = 'SSSSSSSTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTSTTTTTTTTTTTTTTTTTTTTTTTTTTTSTSTTTTTTTTTTTTTTSTTTTTTTSTSSSTTTTTTTTTTTTSSTTTTTTTTTTSTTTTTTSTTTTTTSTTTTSTTTTTTTTSTTTTTTTTTTSTTTSTSSTTTTTTTSTTTSTSTTTTTSTSTTTS';
 const languagePlot = {left: 98, right: 578, top: 16, bottom: 140, width: 590, height: 174};
 
 function languageChart(kind, drawer=false) {
@@ -213,6 +219,14 @@ export function initMethod({openDialog}){
  const studentSegments=data.behavior.filter(row=>row.name!=='教师巡堂'&&row.group==='student').flatMap(row=>row.segments).sort((a,b)=>a[0]-b[0]);
  const studentActiveSeconds=studentSegments.reduce((total,[start,end])=>({seconds:total.seconds+Math.max(0,end-Math.max(start,total.end)),end:Math.max(total.end,end)}),{seconds:0,end:0}).seconds;
  const boardSeconds=rowDuration(data.board[0]);
+ const boardEvents = data.board[0]?.segments ?? [];
+ const boardDuration = boardEvents.reduce((sum, [start, end]) => sum + (end - start), 0);
+ const boardTime = boardDuration < 60
+   ? `${Number(boardDuration.toFixed(2))}秒`
+   : `${Number((boardDuration / 60).toFixed(2))}分钟`;
+ const boardSummary = boardDuration > 0
+   ? `授课过程共进行${boardEvents.length}次板书，用时${boardTime}。`
+   : '教师在本节课没有进行黑板板书';
  const summaryMetrics=[
   {value:'偏快',label:'语速',target:'language',tone:'attention'},
   {value:'偏大',label:'音量',target:'language',tone:'attention'},
@@ -220,20 +234,22 @@ export function initMethod({openDialog}){
   {value:data.questionTimeline[0].segments.length,unit:'次',label:'教学提问',target:'questions'},
   {value:homeworkItems.length,unit:'项',label:'引导课后学习',target:'homework'},
   {value:teachingMethods.length,unit:'类',label:'教学方法',target:'teaching-methods'},
-  {value:methodDuration(rowDuration(data.board[0])),unit:'',label:'课堂板书',target:'board'},
+  boardDuration > 0 && boardDuration < 60
+    ? {value:boardTime,label:'课堂板书',target:'board'}
+    : {value:methodDuration(rowDuration(data.board[0])),unit:'',label:'课堂板书',target:'board'},
   {value:data.sections.find(section=>section.id==='interaction').status,label:'课堂互动类型',target:'interaction'}
  ];
  const sectionBody={
   behavior:classroomTimeline(),
-  language:data.sections.find(s=>s.name==='语言表达')?.status==='无法评估'?`<div class="method-raw-unavailable">当前无可用的语言表达评分，无法评估语速和音量。</div>`:`<div class="method-language-layout"><div class="method-language-charts">${languageChart('speed')}${languageChart('volume')}</div><div class="method-language-tables">${languageWords(2)}${languageWords(3)}${languageWords(4)}</div></div>`,
+  language:data.sections.find(s=>s.name==='语言表达')?.status==='无法评估'?`<div class="method-raw-unavailable">当前无可用的语言表达评分。</div>`:`<div class="method-language-layout"><div class="method-language-charts">${languageChart('speed')}${languageChart('volume')}</div><div class="method-language-tables">${languageWords(2)}${languageWords(3)}${languageWords(4)}</div></div>`,
   questions:`<div class="method-question-layout"><div class="method-question-classifications"><div class="method-question-classification-header"><h3 class="method-question-type-title">提问类型</h3><div class="method-mode-tabs" role="tablist" aria-label="提问类型"><button type="button" role="tab" id="method-classification-tab-bloom" data-method-classification-tab="bloom" aria-selected="true" aria-controls="method-classification-bloom">布鲁姆分类</button><button type="button" role="tab" id="method-classification-tab-mat" data-method-classification-tab="mat" aria-selected="false" aria-controls="method-classification-mat" tabindex="-1">四何分类</button></div></div>${['bloom','mat'].map(key=>`<div class="method-question-classification" id="method-classification-${key}" role="tabpanel" aria-labelledby="method-classification-tab-${key}" ${key==='mat'?'hidden':''}>${classification(key)}</div>`).join('')}</div><div class="method-question-ratios">${['wait','answerBuild','answer','feedback'].map(k=>`<div class="method-question-ratio"><h3>${data.ratios[k].title}</h3>${donut(k)}</div>`).join('')}</div></div><h3 class="method-subheading">教学时序图</h3>${timeline('questionTimeline','教学时序图')}`,
   board:timeline('board','课堂板书时序图'),
-  interaction:`<div class="method-interaction-grid">${[['st','S-T分析'],['rt','Rt-Ch分析']].map(([key,title])=>`<div><h3>${title}<button class="method-info" data-method-info="${key}" aria-label="${title}说明">${img('interaction-imgIcon',11.667,11.667)}</button></h3><button class="method-chart-button" data-method-info="${key}" aria-label="查看${title}详情">${interactionChart(key)}</button></div>`).join('')}</div>`,
+  interaction:interactionCharts(data, interactionActions, {rt: 0.84, ch: 0.21}),
   homework:`<div class="method-homework-grid">${homeworkItems.map((h,i)=>`<button class="method-homework-card" data-method-homework="${i}" aria-label="${h.name}，查看详情"><span>${img('homework-img',16,16)}<strong>${h.name}</strong></span><span class="method-detail-link">查看详情${img('homework-img1',12,12)}</span></button>`).join('')}</div>`,
   multimedia:'<div class="method-raw-unavailable">本报告未包含多媒体运用板块。</div>',
   'teaching-methods':`<div class="method-teaching-grid">${teachingMethods.map((method,methodIndex)=>`<article class="content-detail-card"><div class="content-card-heading"><h3>${esc(method.name)}</h3><span class="content-card-count">${method.examples.length} 条</span></div><button type="button" class="method-card-evidence" data-method-teaching="${methodIndex}" data-method-evidence="0" aria-label="查看${esc(method.name)}课堂证据，共 ${method.examples.length} 条">查看课堂证据 <span aria-hidden="true">›</span></button></article>`).join('')}</div>`
  };
- root.innerHTML=`${renderDimensionSummary({id:'method',title:'教学方法',score:data.score,summary:data.summary,metrics:summaryMetrics})}${data.sections.filter(s=>s.id!=='multimedia').map(s=>`<section class="card section" id="method-${s.id}" aria-labelledby="method-${s.id}-title"><div class="section-heading"><h2 id="method-${s.id}-title">${s.name}</h2></div>${s.summary && s.id!=='behavior'?`<div class="attitude-insight">${img('behavior-img111111',16,16.018)}<p>${s.summary}</p></div>`:''}${sectionBody[s.id]}</section>`).join('')}<footer><span><span class="status-dot"></span>课堂评价报告由人工智能生成，仅供参考</span><a class="text-button muted" href="#overview">返回报告总览 ↑</a></footer>`;
+ root.innerHTML=`${renderDimensionSummary({id:'method',title:'教学方法',score:data.score,summary:data.summary,metrics:summaryMetrics})}${data.sections.filter(s=>s.id!=='multimedia').map(s=>`<section class="card section" id="method-${s.id}" aria-labelledby="method-${s.id}-title"><div class="section-heading"><h2 id="method-${s.id}-title">${s.name}</h2></div>${(s.summary || s.id==='board') && s.id!=='behavior'?`<div class="attitude-insight">${img('behavior-img111111',16,16.018)}<p>${s.id==='board' ? boardSummary : s.summary}</p></div>`:''}${sectionBody[s.id]}</section>`).join('')}<footer><span><span class="status-dot"></span>课堂评价报告由人工智能生成，仅供参考</span><a class="text-button muted" href="#overview">返回报告总览 ↑</a></footer>`;
  const languageAxisObserver=new ResizeObserver(entries=>{
   entries.forEach(({target:svg})=>{
    const width=svg.getBoundingClientRect().width;
@@ -262,7 +278,13 @@ export function initMethod({openDialog}){
   if(ds.methodRatio){const ratio=data.ratios[ds.methodRatio];show(`${ratio.title} · ${ratio.labels[index]}`,`<div class="basic-dialog-value"><strong>${ratio.values[index]}<small>%</small></strong></div><table class="detail-table"><thead><tr><th>类别</th><th>占比</th></tr></thead><tbody>${ratio.labels.map((n,i)=>`<tr><td>${n}</td><td>${ratio.values[i]}%</td></tr>`).join('')}</tbody></table><p>${ds.methodRatio==='wait'?'候答时间指教师提出问题至学生开始回答之间的等待时间。可适当延长等待，为学生组织思路留出空间。':ds.methodRatio==='answerBuild'?'回答建构按前结构、单点结构、多点结构、关联结构与抽象拓展结构观察学生回答的组织层次。':ds.methodRatio==='answer'?'应答时间指学生开始回答至结束回答的持续时间。可通过追问理由和证据，鼓励完整表达。':ds.methodRatio==='feedback'?'评价类型反映教师回应学生回答的方式。可增加具体反馈，指出推理过程中的亮点与改进方向。':'示例分类用于辅助课堂观察。'}</p>`);return;}
   if(ds.methodSegment){if(ds.methodSegment==='behavior'){openBehaviorEvidence(Number(ds.row),index);return;}const r=data[ds.methodSegment][Number(ds.row)],[a,z]=r.segments[index];show(`${r.name} · 片段 ${index+1}`,`<div class="content-evidence-time"><time>${methodTime(a)}–${methodTime(z)}</time><span>持续 ${methodDuration(z-a)}</span></div><h3>${r.description?'行为说明':'课堂观察'}</h3><p>${r.description?esc(r.description):r.name==='课堂板书'||r.name==='书写板书'?'教师通过板书梳理衰变能推算、势垒穿透与衰变常数推导的关键步骤，强调公式适用边界。':r.name.includes('提问')?'教师围绕基态判据追问与势垒穿透投票发起问题，引导学生解释推理依据与适用条件。':r.name.includes('回答')||r.name.includes('汇报')?'学生核验衰变能或比较穿透情形，展示推理步骤或条件核验结果。':r.name.includes('评价')?'教师回应学生的推导分析，确认有效证据，并补充适用条件与结论边界。':r.name.includes('互动')?'师生围绕推导节点交换观点，核对判断依据。':'教师围绕原子核衰变能、库仑势垒穿透与衰变常数展开讲解。'}</p>`);return;}
   if(ds.methodLanguage!==undefined){const languageIndex=Number(ds.methodLanguage);if(languageIndex>=2){openLanguageEvidence(languageIndex-2,ds.methodLanguageWord===undefined?0:Number(ds.methodLanguageWord));return;}const l=data.language[languageIndex];show(l.name,`<div class="basic-dialog-value"><strong>${l.value}${typeof l.value==='number'?`<small>${l.unit||'个'}</small>`:''}</strong></div><p>${l.detail}</p>`);return;}
-  if(ds.methodQuestion){const c=data.classifications[ds.methodQuestion];show(`${c.name} · ${c.labels[index]}`,`<div class="basic-dialog-value"><strong>${c.values[index]}<small>次</small></strong></div><h3>提问示例</h3><p>${c.examples[index]}</p>`);return;}
+  if(ds.methodQuestion){
+    const c=questionTypes[ds.methodQuestion];
+    if(c.values[index]===0){
+      show(`${c.name} · ${c.labels[index]}`, '<div class="basic-dialog-value"><strong>0<small>次</small></strong></div>');
+      return;
+    }
+    show(`${c.name} · ${c.labels[index]}`,`<div class="basic-dialog-value"><strong>${c.values[index]}<small>次</small></strong></div><h3>提问示例</h3><p>${c.examples[index]}</p>`);return;}
   if(ds.methodInfo){show(ds.methodInfo==='st'?'S-T分析':'Rt-Ch分析',`<p>${ds.methodInfo==='st'?'S-T 分析（师生互动时间分布）图横纵轴使用同一最大值和同一组刻度，刻度按课程最大时间 '+Math.ceil(data.duration/300)*5+' 分钟整数均匀分布。本课堂互动类型为讲授型；每30秒记录一次，向右表示教师活动，向上表示学生活动。':'Rt-Ch 分析（互动类型判定）图展示当前课堂单一点位：Rt ≈ 0.84、Ch ≈ 0.21，位于讲授型区域，与模块结论一致。'}</p>`);return;}
   if(ds.methodHomework!==undefined){if(openHomeworkEvidence)openHomeworkEvidence(Number(ds.methodHomework),0,0);return;}
  });

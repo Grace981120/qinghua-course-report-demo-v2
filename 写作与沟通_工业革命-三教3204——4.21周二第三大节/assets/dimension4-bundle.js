@@ -14,19 +14,19 @@ var literacyData = {
           {
             "time": "00:25:50",
             "text": "\u6BD4\u5982\u6211\u4E0A\u5468\u4E0D\u662F\u8BF4\u6211\u7684\u58EB\u8BBA\u6587\u662F\u7814\u7A76\u6D1B\u9633\u5730\u533A\u7684\u56FD\u6709\u4F01\u4E1A\u561B\uFF0C\u7136\u540E\u6211\u5F53\u65F6\u63D0\u5230\u4E86\u4E00\u4E2A\u8BCD\uFF0C\u53EB\u4E49\u4E94\u8BA1\u5212\u65F6\u671F\u70B9\u3002",
-            "category": "\u653F\u6CBB\u8BA4\u540C",
+            "category": "政治认同",
             "summary": "\u6559\u5E08\u8054\u7CFB\u81EA\u8EAB\u7814\u7A76\u6D1B\u9633\u5730\u533A\u56FD\u6709\u4F01\u4E1A\u7684\u535A\u58EB\u8BBA\u6587\uFF0C\u5F15\u5165\u4E00\u4E94\u8BA1\u5212 156 \u9879\u4E0E\u57FA\u7840\u5DE5\u4E1A\u5EFA\u8BBE\u7684\u5386\u53F2\u80CC\u666F\u3002"
           },
           {
             "time": "01:07:28",
             "text": "\u8FD9\u4E2A\u6545\u4E8B\u5C31\u6BD4\u4E9A\u8FEA\u662F\u600E\u4E48\u4EA7\u751F\u7684\u3002",
-            "category": "\u5BB6\u56FD\u60C5\u6000",
+            "category": "家国情怀",
             "summary": "\u6559\u5E08\u8BB2\u8FF0\u6BD4\u4E9A\u8FEA\u7684\u521B\u4E1A\u6545\u4E8B\uFF0C\u5C06\u4F01\u4E1A\u7684\u521B\u529E\u53F2\u4E0E\u5DE5\u4E1A\u4F53\u7CFB\u76F8\u8054\u7CFB\u3002"
           },
           {
             "time": "00:38:17",
             "text": "\u6240\u4EE5\u5927\u5BB6\u4E00\u5B9A\u8981\u60D5 ai\u7ED9\u4F60\u8BF4\u7684\u8FD9\u79CD\u7F3A\u4E4F\u7CFB\u7EDF\u6027\u5206\u6790\u7684\u7EFC\u8FF0\u65B9\u5411\uFF0C\u4F60\u8981\u81EA\u5DF1\u771F\u7684\u770B\u770B\u4E3A\u4EC0\u4E48\u524D\u4EBA\u7684\u7814\u7A76\u4E0D\u80FD\u56DE\u7B54\u4F60\u7684\u95EE\u9898",
-            "category": "\u804C\u4E1A\u4FEE\u517B",
+            "category": "职业修养",
             "summary": "\u6559\u5E08\u63D0\u9192\u5B66\u751F\u8B66\u60D5 AI \u751F\u6210\u7684\u7F3A\u4E4F\u7CFB\u7EDF\u6027\u5206\u6790\u7684\u7EFC\u8FF0\u65B9\u5411\uFF0C\u5F3A\u8C03\u8981\u81EA\u884C\u67E5\u8BC1\u524D\u4EBA\u7814\u7A76\u4E3A\u4F55\u4E0D\u80FD\u56DE\u7B54\u81EA\u5DF1\u7684\u95EE\u9898\u3002"
           }
         ]
@@ -37,19 +37,19 @@ var literacyData = {
           {
             "time": "00:25:28",
             "text": "\u90ED\u8001\u5E08\u8BF4\uFF0C\u8FD9\u4E2A\u5DE5\u4E1A\u4F53\u7CFB\u5E2E\u52A9\u8FD9\u4F01\u4E1A\u80FD\u591F\u529E\u6210\u3002",
-            "category": "\u653F\u6CBB\u8BA4\u540C",
+            "category": "政治认同",
             "summary": "\u6559\u5E08\u5F15\u7528\u90ED\u8001\u5E08\u201C\u5DE5\u4E1A\u4F53\u7CFB\u5E2E\u52A9\u4F01\u4E1A\u529E\u6210\u201D\u7684\u89C2\u70B9\uFF0C\u8BF4\u660E\u8BA1\u5212\u7ECF\u6D4E\u5DE5\u4E1A\u57FA\u7840\u5BF9\u4F01\u4E1A\u521B\u529E\u7684\u652F\u6491\u4F5C\u7528\u3002"
           },
           {
             "time": "01:07:06",
             "text": "\u54E6\uFF0C\u628A\u4ED6\u7684\u8FD9\u4E2A\u5206\u6790\u7684\u5185\u5BB9\u5E26\u5230\u4E2D\u56FD\u7684\u4EFB\u610F\u4E00\u5BB6\u6C11\u8425\u4F01\u4E1A\u53BB\u54C8\uFF0C\u57FA\u672C\u4E0A\u53EF\u4EE5\u89E3\u91CA\u767E\u5206\u4E4B\u4E8C\u5341\u7684\u6C11\u8425\u4F01\u4E1A\u3002",
-            "category": "\u5BB6\u56FD\u60C5\u6000",
+            "category": "职业修养",
             "summary": "\u6559\u5E08\u6307\u51FA\u8BE5\u5206\u6790\u6846\u67B6\u53EF\u9002\u7528\u4E8E\u7EA6\u4E24\u6210\u4E2D\u56FD\u6C11\u8425\u4F01\u4E1A\uFF0C\u4F53\u73B0\u5DE5\u4E1A\u4F53\u7CFB\u5206\u6790\u5BF9\u4E2D\u56FD\u4F01\u4E1A\u7684\u666E\u904D\u89E3\u91CA\u529B\u3002"
           },
           {
             "time": "00:37:41",
             "text": "\u90A3\u6211\u8FD8\u7ED9\u4F60\u505A\u4E00\u4E2A\u8FF0\u54C8\uFF0C\u544A\u8BC9\u4F60\u8BF4\uFF0C\u65E2\u6709\u6587\u732E\u4ECE\u591A\u4E2A\u89D2\u5EA6\u8FDB\u884C\u4E86\u63A2\u8BA8\uFF0C\u4F46\u666E\u904D\u7F3A\u4E4F\u7CFB\u7EDF\u6027\u7684\u5206\u6790\u3002",
-            "category": "\u804C\u4E1A\u4FEE\u517B",
+            "category": "职业修养",
             "summary": "\u6559\u5E08\u793A\u8303\u6587\u732E\u7EFC\u8FF0\u7684\u5206\u7C7B\u8FF0\u8BC4\u5199\u6CD5\uFF1A\u5148\u6309\u5236\u5EA6\u3001\u6FC0\u52B1\u3001\u6280\u672F\u80FD\u529B\u7B49\u7EF4\u5EA6\u5206\u7C7B\uFF0C\u518D\u6307\u51FA\u65E2\u6709\u6587\u732E\u666E\u904D\u7F3A\u4E4F\u7CFB\u7EDF\u6027\u5206\u6790\u3002"
           }
         ]
@@ -60,19 +60,19 @@ var literacyData = {
           {
             "time": "00:25:28",
             "text": "\u90ED\u8001\u5E08\u8BF4\uFF0C\u8FD9\u4E2A\u5DE5\u4E1A\u4F53\u7CFB\u5E2E\u52A9\u8FD9\u4F01\u4E1A\u80FD\u591F\u529E\u6210\u3002",
-            "category": "\u653F\u6CBB\u8BA4\u540C",
+            "category": "政治认同",
             "summary": "\u6559\u5E08\u5F15\u7528\u90ED\u8001\u5E08\u201C\u5DE5\u4E1A\u4F53\u7CFB\u5E2E\u52A9\u4F01\u4E1A\u529E\u6210\u201D\u7684\u89C2\u70B9\uFF0C\u8BF4\u660E\u8BA1\u5212\u7ECF\u6D4E\u5DE5\u4E1A\u57FA\u7840\u5BF9\u4F01\u4E1A\u521B\u529E\u7684\u652F\u6491\u4F5C\u7528\u3002"
           },
           {
             "time": "01:07:06",
             "text": "\u54E6\uFF0C\u628A\u4ED6\u7684\u8FD9\u4E2A\u5206\u6790\u7684\u5185\u5BB9\u5E26\u5230\u4E2D\u56FD\u7684\u4EFB\u610F\u4E00\u5BB6\u6C11\u8425\u4F01\u4E1A\u53BB\u54C8\uFF0C\u57FA\u672C\u4E0A\u53EF\u4EE5\u89E3\u91CA\u767E\u5206\u4E4B\u4E8C\u5341\u7684\u6C11\u8425\u4F01\u4E1A\u3002",
-            "category": "\u5BB6\u56FD\u60C5\u6000",
+            "category": "职业修养",
             "summary": "\u6559\u5E08\u6307\u51FA\u8BE5\u5206\u6790\u6846\u67B6\u53EF\u9002\u7528\u4E8E\u7EA6\u4E24\u6210\u4E2D\u56FD\u6C11\u8425\u4F01\u4E1A\uFF0C\u4F53\u73B0\u5DE5\u4E1A\u4F53\u7CFB\u5206\u6790\u5BF9\u4E2D\u56FD\u4F01\u4E1A\u7684\u666E\u904D\u89E3\u91CA\u529B\u3002"
           },
           {
             "time": "00:38:17",
             "text": "\u6240\u4EE5\u5927\u5BB6\u4E00\u5B9A\u8981\u60D5 ai\u7ED9\u4F60\u8BF4\u7684\u8FD9\u79CD\u7F3A\u4E4F\u7CFB\u7EDF\u6027\u5206\u6790\u7684\u7EFC\u8FF0\u65B9\u5411\uFF0C\u4F60\u8981\u81EA\u5DF1\u771F\u7684\u770B\u770B\u4E3A\u4EC0\u4E48\u524D\u4EBA\u7684\u7814\u7A76\u4E0D\u80FD\u56DE\u7B54\u4F60\u7684\u95EE\u9898",
-            "category": "\u804C\u4E1A\u4FEE\u517B",
+            "category": "职业修养",
             "summary": "\u6559\u5E08\u63D0\u9192\u5B66\u751F\u8B66\u60D5 AI \u751F\u6210\u7684\u7F3A\u4E4F\u7CFB\u7EDF\u6027\u5206\u6790\u7684\u7EFC\u8FF0\u65B9\u5411\uFF0C\u5F3A\u8C03\u8981\u81EA\u884C\u67E5\u8BC1\u524D\u4EBA\u7814\u7A76\u4E3A\u4F55\u4E0D\u80FD\u56DE\u7B54\u81EA\u5DF1\u7684\u95EE\u9898\u3002"
           }
         ]
@@ -83,7 +83,7 @@ var literacyData = {
           {
             "time": "00:36:24",
             "text": "\u5C31\u8FD9\u4E48\u5199\uFF0C\u800C\u4E14\u66F4\u6709\u751A\u8005\uFF0C\u4F60\u4EEC\u4F1A\u628A\u6587\u7AE0\u6807\u9898\u4E5F\u5199\u4E0A\uFF0C\u544A\u8BC9\u6211\u7B2C\u4E00\u7BC7\u6587\u732E\u5199\u4E86\u5565\uFF0C\u7B2C\u4E8C\u7BC7\u6587\u732E\u5199\u4E86\u5565\uFF0C\u7B2C\u4E09\u7BC7\u6587\u3002",
-            "category": "\u804C\u4E1A\u4FEE\u517B",
+            "category": "职业修养",
             "summary": "\u6559\u5E08\u6279\u8BC4\u8349\u7A3F\u4E2D\u201C\u7B2C\u4E00\u7BC7\u6587\u732E\u5199\u4E86\u5565\u3001\u7B2C\u4E8C\u7BC7\u6587\u732E\u5199\u4E86\u5565\u201D\u7684\u7F57\u5217\u5F0F\u7EFC\u8FF0\u5199\u6CD5\uFF0C\u5728\u60C5\u5883\u4E2D\u793A\u8303\u6B64\u7C7B\u5199\u6CD5\u7684\u95EE\u9898\u3002"
           }
         ]
@@ -5723,7 +5723,7 @@ function advancedCard(item, index) {
   return '<article class="content-detail-card" id="literacy-advanced-' + index + '"><div class="content-card-heading"><h3>' + escapeHTML3(item.name) + '</h3><span class="content-card-count">' + item.examples.length + " \u6761</span></div>" + body + "</article>";
 }
 function civicSection() {
-  return '<section class="card section" id="literacy-values" aria-labelledby="literacy-values-title"><div class="section-heading"><h2 id="literacy-values-title">' + escapeHTML3(literacyData.civic.title) + '</h2></div><div class="attitude-insight"><img src="' + asset("ai") + '" width="16" height="16" alt=""><p>' + escapeHTML3(literacyData.civic.summary) + '</p></div><div class="content-feature-grid">' + literacyData.civic.items.map(civicCard).join("") + "</div></section>";
+  return '<section class="card section" id="literacy-values" aria-labelledby="literacy-values-title"><div class="section-heading"><h2 id="literacy-values-title">' + escapeHTML3(literacyData.civic.title) + '</h2></div><div class="attitude-insight"><img src="' + asset("ai") + '" width="16" height="16" alt=""><p>' + escapeHTML3((literacyData.civic.items.find(item => item.name.includes('丰富性')) || literacyData.civic.items[0])?.examples?.length ? literacyData.civic.summary : '建议教师在教学中融入家国情怀、社会责任、文化自信等育人元素，实现知识传授、能力培养与价值引领的有机统一。') + '</p></div><div class="content-feature-grid">' + literacyData.civic.items.map(civicCard).join("") + "</div></section>";
 }
 function initLiteracy({ openDialog }) {
   const root = document.querySelector("#literacy");
@@ -5746,7 +5746,7 @@ function initLiteracy({ openDialog }) {
       <div class="section-heading"><h2 id="literacy-analysis-title">\u6559\u5B66\u7D20\u517B</h2></div>
       <div class="attitude-insight"><img src="${asset("ai")}" width="16" height="16" alt=""><p>${literacyData.insight}</p></div>
       <div class="literacy-skill-grid">${skillSections.map((s) => `<article class="content-detail-card" id="literacy-${s.id}" aria-labelledby="literacy-${s.id}-title">
-        <div class="content-card-heading"><h3 id="literacy-${s.id}-title">${s.name}</h3><span class="content-card-count">${s.examples.length} \u6761</span></div><p class="literacy-card-summary">${s.summary}</p>
+        <div class="content-card-heading"><h3 id="literacy-${s.id}-title">${s.name}</h3><span class="content-card-count">${s.examples.length} \u6761</span></div><p class="literacy-card-summary">${s.id==='collaboration' && !s.examples.length ? '课堂缺乏小组协作任务，不利于培养学生团队合作的能力，建议设置小组学习任务或项目，培养学生有效沟通、协作解决问题的能力。' : s.id==='communication' && !s.examples.length ? '本课节为学生提供的口头或书面表达观点的机会较少，建议增加互动环节，鼓励学生清晰、准确、有条理地表达自己的理解和见解。' : s.summary}</p>
         <div class="content-examples">${s.examples.map((e, i) => `<button class="content-example" data-literacy-example="${s.id}" data-example="${i}" aria-label="\u67E5\u770B${s.name} ${mmss(e.time)}\u8BFE\u5802\u8BC1\u636E\uFF1A${escapeHTML3(e.summary ?? e.text)}"><span class="content-time"><img src="${asset("clock")}" width="14" height="14" alt=""><time>${mmss(e.time)}</time></span><span>${escapeHTML3(e.summary ?? e.text)}</span></button>`).join("")}</div>
       </article>`).join("")}</div>
     </section>

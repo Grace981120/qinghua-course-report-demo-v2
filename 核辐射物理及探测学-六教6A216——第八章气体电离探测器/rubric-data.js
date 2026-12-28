@@ -62,17 +62,6 @@ export const rubricData =
               }
             ],
             "sourceRow": 5
-          },
-          {
-            "name": "是否本人授课",
-            "performance": "",
-            "scored": false,
-            "score": null,
-            "max": null,
-            "matchedGrade": null,
-            "grades": [],
-            "sourceRow": 6,
-            "reason": "未配置评分档位"
           }
         ]
       },
@@ -124,7 +113,7 @@ export const rubricData =
           {
             "name": "教师就坐时长",
             "performance": "教师就坐时长占比0%。",
-            "scored": true,
+            "scored": false,
             "score": 10.0,
             "max": 10,
             "matchedGrade": "A",
@@ -152,7 +141,7 @@ export const rubricData =
         "points": [
           {
             "name": "下装类型",
-            "performance": "教师着装整洁、仪态得体，本课堂未记录着装异常。",
+            "performance": "教师穿着及膝以下裤子/裙子。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -220,7 +209,7 @@ export const rubricData =
         "points": [
           {
             "name": "看手机、接打电话和吸烟次数",
-            "performance": "未记录看手机、接打电话或吸烟行为，课堂行为正常。",
+            "performance": "无教师异常行为",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -259,7 +248,7 @@ export const rubricData =
         "points": [
           {
             "name": "关注课堂秩序（考勤、纪律管理）次数",
-            "performance": "本节课未识别到课堂秩序管理事件。",
+            "performance": "未关注",
             "scored": true,
             "score": 5.0,
             "max": 10,
@@ -280,7 +269,7 @@ export const rubricData =
           },
           {
             "name": "关注学习状态（提醒学生看黑板/屏幕、提醒学生看书/教材、提醒学生做笔记）次数",
-            "performance": "本节课未识别到学习状态提醒事件。",
+            "performance": "未关注",
             "scored": true,
             "score": 3.0,
             "max": 10,
@@ -545,7 +534,7 @@ export const rubricData =
           {
             "name": "知识性错误的次数",
             "performance": "无知识性错误",
-            "scored": false,
+            "scored": true,
             "score": null,
             "max": null,
             "matchedGrade": null,
@@ -652,7 +641,7 @@ export const rubricData =
           },
           {
             "name": "平均教师侯答时间",
-            "performance": "本课堂未识别到候答时间时序占比。",
+            "performance": "详见图表",
             "scored": false,
             "score": null,
             "max": null,
@@ -663,7 +652,7 @@ export const rubricData =
           },
           {
             "name": "平均学生应答时间",
-            "performance": "本课堂未识别到学生应答时间占比。",
+            "performance": "详见图表",
             "scored": false,
             "score": null,
             "max": null,
@@ -674,7 +663,7 @@ export const rubricData =
           },
           {
             "name": "教师评价类型",
-            "performance": "本课堂未识别到教师反馈类型占比。",
+            "performance": "使用3种类型评价",
             "scored": false,
             "score": null,
             "max": null,
@@ -682,31 +671,9 @@ export const rubricData =
             "grades": [],
             "sourceRow": 29,
             "reason": "未配置评分档位"
-          },
-          {
-            "name": "对学生的表现给予及时的反馈和评价",
-            "performance": "本课堂未识别到教师反馈与学生回答占比数据。",
-            "scored": false,
-            "score": null,
-            "max": null,
-            "matchedGrade": null,
-            "grades": [
-              {
-                "level": "A",
-                "condition": "x>0 分钟",
-                "score": 10.0
-              },
-              {
-                "level": "D",
-                "condition": "x≤0分钟",
-                "score": 8.0
-              }
-            ],
-            "sourceRow": 30
-          },
-          {
+          },{
             "name": "学生回答建构水平层级",
-            "performance": "本课堂未识别到学生回答建构层级数据。",
+            "performance": "详见图表",
             "scored": false,
             "score": null,
             "max": null,
@@ -726,7 +693,7 @@ export const rubricData =
           {
             "name": "教师授课语速",
             "performance": "教师平均授课语速290字/分钟",
-            "scored": true,
+            "scored": false,
             "score": 7.0,
             "max": 10,
             "matchedGrade": "D",
@@ -747,7 +714,7 @@ export const rubricData =
           {
             "name": "教师授课音量",
             "performance": "教师平均授课音量86dB",
-            "scored": true,
+            "scored": false,
             "score": 7.0,
             "max": 10,
             "matchedGrade": "D",
@@ -768,7 +735,7 @@ export const rubricData =
           {
             "name": "语气词次数",
             "performance": "语气词197次",
-            "scored": true,
+            "scored": false,
             "score": 3.0,
             "max": 10,
             "matchedGrade": "D",
@@ -997,7 +964,7 @@ export const rubricData =
         "points": [
           {
             "name": "教师行为和学生行为的时间分布",
-            "performance": "教师行为和学生行为时间分布见图表",
+            "performance": "详见图表",
             "scored": false,
             "score": null,
             "max": null,
@@ -1087,9 +1054,17 @@ export const rubricData =
               }
             ],
             "sourceRow": 47
-          },
+          }
+        ]
+      },
+      {
+        "name": "课程思政",
+        "description": "结合专业知识开展课程思政教育",
+        "target": "values",
+        "defaultScored": false,
+        "points": [
           {
-            "name": "课程思政：思政元素讲授的时长",
+            "name": "思政元素的丰富性",
             "performance": "未提及",
             "scored": true,
             "score": 7.0,
@@ -1116,7 +1091,7 @@ export const rubricData =
           },
           {
             "name": "思政元素与专业知识的融合性",
-            "performance": "未提及",
+            "performance": "☆☆☆☆☆",
             "scored": false,
             "score": null,
             "max": null,
@@ -1148,7 +1123,7 @@ export const rubricData =
           },
           {
             "name": "思政元素融合的适切性",
-            "performance": "未提及",
+            "performance": "☆☆☆☆☆",
             "scored": false,
             "score": null,
             "max": null,
@@ -1180,7 +1155,7 @@ export const rubricData =
           },
           {
             "name": "课程思政教学的情景性",
-            "performance": "未提及",
+            "performance": "☆☆☆☆☆",
             "scored": false,
             "score": null,
             "max": null,
