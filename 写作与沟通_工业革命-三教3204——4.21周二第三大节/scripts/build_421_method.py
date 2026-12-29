@@ -22,7 +22,9 @@
 """
 import json, os
 
-BASE = "/Users/grace/Desktop/AiCodingProject/qinghua_project"
+from course_asr import COURSE, load_report_asr, evidence_at
+
+BASE = str(COURSE.parent)
 SRC_DIR = f"{BASE}/报告数据/写作与沟通_工业革命-三教3204——4.21周二第三大节"
 OUT = f"{BASE}/写作与沟通_工业革命-三教3204——4.21周二第三大节/method-data.js"
 REF = 1797826323088          # 录像起始基准（2026-12-21 12:12:03，录像实际时间口径）
@@ -36,6 +38,7 @@ def load_json(path):
 report = load_json(f"{SRC_DIR}/report-data.json")
 tm_asr = load_json(f"{SRC_DIR}/原始数据/asr-indicators/教学方法.json")
 ind = report["indicators"]
+transcript = load_report_asr(COURSE)
 
 def sec(ms):
     """毫秒 → 整数秒（与 L12 基线一致，保证 methodDuration 显示整洁）"""
@@ -87,7 +90,7 @@ for seg in tq["timeLine"]:
     for it in seg["text"]:
         rec = {
             "start": sec(it["startTimestamp"] - REF), "end": max(sec(it["endTimestamp"] - REF), sec(it["startTimestamp"] - REF) + 1),
-            "text": it["label"], "bloom": it.get("bloomType", ""), "mat": it.get("fourMatType", ""),
+            "text": evidence_at(transcript, sec(it["startTimestamp"] - REF)), "bloom": it.get("bloomType", ""), "mat": it.get("fourMatType", ""),
             "etype": it.get("evaluationType", ""),
         }
         (questions if it.get("teachingTimeType") == "teacherQuestion" else evaluations).append(rec)
@@ -168,7 +171,7 @@ for mtype in method_order:
     examples = []
     for kp in kps:
         ref = kp["references"][0]
-        examples.append({"time": norm_time(ref["time"]), "text": clip(ref["text"], 80)})
+        examples.append({"time": norm_time(ref["time"]), "text": clip(evidence_at(transcript, norm_time(ref["time"])), 80)})
     teaching_methods.append({"name": mtype, "examples": examples})
 
 # ---------- 6) 引导课后学习 ----------
@@ -179,7 +182,7 @@ ga_tl = sorted(ga["timeLine"], key=lambda t: t["sourceTime"])
 def ga_text(ms_target):
     for t in ga_tl:
         if t["sourceTime"] == ms_target:
-            return clip(t["text"], 80)
+            return clip(evidence_at(transcript, round(ms_target / 1000)), 80)
     raise KeyError(ms_target)
 homework = [
     {"name": "布置课后任务", "available": True,

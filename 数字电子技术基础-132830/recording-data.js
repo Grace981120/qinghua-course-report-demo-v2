@@ -1,3 +1,5 @@
+import {applyAsrCorrections} from '../verified-asr.js?v=optimized1';
+import {optimizedAsr} from './asr-optimized.js';
 // 数字电子技术基础-132830 课程真实数据（课堂实录；transcript 来自希沃 ASR 1196 段，PPT 摘要/课件时间轴按规则移除）
 export const recordingData = {
  "title": "数字电子技术基础（CMOS逻辑门与总线结构）",
@@ -6044,6 +6046,8 @@ export const recordingData = {
   }
  ]
 };
+
+applyAsrCorrections(recordingData.transcript, optimizedAsr);
 
 export function recordingScore(a){return Math.round(a.reduce((s,v)=>s+(Number.isFinite(v)?v:0),0)/recordingData.questions.length*10)/10;}
 export function transcriptIndex(t){return Math.max(0,recordingData.transcript.findLastIndex(r=>r.time<=t));}

@@ -1,3 +1,5 @@
+import {applyAsrCorrections} from '../verified-asr.js?v=optimized1';
+import {optimizedAsr} from './asr-optimized.js';
 // 核辐射物理及探测学-六教6A216——第三章原子核的衰变 课堂实录数据（逐字稿来自希沃 ASR 原始转写，保留原样）
 export const recordingData = {
   title: "核辐射物理及探测学-六教6A216——第三章原子核的衰变",
@@ -1500,6 +1502,9 @@ export const recordingData = {
     {"time": 5983, "speaker": "教师", "text": "这话会出现三遍 be，伽马也得出现。"}
   ]
 };
+
+applyAsrCorrections(recordingData.transcript, optimizedAsr);
+
 export function recordingScore(a){return Math.round(a.reduce((s,v)=>s+(Number.isFinite(v)?v:0),0)/recordingData.questions.length*10)/10;}
 export function transcriptIndex(t){return Math.max(0,recordingData.transcript.findLastIndex(r=>r.time<=t));}
 export function recordingTime(s){return `${String(Math.floor(s/60)).padStart(2,"0")}:${String(Math.floor(s%60)).padStart(2,"0")}`;}

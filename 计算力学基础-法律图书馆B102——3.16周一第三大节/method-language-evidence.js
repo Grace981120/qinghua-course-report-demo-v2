@@ -27,10 +27,10 @@ function particleHit(text,word,index){
   return true;
 }
 function wordEvidence(word){
-  const rows=recordingData.transcript.filter(row=>row.text.includes(word)).sort((a,b)=>a.time-b.time);
+  const rows=recordingData.transcript.filter(row=>row.originalText.includes(word)).sort((a,b)=>a.time-b.time);
   if(word.length!==1||!PARTICLE_WORDS.has(word))return rows;
   return rows.filter(row=>{
-    const text=row.text;let index=text.indexOf(word);
+    const text=row.originalText;let index=text.indexOf(word);
     while(index!==-1){if(particleHit(text,word,index))return true;index=text.indexOf(word,index+1);}
     return false;
   });

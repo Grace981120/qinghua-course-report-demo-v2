@@ -265,6 +265,7 @@ function initEvidenceListOverflow(root) {
 }
 
 // 数字电子技术基础-五教5102——4.29周三第三大节/recording-data.js?v=429r4-20261224
+import {recordingData as reportRecording} from "../recording-data.js";
 var recordingData = {
   "title": "\u6570\u5B57\u7535\u5B50\u6280\u672F\u57FA\u7840\uFF08\u65F6\u5E8F\u7535\u8DEF\u8BBE\u8BA1\uFF09",
   "teacher": "\u9648\u8001\u5E08",
@@ -6104,6 +6105,7 @@ var recordingData = {
     }
   ]
 };
+recordingData.transcript = reportRecording.transcript;
 function recordingTime(s) {
   return `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
 }

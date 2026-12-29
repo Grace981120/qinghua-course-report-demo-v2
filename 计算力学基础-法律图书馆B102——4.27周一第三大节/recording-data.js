@@ -1,3 +1,5 @@
+import {applyAsrCorrections} from '../verified-asr.js?v=optimized1';
+import {optimizedAsr} from './asr-optimized.js';
 // 计算力学基础（4.27 课堂）课程实录数据（ASR 1164 段，单数据源）
 export const recordingData = {
  "title": "计算力学基础-法律图书馆B102——4.27周一第三大节",
@@ -5941,6 +5943,9 @@ export const recordingData = {
   }
  ]
 };
+
+applyAsrCorrections(recordingData.transcript, optimizedAsr);
+
 export function recordingScore(a){return Math.round(a.reduce((s,v)=>s+(Number.isFinite(v)?v:0),0)/recordingData.questions.length);}
 export function transcriptIndex(t){return Math.max(0,recordingData.transcript.findLastIndex(r=>r.time<=t));}
 export function recordingTime(s){const whole=Math.floor(Number(s)||0);return `${String(Math.floor(whole/60)).padStart(2,"0")}:${String(Math.floor(whole%60)).padStart(2,"0")}`;}

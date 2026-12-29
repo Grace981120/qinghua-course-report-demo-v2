@@ -1,3 +1,4 @@
+import {recordingData} from './recording-data.js';
 import {contentData as data} from './content-data.js?v=subject-time-v2';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {initGoalEvidenceDrawer} from './goal-evidence.js?v=429r8-20261224';
@@ -25,7 +26,7 @@ function practiceEvidenceTopics(){
       type:example.type,
       asrRows:(example.asr??[{time:example.time,text:example.text}]).map(row=>({
         time:row.time,
-        text:row.text,
+        text:recordingData.transcript.find(item=>item.time===timeSeconds(row.time)&&item.originalText===row.text)?.text||recordingData.transcript.find(item=>item.time===timeSeconds(row.time))?.text||'',
         exampleIndex:exampleIndex++
       }))
     })).filter(item=>item.asrRows.some(row=>String(row.text||'').trim()));

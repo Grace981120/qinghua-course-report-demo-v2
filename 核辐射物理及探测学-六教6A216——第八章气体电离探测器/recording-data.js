@@ -1,3 +1,5 @@
+import {applyAsrCorrections} from '../verified-asr.js?v=optimized1';
+import {optimizedAsr} from './asr-optimized.js';
 // 核辐射物理及探测学-六教6A216——第八章气体电离探测器 课堂实录数据（逐字稿来自希沃 ASR 原始转写，保留原样）
 export const recordingData = {
   "title": "核辐射物理及探测学-六教6A216——第八章气体电离探测器",
@@ -6072,6 +6074,9 @@ export const recordingData = {
     }
   ]
 };
+
+applyAsrCorrections(recordingData.transcript, optimizedAsr);
+
 export function recordingScore(a){return Math.round(a.reduce((s,v)=>s+(Number.isFinite(v)?v:0),0)/recordingData.questions.length*10)/10;}
 export function transcriptIndex(t){return Math.max(0,recordingData.transcript.findLastIndex(r=>r.time<=t));}
 // 2026-12-25 Grace 裁定：时间戳口径为 mm:ss（规则文件「hh:mm」表述让位于本裁定）；教师考勤为特例，显示物理时间。

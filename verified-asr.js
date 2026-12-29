@@ -1,3 +1,17 @@
+// Word-frequency metrics still locate their evidence in the unedited speech.
+export function applyAsrCorrections(rows, corrections) {
+  if (rows.length !== corrections.length) throw new Error('优化转写与课堂发言数量不符');
+  rows.forEach((row, index) => {
+    const {id, time, role, after} = corrections[index];
+    const speaker = row.speaker === '教师' ? '老师' : row.speaker;
+    if (id !== index + 1 || time !== row.time || role !== speaker || !after.trim()) {
+      throw new Error('转写与原始发言不匹配，句号 ' + (index + 1));
+    }
+    row.originalText = row.text;
+    row.text = after;
+  });
+}
+
 // Keep evidence tied to the recording in this report. Never use a summary as a quotation.
 export function installVerifiedAsr(recordingData,recordingTime) {
   const rows=(recordingData.transcript||[]).filter(r=>Number.isFinite(Number(r.time))&&typeof r.text==='string'&&r.text.trim());
@@ -22,24 +36,25 @@ export function installVerifiedAsr(recordingData,recordingTime) {
     const key=['evidenceTime','seek','languageSeek'].find(k=>b?.dataset[k]!==undefined);
     const time=key?Number(b.dataset[key]):Number.NaN;
     const original=q.textContent.trim(),normalized=canonical(original);
-    let candidates=byTime.get(time)||[];
+    const candidates=byTime.get(time)||[];
+    const matches=r=>canonical(r.text)===normalized || canonical(r.originalText)===normalized;
     // Prefer the exact quote at a shared timestamp; otherwise verify a nearby matching ASR.
-    let row=candidates.find(r=>canonical(r.text)===normalized);
+    let row=candidates.find(matches);
     if(!row&&normalized.length>=6&&!unresolved.test(original)&&Number.isFinite(time)){
-      row=rows.filter(r=>Math.abs(Number(r.time)-time)<=30&&canonical(r.text)===normalized)
+      row=rows.filter(r=>Math.abs(Number(r.time)-time)<=30&&matches(r))
         .sort((a,b)=>Math.abs(a.time-time)-Math.abs(b.time-time))[0];
     }
-    // Timestamped analysis cards cite the raw line at that timestamp when there is no verbatim match.
-    if(!row&&candidates.length&&!unresolved.test(original)&&original.length>=6)row=candidates[0];
     if(!row&&normalized.length>=6&&!unresolved.test(original)&&Number.isFinite(time)){
       // Some annotations identify a segment within a longer ASR utterance. Accept only a matching substring.
-      row=rows.filter(r=>Math.abs(Number(r.time)-time)<=30&&canonical(r.text).includes(normalized))
+      row=rows.filter(r=>Math.abs(Number(r.time)-time)<=30&&
+        (canonical(r.originalText).includes(normalized)||canonical(r.text).includes(normalized)))
         .sort((a,b)=>Math.abs(a.time-time)-Math.abs(b.time-time))[0];
     }
+    if(!row&&candidates.length&&!unresolved.test(original)&&original.length>=6)row=candidates[0];
     if(!row){
       (b||q).style.display='none';return;
     }
-    if(canonical(row.text)!==normalized)q.textContent=row.text;
+    if(row.text!==original)q.textContent=row.text;
     if(key&&Number(row.time)!==time){
       b.dataset[key]=String(row.time);
       const clock=b.querySelector('time');if(clock)clock.textContent=recordingTime(row.time);

@@ -1,3 +1,5 @@
+import {applyAsrCorrections} from '../verified-asr.js?v=optimized1';
+import {optimizedAsr} from './asr-optimized.js';
 // 写作与沟通：工业革命 课程真实数据
 export const recordingData =
 {
@@ -5766,6 +5768,8 @@ export const recordingData =
   }
  ]
 };
+
+applyAsrCorrections(recordingData.transcript, optimizedAsr);
 
 export function recordingScore(a){return Math.round(a.reduce((s,v)=>s+(Number.isFinite(v)?v:0),0)/recordingData.questions.length*10)/10;}
 export function transcriptIndex(t){return Math.max(0,recordingData.transcript.findLastIndex(r=>r.time<=t));}

@@ -260,6 +260,7 @@ function initEvidenceListOverflow(root) {
 }
 
 // 数字电子技术基础-五教5102——3.18周三第三大节/recording-data.js?v=rules-761l-20261225
+import {recordingData as reportRecording} from "../recording-data.js";
 var recordingData = {
   "title": "\u6570\u5B57\u7535\u5B50\u6280\u672F\u57FA\u7840",
   "teacher": "\u674E\u8001\u5E08",
@@ -1500,6 +1501,7 @@ var recordingData = {
     { "time": 5906, "speaker": "\u6559\u5E08", "text": "\u6211\u4EEC\u4ECA\u5929\u5C31\u8FD9\u513F\u3002" }
   ]
 };
+recordingData.transcript = reportRecording.transcript;
 function recordingTime(s) {
   return `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
 }

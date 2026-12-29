@@ -273,6 +273,7 @@ function initEvidenceListOverflow(root) {
 }
 
 // 写作与沟通_工业革命/recording-data.js?writing-r16-20261225
+import {recordingData as reportRecording} from "../recording-data.js";
 var recordingData = {
   "title": "\u5199\u4F5C\u4E0E\u6C9F\u901A\uFF1A\u5DE5\u4E1A\u9769\u547D",
   "teacher": "\u674E\u541B\u7136",
@@ -6039,6 +6040,7 @@ var recordingData = {
     }
   ]
 };
+recordingData.transcript = reportRecording.transcript;
 function recordingTime(s) {
   return `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
 }

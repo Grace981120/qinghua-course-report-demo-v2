@@ -311,6 +311,7 @@ function initEvidenceListOverflow(root) {
 }
 
 // 博弈论基础（英）-五教5103——5.11周一第二大节/recording-data.js?v=gt511r11-copy-20261225
+import {recordingData as reportRecording} from "../recording-data.js";
 var recordingData = {
   "title": "\u535A\u5F08\u8BBA\u57FA\u7840\uFF08\u82F1\uFF09-\u4E94\u65595103\u2014\u20145.11\u5468\u4E00\u7B2C\u4E8C\u5927\u8282",
   "teacher": "\u9648\u8001\u5E08",
@@ -12051,6 +12052,7 @@ var recordingData = {
     }
   ]
 };
+recordingData.transcript = reportRecording.transcript;
 function recordingTime(s) {
   return `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
 }

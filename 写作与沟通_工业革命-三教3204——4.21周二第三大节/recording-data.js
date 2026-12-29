@@ -1,3 +1,5 @@
+import {applyAsrCorrections} from '../verified-asr.js?v=optimized1';
+import {optimizedAsr} from './asr-optimized.js';
 // 写作与沟通：工业革命 课程真实数据（转写来自 seewo-asr.json，1011 条）
 // 时间显示规范（Grace 裁定 2026-12-25）：录像相对时间标签统一 mm:ss（分:秒，分钟可超 59，不截断）；教师考勤时间为特例，按物理时间显示注册钟点（attitude-data.js 注册值如 12:12/13:52），不经格式化函数。
 // recordingTime/mmss 为渲染层格式化函数；transcript.time 与数据内时间字符串保持精确值不变，解析不受影响。
@@ -5178,6 +5180,8 @@ export const recordingData = {
     }
   ]
 };
+
+applyAsrCorrections(recordingData.transcript, optimizedAsr);
 
 export function recordingScore(a){return Math.round(a.reduce((s,v)=>s+(Number.isFinite(v)?v:0),0)/recordingData.questions.length*10)/10;}
 export function transcriptIndex(t){return Math.max(0,recordingData.transcript.findLastIndex(r=>r.time<=t));}

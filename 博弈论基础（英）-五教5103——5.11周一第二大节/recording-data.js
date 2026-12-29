@@ -1,3 +1,5 @@
+import {applyAsrCorrections} from '../verified-asr.js?v=optimized1';
+import {optimizedAsr} from './asr-optimized.js';
 // 博弈论基础（英）-五教5103——5.11周一第二大节 课程真实数据
 export const recordingData = {
   "title": "博弈论基础（英）-五教5103——5.11周一第二大节",
@@ -11739,6 +11741,8 @@ export const recordingData = {
     }
   ]
 };
+
+applyAsrCorrections(recordingData.transcript, optimizedAsr);
 
 export function recordingScore(a){return Math.round(a.reduce((s,v)=>s+(Number.isFinite(v)?v:0),0)*5*10)/10;}
 export function transcriptIndex(t){return Math.max(0,recordingData.transcript.findLastIndex(r=>r.time<=t));}

@@ -61,7 +61,7 @@ export function initContentEvidenceDrawer({depthBreadth,knowledgeErrors}) {
       detail.innerHTML=groups.error.items.map((item,index)=>{
         const evidence=item.screenshot
           ?`<img class="content-evidence-slide-image" src="${safe(item.screenshot)}" alt="${safe(item.title)}的课件截图" loading="lazy">`
-          :`<span class="goal-evidence-quote">${safe(item.original)}</span>`;
+          :`<span class="goal-evidence-quote">${safe(recordingData.transcript.find(row=>row.time===item.time)?.text||item.original)}</span>`;
         return `<section class="content-evidence-error-item" data-error-section="${index}" aria-labelledby="content-error-title-${index}"><div class="content-evidence-depth-heading"><span class="content-evidence-sparkle" aria-hidden="true">✦</span><h3 id="content-error-title-${index}">${safe(item.title)}</h3><span class="content-evidence-category ${item.source==='PPT'?'is-ppt':'is-error'}">${safe(item.source)}</span></div><button type="button" class="content-evidence-quote${item.screenshot?' content-evidence-slide':''}" data-seek="${item.time}" aria-label="播放 ${recordingTime(item.time)} 的错误片段"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${recordingTime(item.time)}</time></span>${evidence}</button><div class="content-evidence-correction"><h4>修正建议</h4><p>${safe(item.correction)}</p></div></section>`;
       }).join('');
     }

@@ -1,3 +1,5 @@
+import {applyAsrCorrections} from '../verified-asr.js?v=optimized1';
+import {optimizedAsr} from './asr-optimized.js';
 // 数字电子技术基础-五教5102——4.29周三第三大节 课程真实数据（课堂实录）
 export const recordingData = {
  "title": "数字电子技术基础（时序电路设计）",
@@ -5838,6 +5840,8 @@ export const recordingData = {
   }
  ]
 };
+
+applyAsrCorrections(recordingData.transcript, optimizedAsr);
 
 export function recordingScore(a){return Math.round(a.reduce((s,v)=>s+(Number.isFinite(v)?v:0),0)/recordingData.questions.length*10)/10;}
 export function transcriptIndex(t){return Math.max(0,recordingData.transcript.findLastIndex(r=>r.time<=t));}

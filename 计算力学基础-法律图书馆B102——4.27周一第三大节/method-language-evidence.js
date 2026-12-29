@@ -26,12 +26,12 @@ function particleQualifies(text,word){
   return false;
 }
 function wordEvidence(word){
-  const matches=recordingData.transcript.filter(row=>row.text.includes(word));
+  const matches=recordingData.transcript.filter(row=>row.originalText.includes(word));
   const extra=examples[word];
   const supplements=(Array.isArray(extra)?extra:[extra]).filter(Boolean);
   const merged=(matches.length?matches.concat(supplements.filter(row=>!matches.some(match=>match.time===row.time))):supplements).sort((a,b)=>a.time-b.time);
   if(!PARTICLE_EXCLUDE[word])return merged;
-  return merged.filter(row=>particleQualifies(row.text,word));
+  return merged.filter(row=>particleQualifies(row.originalText??row.text,word));
 }
 function renderWordPanel(group,groupIndex){
   return `<div class="method-language-evidence-panel" id="method-language-panel-${groupIndex}" role="tabpanel" aria-labelledby="method-language-tab-${groupIndex}" ${groupIndex?'hidden':''}>

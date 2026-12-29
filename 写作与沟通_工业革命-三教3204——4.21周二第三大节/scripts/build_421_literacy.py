@@ -16,7 +16,9 @@
 """
 import json
 
-BASE = "/Users/grace/Desktop/AiCodingProject/qinghua_project"
+from course_asr import COURSE, load_report_asr, evidence_at
+
+BASE = str(COURSE.parent)
 SRC_DIR = f"{BASE}/报告数据/写作与沟通_工业革命-三教3204——4.21周二第三大节"
 DST = f"{BASE}/写作与沟通_工业革命-三教3204——4.21周二第三大节"
 REF = 1797826323088
@@ -31,6 +33,7 @@ def load_json(path):
 
 report = load_json(f"{SRC_DIR}/report-data.json")
 ind = report["indicators"]
+transcript = load_report_asr(COURSE)
 asrind = {k: load_json(f"{SRC_DIR}/原始数据/asr-indicators/{k}.json")
           for k in ["课程思政", "高阶性、创新性与挑战度"]}
 
@@ -66,7 +69,7 @@ def platform_examples(code, limit=3):
     for det in cl_op[code].get("details", [])[:limit]:
         t0 = det["texts"][0]
         sec = round((t0["startTimestamp"] - REF) / 1000)
-        out.append({"time": hhmmss(sec), "text": clip(t0["text"])})
+        out.append({"time": hhmmss(sec), "text": clip(evidence_at(transcript, sec))})
     return out
 
 critical_examples = platform_examples("criticalThinking")
@@ -110,7 +113,7 @@ for op in sz["observation_points"]:
         ref = kp["references"][0]
         examples.append({
             "time": norm_hms(ref["time"]),
-            "text": clip(ref["text"]),
+            "text": clip(evidence_at(transcript, norm_hms(ref["time"]))),
             "category": categorize(kp),
         })
     civic_items.append({"name": op["label"], "examples": examples})
@@ -131,7 +134,7 @@ for name in ["高阶性", "创新性", "挑战度"]:
     examples = []
     for kp in gj_op[name]:
         ref = kp["references"][0]
-        examples.append({"time": norm_hms(ref["time"]), "text": clip(ref["text"])})
+        examples.append({"time": norm_hms(ref["time"]), "text": clip(evidence_at(transcript, norm_hms(ref["time"])))})
     advanced_items.append({"name": name, "description": DESC[name], "examples": examples})
 # 校验修正后时间均在课程时长内
 for it in advanced_items + civic_items:

@@ -113,6 +113,7 @@ function initEvidenceListOverflow(root) {
 }
 
 // Lecture 5 概率分布函数/recording-data.js?v=asr-audit-20261231g
+import {recordingData as reportRecording} from "../recording-data.js";
 var recordingData = {
   "title": "Lecture 5 \u6982\u7387\u5206\u5E03\u51FD\u6570\u3001\u968F\u673A\u53D8\u91CF\u51FD\u6570\u7684\u5206\u5E03\u3001\u968F\u673A\u5411\u91CF\u7684\u5206\u5E03",
   "teacher": "\u5F20\u8001\u5E08",
@@ -1363,6 +1364,7 @@ var recordingData = {
     }
   ]
 };
+recordingData.transcript = reportRecording.transcript;
 function recordingTime(s) {
   return `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
 }
@@ -2867,6 +2869,7 @@ var recordingData2 = {
     }
   ]
 };
+recordingData2.transcript = reportRecording.transcript;
 
 // Lecture 5 概率分布函数/dimension4.js
 var escapeHTML3 = (value) => String(value).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);

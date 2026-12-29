@@ -26,7 +26,7 @@ function practiceEvidenceTopics(){
       type:example.label||example.type,
       asrRows:(example.asrTimes??[example.time]).map(time=>({
         time,
-        text:example.text,
+        text:recordingData.transcript.reduce((best,row)=>!best||Math.abs(row.time-timeSeconds(time))<Math.abs(best.time-timeSeconds(time))?row:best,null)?.text||'',
         exampleIndex:exampleIndex++
       }))
     })).filter(item=>item.asrRows.some(row=>String(row.text||'').trim()));

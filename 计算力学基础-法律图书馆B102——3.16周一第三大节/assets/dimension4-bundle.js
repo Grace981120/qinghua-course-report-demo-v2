@@ -219,6 +219,7 @@ function initEvidenceListOverflow(root) {
 }
 
 // 计算力学基础-法律图书馆B102——3.16周一第三大节/recording-data.js?v=316-r785
+import {recordingData as reportRecording} from "../recording-data.js";
 var recordingData = {
   "title": "\u8BA1\u7B97\u529B\u5B66\u57FA\u7840-\u6CD5\u5F8B\u56FE\u4E66\u9986B102\u2014\u20143.16\u5468\u4E00\u7B2C\u4E09\u5927\u8282",
   "teacher": "\u79E6\u8001\u5E08",
@@ -5944,6 +5945,7 @@ var recordingData = {
     }
   ]
 };
+recordingData.transcript = reportRecording.transcript;
 function recordingTime(s) {
   return `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
 }

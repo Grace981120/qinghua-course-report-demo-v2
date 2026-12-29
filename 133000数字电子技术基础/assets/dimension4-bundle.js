@@ -296,6 +296,7 @@ function initEvidenceListOverflow(root) {
 }
 
 // 133000数字电子技术基础/recording-data.js?v=133000-20261225-r12
+import {recordingData as reportRecording} from "../recording-data.js";
 var recordingData = {
   "title": "133000\u6570\u5B57\u7535\u5B50\u6280\u672F\u57FA\u7840",
   "teacher": "\u9648\u8001\u5E08",
@@ -8286,6 +8287,7 @@ var recordingData = {
     }
   ]
 };
+recordingData.transcript = reportRecording.transcript;
 function recordingTime(s) {
   return `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
 }

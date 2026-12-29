@@ -257,6 +257,7 @@ function initEvidenceListOverflow(root) {
 }
 
 // 核辐射物理及探测学-六教6A216——第三章原子核的衰变/recording-data.js?lecture12-rebuild=5
+import {recordingData as reportRecording} from "../recording-data.js";
 var recordingData = {
   title: "\u6838\u8F90\u5C04\u7269\u7406\u53CA\u63A2\u6D4B\u5B66-\u516D\u65596A216\u2014\u2014\u7B2C\u4E09\u7AE0\u539F\u5B50\u6838\u7684\u8870\u53D8",
   teacher: "\u6768\u794E\u7F61",
@@ -1758,6 +1759,7 @@ var recordingData = {
     { "time": 5983, "speaker": "\u6559\u5E08", "text": "\u8FD9\u8BDD\u4F1A\u51FA\u73B0\u4E09\u904D be\uFF0C\u4F3D\u9A6C\u4E5F\u5F97\u51FA\u73B0\u3002" }
   ]
 };
+recordingData.transcript = reportRecording.transcript;
 function recordingTime(s) {
   return `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
 }

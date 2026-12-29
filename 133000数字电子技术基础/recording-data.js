@@ -1,3 +1,5 @@
+import {applyAsrCorrections} from '../verified-asr.js?v=optimized1';
+import {optimizedAsr} from './asr-optimized.js';
 // 133000数字电子技术基础 课程真实数据
 // 转写来自课堂 ASR（1585 段 major，role 不区分师生，speaker 统一标教师，沿用基线约定）；
 // 课件/PPT 时间轴已按最新规则移除（slides 置空）。
@@ -7991,6 +7993,8 @@ export const recordingData = {
     }
   ]
 };
+
+applyAsrCorrections(recordingData.transcript, optimizedAsr);
 
 export function recordingScore(a){return Math.round(a.reduce((s,v)=>s+(Number.isFinite(v)?v:0),0)/recordingData.questions.length*10)/10;}
 export function transcriptIndex(t){return Math.max(0,recordingData.transcript.findLastIndex(r=>r.time<=t));}

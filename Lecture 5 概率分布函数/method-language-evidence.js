@@ -13,7 +13,7 @@ function highlightWord(text,word){
 }
 // 证据片段全部来自本课程真实 ASR 转写（recording-data.js 的 transcript），不使用任何外部示例文案。
 function wordEvidence(word){
-  return recordingData.transcript.filter(row=>row.text.includes(word)).sort((a,b)=>a.time-b.time);
+  return recordingData.transcript.filter(row=>row.originalText.includes(word)).sort((a,b)=>a.time-b.time);
 }
 function renderWordPanel(group,groupIndex){
   return `<div class="method-language-evidence-panel" id="method-language-panel-${groupIndex}" role="tabpanel" aria-labelledby="method-language-tab-${groupIndex}" ${groupIndex?'hidden':''}>

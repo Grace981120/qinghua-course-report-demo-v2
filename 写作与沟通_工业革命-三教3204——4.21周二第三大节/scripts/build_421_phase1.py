@@ -13,7 +13,9 @@
 import json
 import os
 
-BASE = "/Users/grace/Desktop/AiCodingProject/qinghua_project"
+from course_asr import COURSE, load_report_asr
+
+BASE = str(COURSE.parent)
 SRC = os.path.join(BASE, "报告数据/写作与沟通_工业革命-三教3204——4.21周二第三大节/原始数据")
 DST = os.path.join(BASE, "写作与沟通_工业革命-三教3204——4.21周二第三大节")
 
@@ -40,6 +42,11 @@ part = report.get("data", report)
 meta = part["meta"]
 vod = json.load(open(os.path.join(SRC, "seewo-vod-info.json")))
 asr = json.load(open(os.path.join(SRC, "seewo-asr.json")))["result"]
+raw_transcript = [
+    {"time": round(e["start"] / 1000), "speaker": "教师", "text": e["text"]}
+    for e in asr
+]
+transcript = load_report_asr(COURSE, raw_transcript)
 
 assert meta["title"] == TITLE_FULL, meta["title"]
 assert meta["vodId"] == VOD_ID
@@ -233,10 +240,7 @@ export const recordingVideos = [
 open(os.path.join(DST, "recording-data-extra.js"), "w").write(extra)
 
 # ---------- 10. recording-data.js（ASR 1011 条重建实录） ----------
-transcript = [
-    {"time": round(e["start"] / 1000), "speaker": "教师", "text": e["text"]}
-    for e in asr
-]
+
 recording = {
     "title": TITLE,
     "teacher": TEACHER,
@@ -291,12 +295,15 @@ recording = {
         {"section": "课堂互动", "text": "是否增加了学生表达观点与互评修改建议的机会？"},
         {"section": "教学素养", "text": "课程是否引导学生辨析 AI 文本缺陷并严谨对待文献综述？"},
     ],
-    "transcript": transcript,
+    "transcript": raw_transcript,
 }
 rec_body = json.dumps(recording, ensure_ascii=False, indent=2)
 open(os.path.join(DST, "recording-data.js"), "w").write(
     "// 写作与沟通：工业革命 课程真实数据（转写来自 seewo-asr.json，%d 条）\n"
+    "import {applyAsrCorrections} from '../verified-asr.js?v=optimized1';\n"
+    "import {optimizedAsr} from './asr-optimized.js';\n"
     "export const recordingData = %s;\n\n"
+    "applyAsrCorrections(recordingData.transcript, optimizedAsr);\n\n"
     "export function recordingScore(a){return Math.round(a.reduce((s,v)=>s+(Number.isFinite(v)?v:0),0)/recordingData.questions.length*10)/10;}\n"
     "export function transcriptIndex(t){return Math.max(0,recordingData.transcript.findLastIndex(r=>r.time<=t));}\n"
     "export function recordingTime(s){return `${String(Math.floor(s/60)).padStart(2,\"0\")}:${String(Math.floor(s%%60)).padStart(2,\"0\")}`;}\n"

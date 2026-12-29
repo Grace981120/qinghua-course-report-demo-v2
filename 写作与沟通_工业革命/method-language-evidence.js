@@ -30,9 +30,9 @@ function highlightWord(text,word){
 }
 const examples={};
 function wordEvidence(word){
-  const matches=recordingData.transcript.filter(row=>row.text.includes(word));
+  const matches=recordingData.transcript.filter(row=>row.originalText.includes(word));
   const filtered=word.length===1&&PARTICLE_WORDS.has(word)?matches.filter(row=>{
-    const text=row.text;let index=text.indexOf(word);
+    const text=row.originalText;let index=text.indexOf(word);
     while(index!==-1){if(particleHit(text,word,index))return true;index=text.indexOf(word,index+1);}
     return false;
   }):matches;

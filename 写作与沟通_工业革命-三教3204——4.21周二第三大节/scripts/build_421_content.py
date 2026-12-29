@@ -17,7 +17,9 @@
 """
 import json, os, re
 
-BASE = "/Users/grace/Desktop/AiCodingProject/qinghua_project"
+from course_asr import COURSE, load_report_asr, evidence_at
+
+BASE = str(COURSE.parent)
 SRC_DIR = f"{BASE}/报告数据/写作与沟通_工业革命-三教3204——4.21周二第三大节"
 DST = f"{BASE}/写作与沟通_工业革命-三教3204——4.21周二第三大节"
 REF = 1797826323088
@@ -29,11 +31,10 @@ def load_json(path):
 
 report = load_json(f"{SRC_DIR}/report-data.json")
 ind = report["indicators"]
+transcript = load_report_asr(COURSE)
 
 # transcript 时间集合（用于示例时间精确匹配校验）
-rec_src = open(f"{DST}/recording-data.js", encoding="utf-8").read()
-rec, _ = json.JSONDecoder().raw_decode(rec_src[rec_src.find("{", rec_src.find("export const recordingData")):])
-transcript_times = {row["time"] for row in rec["transcript"]}
+transcript_times = {row["time"] for row in transcript}
 
 def hhmmss(seconds):
     seconds = int(seconds)
@@ -92,7 +93,7 @@ def feature_examples(details):
     for det in details:
         t0 = det["texts"][0]
         sec = round((t0["startTimestamp"] - REF) / 1000)
-        out.append({"time": hhmmss(sec), "text": clip(t0["text"])})
+        out.append({"time": hhmmss(sec), "text": clip(evidence_at(transcript, sec))})
     return out
 
 thought_examples = feature_examples(sc_details["subjectThought"])

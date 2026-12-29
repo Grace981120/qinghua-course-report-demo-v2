@@ -13,7 +13,7 @@ function highlightWord(text,word){
 }
 const examples={};
 function wordEvidence(word){
-  const matches=recordingData.transcript.filter(row=>row.text.includes(word));
+  const matches=recordingData.transcript.filter(row=>row.originalText.includes(word));
   const extra=examples[word];
   const supplements=(Array.isArray(extra)?extra:[extra]).filter(Boolean);
   return (matches.length?matches.concat(supplements.filter(row=>!matches.some(match=>match.time===row.time))):supplements).sort((a,b)=>a.time-b.time);

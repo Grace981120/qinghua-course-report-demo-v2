@@ -157,6 +157,7 @@ function initEvidenceListOverflow(root) {
 }
 
 // 核辐射物理及探测学-六教6A216——第八章气体电离探测器/recording-data.js?v=ch8-mmss-20261225
+import {recordingData as reportRecording} from "../recording-data.js";
 var recordingData = {
   "title": "\u6838\u8F90\u5C04\u7269\u7406\u53CA\u63A2\u6D4B\u5B66-\u516D\u65596A216\u2014\u2014\u7B2C\u516B\u7AE0\u6C14\u4F53\u7535\u79BB\u63A2\u6D4B\u5668",
   "teacher": "\u6768\u794E\u7F61",
@@ -6230,6 +6231,7 @@ var recordingData = {
     }
   ]
 };
+recordingData.transcript = reportRecording.transcript;
 function recordingTime(s) {
   return `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
 }

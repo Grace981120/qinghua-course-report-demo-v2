@@ -1,3 +1,5 @@
+import {applyAsrCorrections} from '../verified-asr.js?v=optimized1';
+import {optimizedAsr} from './asr-optimized.js';
 import {courseData} from "./course-data.js";
 export const recordingData={
   "title": "Lecture 5 概率分布函数、随机变量函数的分布、随机向量的分布",
@@ -1249,6 +1251,9 @@ export const recordingData={
   }
 ]
 };
+
+applyAsrCorrections(recordingData.transcript, optimizedAsr);
+
 export function recordingScore(a){return Math.round(a.reduce((s,v)=>s+(Number.isFinite(v)?v:0),0)/recordingData.questions.length*10)/10;}
 export function transcriptIndex(t){return Math.max(0,recordingData.transcript.findLastIndex(r=>r.time<=t));}
 export function recordingTime(s){return `${String(Math.floor(s/60)).padStart(2,"0")}:${String(Math.floor(s%60)).padStart(2,"0")}`;}

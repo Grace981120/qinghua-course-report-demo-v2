@@ -1,4 +1,4 @@
-import {installVerifiedAsr,verifiedDialogMarkup} from '../verified-asr.js?v=verified16';
+import {installVerifiedAsr,verifiedDialogMarkup} from '../verified-asr.js?v=optimized1';
 import {recordingData as verifiedRecording,recordingTime as verifiedTime} from './recording-data.js?v=gt511r11-copy-20261225';
 import {courseData} from './course-data.js?v=gt511r11-copy-20261225';
 import {mergedReportData} from './merged-report-data.js?v=gt511r11-copy-20261225';

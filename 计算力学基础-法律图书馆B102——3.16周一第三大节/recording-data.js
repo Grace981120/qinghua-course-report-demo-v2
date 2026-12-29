@@ -1,3 +1,5 @@
+import {applyAsrCorrections} from '../verified-asr.js?v=optimized1';
+import {optimizedAsr} from './asr-optimized.js';
 // 计算力学基础（3.16 课堂）课程实录数据（ASR 1132 段，单数据源；教师 1091 段、学生 41 段）
 // 说明：3.16 为单节课堂报告（总览+四维，无实录页），本文件仅供证据抽屉的转写检索与时长使用；slides 未提取，置空。
 export const recordingData = {
@@ -5725,6 +5727,8 @@ export const recordingData = {
     }
   ]
 };
+
+applyAsrCorrections(recordingData.transcript, optimizedAsr);
 
 export function recordingScore(a){return Math.round(a.reduce((s,v)=>s+(Number.isFinite(v)?v:0),0)/recordingData.questions.length*10)/10;}
 export function transcriptIndex(t){return Math.max(0,recordingData.transcript.findLastIndex(r=>r.time<=t));}
