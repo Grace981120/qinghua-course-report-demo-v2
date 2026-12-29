@@ -1,4 +1,4 @@
-import {literacyData as data} from './literacy-data.js?v=chapter3-review-20261231';
+import {literacyData as data} from './literacy-data.js?v=reviewed-literacy-v1';
 import {renderDimensionSummary} from './dimension-summary-runtime.js?v=dimension-title-24-20261211';
 import {initEvidenceListOverflow} from './evidence-list-overflow-runtime.js';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence-runtime.js?v=asr-v2';
@@ -16,11 +16,11 @@ function literacyEvidenceButton(name,index,kind,count){
  return '<button type="button" class="literacy-card-evidence" data-literacy-'+kind+'="'+index+'" data-example="0" aria-label="查看'+escapeHTML(name)+'课堂证据，共 '+count+' 条">查看课堂证据 <span aria-hidden="true">›</span></button>';
 }
 function civicCard(item,index){
- const rows=item.examples.map((example,exampleIndex)=>'<button type="button" class="content-example literacy-evidence-row" data-literacy-civic="'+index+'" data-example="'+exampleIndex+'"><span class="content-time"><time>'+escapeHTML(example.time)+'</time></span><span class="content-example-copy">'+escapeHTML(summaryText(example))+'</span><span class="content-example-type is-civic" data-category="'+escapeHTML(example.category)+'">'+escapeHTML(example.category)+'</span></button>').join('');
+ const rows=item.examples.map((example,exampleIndex)=>'<button type="button" class="content-example literacy-evidence-row" data-literacy-civic="'+index+'" data-example="'+exampleIndex+'"><span class="content-time"><time>'+escapeHTML(example.time)+'</time></span><span class="content-example-copy">'+escapeHTML(example.evidenceTitle)+'</span><span class="content-example-type is-civic" data-category="'+escapeHTML(example.category)+'">'+escapeHTML(example.category)+'</span></button>').join('');
  return '<article class="content-detail-card"><div class="content-card-heading"><h3>'+escapeHTML(item.name)+'</h3><span class="content-card-count">'+item.examples.length+' 条</span></div>'+(item.examples.length?'<div class="content-examples">'+rows+'</div>':'<p class="content-depth-empty">本节课未检测到相关内容。</p>')+'</article>';
 }
 function advancedCard(item,index){
- const rows=item.examples.map((example,exampleIndex)=>'<button type="button" class="content-example literacy-evidence-row" data-literacy-advanced="'+index+'" data-example="'+exampleIndex+'"><span class="content-time"><time>'+escapeHTML(example.time)+'</time></span><span class="content-example-copy">'+escapeHTML(summaryText(example))+'</span></button>').join('');
+ const rows=item.examples.map((example,exampleIndex)=>'<button type="button" class="content-example literacy-evidence-row" data-literacy-advanced="'+index+'" data-example="'+exampleIndex+'"><span class="content-time"><time>'+escapeHTML(example.time)+'</time></span><span class="content-example-copy">'+escapeHTML(example.evidenceTitle)+'</span></button>').join('');
  const body=item.examples.length?'<p class="literacy-card-summary">'+escapeHTML(item.summary)+'</p><div class="content-examples">'+rows+'</div>':'<button type="button" class="literacy-advanced-empty" data-literacy-advanced="'+index+'" data-example="0" aria-label="查看'+escapeHTML(item.name)+'：'+escapeHTML(item.empty)+'">'+escapeHTML(item.empty)+'</button>';
  return '<article class="content-detail-card" id="literacy-advanced-'+index+'"><div class="content-card-heading"><h3>'+escapeHTML(item.name)+'</h3><span class="content-card-count">'+item.examples.length+' 条</span></div>'+body+'</article>';
 }
@@ -30,10 +30,10 @@ function civicSection(){
 
 export function initLiteracy({openDialog}) {
   const root=document.querySelector('#literacy');
-  const openCivicEvidence=initAnalysisEvidenceDrawer({id:'literacy-civic',title:'课程思政',groups:data.civic.items.map(item=>({label:item.name,topics:item.examples.map(example=>({title:example.text,tag:example.category,examples:[{time:example.time,asr:civicAsr[example.time]}]}))}))});
+  const openCivicEvidence=initAnalysisEvidenceDrawer({id:'literacy-civic',title:'课程思政',groups:data.civic.items.map(item=>({label:item.name,topics:item.examples.map(example=>({title: example.evidenceTitle,tag:example.category,examples:[{time:example.time,asr:civicAsr[example.time]}]}))}))});
   const skillSections=data.sections.filter(section=>section.id!=='values');
-  const openSkillEvidence=initAnalysisEvidenceDrawer({id:'literacy-skills',title:'教学素养',groups:skillSections.map(section=>({label:section.name,topics:section.examples.map(example=>({title:example.text,examples:[{time:example.time,asr:recordingData.transcript.find(row=>row.time===example.time.split(':').map(Number).reduce((total,part)=>total*60+part,0))?.text||example.text}]}))}))});
-  const openAdvancedEvidence=initAnalysisEvidenceDrawer({id:'literacy-advanced',title:data.advanced.title,groups:data.advanced.items.map(item=>({label:item.name,topics:item.examples.length?item.examples.map(example=>({title:example.text,examples:[{time:example.time,asr:advancedAsr[example.time]}]})):[{title:item.empty,examples:[]}]}))});
+  const openSkillEvidence=initAnalysisEvidenceDrawer({id:'literacy-skills',title:'教学素养',groups:skillSections.map(section=>({label:section.name,topics:section.examples.map(example=>({title: example.evidenceTitle,examples:[{time:example.time,asr:recordingData.transcript.find(row=>row.time===example.time.split(':').map(Number).reduce((total,part)=>total*60+part,0))?.text||example.text}]}))}))});
+  const openAdvancedEvidence=initAnalysisEvidenceDrawer({id:'literacy-advanced',title:data.advanced.title,groups:data.advanced.items.map(item=>({label:item.name,topics:item.examples.length?item.examples.map(example=>({title: example.evidenceTitle,examples:[{time:example.time,asr:advancedAsr[example.time]}]})):[{title:item.empty,examples:[]}]}))});
   const civicRichness=data.civic.items.find(item=>/丰富性/.test(item.name))||data.civic.items[0];
   const civicRichnessCount=civicRichness?.examples?.length||0;
   const summaryMetrics=[
@@ -47,7 +47,7 @@ export function initLiteracy({openDialog}) {
       <div class="attitude-insight"><img src="${asset('ai')}" width="16" height="16" alt=""><p>${data.insight}</p></div>
       <div class="literacy-skill-grid">${skillSections.map(s=>`<article class="content-detail-card" id="literacy-${s.id}" aria-labelledby="literacy-${s.id}-title">
         <div class="content-card-heading"><h3 id="literacy-${s.id}-title">${s.name}</h3><span class="content-card-count">${s.examples.length} 条</span></div><p class="literacy-card-summary">${s.id==='collaboration' && !s.examples.length ? '课堂缺乏小组协作任务，不利于培养学生团队合作的能力，建议设置小组学习任务或项目，培养学生有效沟通、协作解决问题的能力。' : s.id==='communication' && !s.examples.length ? '本课节为学生提供的口头或书面表达观点的机会较少，建议增加互动环节，鼓励学生清晰、准确、有条理地表达自己的理解和见解。' : s.summary}</p>
-        ${s.examples.length?`<div class="content-examples">${s.examples.map((example,exampleIndex)=>`<button type="button" class="content-example literacy-evidence-row" data-literacy-example="${s.id}" data-example="${exampleIndex}"><span class="content-time"><time>${escapeHTML(example.time)}</time></span><span class="content-example-copy">${escapeHTML(summaryText(example))}</span></button>`).join('')}</div>`:''}
+        ${s.examples.length?`<div class="content-examples">${s.examples.map((example,exampleIndex)=>`<button type="button" class="content-example literacy-evidence-row" data-literacy-example="${s.id}" data-example="${exampleIndex}"><span class="content-time"><time>${escapeHTML(example.time)}</time></span><span class="content-example-copy">${escapeHTML(example.evidenceTitle)}</span></button>`).join('')}</div>`:''}
       </article>`).join('')}</div>
     </section>
     <section class="card section" id="literacy-advanced" aria-labelledby="literacy-advanced-title">

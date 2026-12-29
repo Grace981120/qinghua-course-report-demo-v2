@@ -1,3 +1,4 @@
+import {literacyData as reviewedLiteracyData} from "../literacy-data.js?v=reviewed-literacy-v1";
 // 数字电子技术基础-132830/literacy-data.js?v=dz132830-20261225-r11-civic-review-v1
 var literacyData = {
   "score": 87.5,
@@ -336,6 +337,8 @@ var literacyData = {
     }
   ]
 };
+literacyData = reviewedLiteracyData;
+
 
 // 数字电子技术基础-132830/dimension-summary-runtime.js?v=dz132830-20261225-r11
 var escapeHTML = (value) => String(value).replace(/[&<>"']/g, (character) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[character]);
@@ -6675,10 +6678,10 @@ var escapeHTML3 = (value) => String(value).replace(/[&<>"']/g, (c) => ({ "&": "&
 var asset = (name) => `assets/figma/literacy-${name}.svg`;
 var civicAsr = Object.fromEntries(literacyData.civic.items.flatMap((item) => item.examples.map((e) => [e.time, e.text])));
 var advancedAsr = Object.fromEntries(literacyData.advanced.items.flatMap((item) => item.examples.map((e) => [e.time, e.text])));
-var civicItems = literacyData.civic.items.map(item => ({...item, examples: item.examples.filter(example => ["68:24","70:18","72:48","81:27","64:00","82:18"].includes(example.time))}));
+var civicItems = literacyData.civic.items;
 function literacyEvidenceRows(item, index, kind) {
   return '<div class="content-examples">' + item.examples.map(
-    (example, exampleIndex) => '<button type="button" class="content-example" data-literacy-' + kind + '="' + index + '" data-example="' + exampleIndex + '" aria-label="\u67E5\u770B' + escapeHTML3(item.name) + " " + escapeHTML3(example.time) + " " + escapeHTML3(item.name) + "\u8BFE\u5802\u8BC1\u636E\uFF1A" + escapeHTML3(example.digest) + '"><span class="content-time"><img src="assets/figma/content-img.svg" width="14" height="14" alt=""><time>' + escapeHTML3(example.time) + '</time></span><span class="content-example-copy">' + escapeHTML3(example.digest) + "</span>" + (kind === "civic" ? '<span class="literacy-civic-category" data-category="' + escapeHTML3(example.category || "") + '">' + escapeHTML3(example.category || "") + "</span>" : "") + "</button>"
+    (example, exampleIndex) => '<button type="button" class="content-example" data-literacy-' + kind + '="' + index + '" data-example="' + exampleIndex + '" aria-label="\u67E5\u770B' + escapeHTML3(item.name) + " " + escapeHTML3(example.time) + " " + escapeHTML3(item.name) + "\u8BFE\u5802\u8BC1\u636E\uFF1A" + escapeHTML3(example.evidenceTitle) + '"><span class="content-time"><img src="assets/figma/content-img.svg" width="14" height="14" alt=""><time>' + escapeHTML3(example.time) + '</time></span><span class="content-example-copy">' + escapeHTML3(example.evidenceTitle) + "</span>" + (kind === "civic" ? '<span class="literacy-civic-category" data-category="' + escapeHTML3(example.category || "") + '">' + escapeHTML3(example.category || "") + "</span>" : "") + "</button>"
   ).join("") + "</div>";
 }
 function civicCard(item, index) {
@@ -6693,10 +6696,10 @@ function civicSection() {
 }
 function initLiteracy({ openDialog }) {
   const root = document.querySelector("#literacy");
-  const openCivicEvidence = initAnalysisEvidenceDrawer({ id: "literacy-civic", title: "\u8BFE\u7A0B\u601D\u653F", groups: civicItems.map((item) => ({ label: item.name, topics: item.examples.map((example) => ({ title: example.text, tag: example.category, examples: [{ time: example.time, asr: civicAsr[example.time] }] })) })) });
+  const openCivicEvidence = initAnalysisEvidenceDrawer({ id: "literacy-civic", title: "\u8BFE\u7A0B\u601D\u653F", groups: civicItems.map((item) => ({ label: item.name, topics: item.examples.map((example) => ({ title: example.evidenceTitle, tag: example.category, examples: [{ time: example.time, asr: civicAsr[example.time] }] })) })) });
   const skillSections = literacyData.sections.filter((section) => section.id !== "values");
-  const openSkillEvidence = initAnalysisEvidenceDrawer({ id: "literacy-skills", title: "\u6559\u5B66\u7D20\u517B", groups: skillSections.map((section) => ({ label: section.name, topics: section.examples.map((example) => ({ title: example.text, examples: [{ time: example.time, asr: recordingData.transcript.find((row) => row.time === example.time.split(":").map(Number).reduce((total, part) => total * 60 + part, 0))?.text || example.text }] })) })) });
-  const openAdvancedEvidence = initAnalysisEvidenceDrawer({ id: "literacy-advanced", title: literacyData.advanced.title, groups: literacyData.advanced.items.map((item) => ({ label: item.name, topics: item.examples.length ? item.examples.map((example) => ({ title: example.text, examples: [{ time: example.time, asr: advancedAsr[example.time] }] })) : [{ title: item.empty, examples: [] }] })) });
+  const openSkillEvidence = initAnalysisEvidenceDrawer({ id: "literacy-skills", title: "\u6559\u5B66\u7D20\u517B", groups: skillSections.map((section) => ({ label: section.name, topics: section.examples.map((example) => ({ title: example.evidenceTitle, examples: [{ time: example.time, asr: recordingData.transcript.find((row) => row.time === example.time.split(":").map(Number).reduce((total, part) => total * 60 + part, 0))?.text || example.text }] })) })) });
+  const openAdvancedEvidence = initAnalysisEvidenceDrawer({ id: "literacy-advanced", title: literacyData.advanced.title, groups: literacyData.advanced.items.map((item) => ({ label: item.name, topics: item.examples.length ? item.examples.map((example) => ({ title: example.evidenceTitle, examples: [{ time: example.time, asr: advancedAsr[example.time] }] })) : [{ title: item.empty, examples: [] }] })) });
   const civicRichness = civicItems[0];
   const civicRichnessCount = civicRichness?.examples?.length || 0;
   const summaryMetrics = [
@@ -6713,7 +6716,7 @@ function initLiteracy({ openDialog }) {
       <div class="attitude-insight"><img src="${asset("ai")}" width="16" height="16" alt=""><p>${literacyData.insight}</p></div>
       <div class="literacy-skill-grid">${skillSections.map((s) => `<article class="content-detail-card" id="literacy-${s.id}" aria-labelledby="literacy-${s.id}-title">
         <div class="content-card-heading"><h3 id="literacy-${s.id}-title">${s.name}</h3><span class="content-card-count">${s.examples.length} \u6761</span></div><p class="literacy-card-summary">${s.id==='collaboration' && !s.examples.length ? '课堂缺乏小组协作任务，不利于培养学生团队合作的能力，建议设置小组学习任务或项目，培养学生有效沟通、协作解决问题的能力。' : s.id==='communication' && !s.examples.length ? '本课节为学生提供的口头或书面表达观点的机会较少，建议增加互动环节，鼓励学生清晰、准确、有条理地表达自己的理解和见解。' : s.summary}</p>
-        <div class="content-examples">${s.examples.map((e, i) => `<button class="content-example" data-literacy-example="${s.id}" data-example="${i}" aria-label="\u67E5\u770B${s.name} ${e.time}\u8BFE\u5802\u8BC1\u636E\uFF1A${escapeHTML3(e.digest)}"><span class="content-time"><img src="${asset("clock")}" width="14" height="14" alt=""><time>${e.time}</time></span><span>${escapeHTML3(e.digest)}</span></button>`).join("")}</div>
+        <div class="content-examples">${s.examples.map((e, i) => `<button class="content-example" data-literacy-example="${s.id}" data-example="${i}" aria-label="\u67E5\u770B${s.name} ${e.time}\u8BFE\u5802\u8BC1\u636E\uFF1A${escapeHTML3(e.evidenceTitle)}"><span class="content-time"><img src="${asset("clock")}" width="14" height="14" alt=""><time>${e.time}</time></span><span>${escapeHTML3(e.evidenceTitle)}</span></button>`).join("")}</div>
       </article>`).join("")}</div>
     </section>
     <section class="card section" id="literacy-advanced" aria-labelledby="literacy-advanced-title">

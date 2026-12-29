@@ -2,8 +2,8 @@ import {installVerifiedAsr,verifiedDialogMarkup} from '../verified-asr.js?v=opti
 import {recordingData as verifiedRecording,recordingTime as verifiedTime} from './recording-data.js?v=316-r785';
 import {courseData} from './course-data.js?v=316-r785';
 import {mergedReportData} from './merged-report-data.js?v=316-r785';
-import {literacyData} from './literacy-data.js?v=outer-label-v1';
-import {initLiteracy} from './assets/dimension4-bundle.js?v=civic-labels-v1';
+import {literacyData} from './literacy-data.js?v=reviewed-literacy-v1';
+import {initLiteracy} from './assets/dimension4-bundle.js?v=reviewed-literacy-v1';
 import {methodData} from './method-data.js?v=method-axis-count-v2';
 import {initMethod, teachingMethodCount} from './method.js?v=board-seconds-v4';
 import {contentData} from './content-data.js?v=knowledge-normal-v3';
@@ -13,6 +13,13 @@ import {initAttitude,seatedText} from './attitude.js?v=management-match-v1';
 import {initReportSectionNav} from './report-section-nav.js?v=316-r785';
 import {initAiAssistant} from './ai-assistant.js?v=316-r785';
 import {rubricData} from './rubric-data.js?v=subject-count-v3';
+// 课程思政案例复核后，课堂表现次数与报告实际案例同步。
+for (const indicator of rubricData[3]?.indicators || []) {
+  if (indicator.name === '课程思政') {
+    const richness = indicator.points.find(point => /丰富性/.test(point.name));
+    if (richness) richness.performance = '提及课程思政' + (literacyData.civic.items[0]?.examples.length || 0) + '次';
+  }
+}
 for(const indicator of rubricData[0].indicators){
   for(const point of indicator.points){
     if(point.name==='教师就坐时长') point.performance=seatedText;

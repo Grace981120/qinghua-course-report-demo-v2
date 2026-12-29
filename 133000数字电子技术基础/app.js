@@ -1,6 +1,6 @@
 import {courseData} from './course-data.js?v=133000-20261225-r12';
 import {mergedReportData} from './merged-report-data.js?v=133000-20261225-r12';
-import {literacyData} from './literacy-data.js?v=133000-20261225-r12';
+import {literacyData} from './literacy-data.js?v=reviewed-literacy-v1';
 import {initLiteracy} from './literacy-runtime.js?v=runtime-file-20261225';
 import {effectData} from './effect-data.js?v=133000-20261225-r12';
 import {initEffect} from './effect.js?v=133000-20261225-r12';
@@ -13,6 +13,13 @@ import {initAttitude,seatedText} from './attitude.js?v=sensitive-clean-v2';
 import {initReportSectionNav} from './report-section-nav.js?v=133000-20261225-r12';
 import {initAiAssistant} from './ai-assistant.js?v=133000-20261225-r12';
 import {rubricData} from './rubric-data.js?v=interaction-20261231-v1';
+// 课程思政案例复核后，课堂表现次数与报告实际案例同步。
+for (const indicator of rubricData[3]?.indicators || []) {
+  if (indicator.name === '课程思政') {
+    const richness = indicator.points.find(point => /丰富性/.test(point.name));
+    if (richness) richness.performance = '提及课程思政' + (literacyData.civic.items[0]?.examples.length || 0) + '次';
+  }
+}
 
 const rubricDimensionScore = dimensionIndex => {
   let score = 0, max = 0;

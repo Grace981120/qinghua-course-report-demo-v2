@@ -2,7 +2,7 @@ import {installVerifiedAsr,verifiedDialogMarkup} from '../verified-asr.js?v=opti
 import {recordingData as verifiedRecording,recordingTime as verifiedTime} from './recording-data.js?v=dz132830-20261225-r11';
 import {courseData} from './course-data.js?v=dz132830-20261225-r11';
 import {mergedReportData} from './merged-report-data.js?v=dz132830-20261225-r11';
-import {literacyData} from './literacy-data.js?v=dz132830-20261225-r11';
+import {literacyData} from './literacy-data.js?v=reviewed-literacy-v1';
 import {initLiteracy} from './literacy-runtime.js?v=runtime-file-20261225';
 import {effectData} from './effect-data.js?v=dz132830-20261225-r11';
 import {initEffect} from './effect.js?v=dz132830-20261225-r11';
@@ -15,6 +15,13 @@ import {initAttitude,seatedText} from './attitude.js?v=sensitive-clean-v2';
 import {initReportSectionNav} from './report-section-nav.js?v=dz132830-20261225-r11';
 import {initAiAssistant} from './ai-assistant.js?v=dz132830-20261225-r11';
 import {rubricData} from './rubric-data.js?v=remove-patrol-20261231';
+// 课程思政案例复核后，课堂表现次数与报告实际案例同步。
+for (const indicator of rubricData[3]?.indicators || []) {
+  if (indicator.name === '课程思政') {
+    const richness = indicator.points.find(point => /丰富性/.test(point.name));
+    if (richness) richness.performance = '提及课程思政' + (literacyData.civic.items[0]?.examples.length || 0) + '次';
+  }
+}
 for(const indicator of rubricData[0].indicators){
   for(const point of indicator.points){
     if(point.name==='教师就坐时长') point.performance=seatedText;
@@ -48,7 +55,7 @@ const overviewInsights = [
  {id:'highlights',title:'课堂亮点',items:[
   {title:'提问设计丰富、审辩氛围浓',description:'课堂运用启发式、讨论式、演示、任务驱动与案例 5 类教学方法；16 处提问覆盖 4MAT 4 种问类（为什么 4、是什么 6、怎么做 2、如果 4）与布鲁姆记忆至评价 5 个认知层级，反相器上下管能否互换、OD 门电平定义权移交、三态门总线共享等反例讨论支撑审辩思维 5分32秒。'},
   {title:'理论联系实际频繁',description:'6 次理论联系实际：宿舍 USB 扩展坞接口隔离、芯片散热产业演进、OD 门接口电平协作、USB-C 传输门、汽车传感器共享总线与消防烟感总线等工程与生活案例。'},
-  {title:'教学素养多环节落地',description:'教学素养得分 87.5：审辩思维提问 5分32秒、口头表达邀请 1分46秒、小组讨论 2分36秒；本节课识别到课程思政 4 处，均属职业修养（连线规范零容忍、接口电平协作、上拉电阻留余量、模块化复用）。'}
+  {title:'教学素养多环节落地',description:'教学素养得分 87.5：审辩思维提问 5分32秒、口头表达邀请 1分46秒、小组讨论 2分36秒；本节课识别到模块接口协调与团队协作的育人情境。'}
  ]},
  {id:'improvements',title:'可提升',items:[
   {title:'强化目标导引',description:'本课堂未识别到明确表达的课程目标，学生认知锚点缺失。建议首屏 PPT 用‘三句话目标卡’呈现：知识（掌握 CMOS 反相器互补结构与 OD 门、三态门原理）、能力（设计总线共享接口电路）、素养（理解定义权移交的系统思维），每模块结束时回扣目标达成度。'},
